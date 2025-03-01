@@ -2,7 +2,7 @@
 
 These are issues that will likely need to be addressed in an PKCS#11 v2.40 amendment.
 
-Items that are shown as --(strike through)-- have been addressed.
+Items that are shown as <s>strike through</s> have been addressed.
 Items which could be handled in an errata document (if the TC decides to publish one) are noted as '''errata''' or they may simply be folded into the next minor version of the specification.
 
 == csprd03a Problems ==
@@ -16,19 +16,19 @@ pkcs11-curr-v2.40-csprd03a.doc
 
 * CK_SEED_CBC_ENCRYPT_DATA_PARAMS is a zero length structure.  '''(errata)''' '''missing definition combined with typos'''
 
-{{{
+<pre>
 typedef struct CK_SEED_CBC_ENCRYPT_DATA_PARAMS {    
   CK_BYTE      iv[16];
   CK_BYTE_PTR  pData;
   CK_ULONG     length; 
 }  CK_SEED_CBC_ENCRYPT_DATA_PARAMS;
 typedef CK_SEED_CBC_ENCRYPT_DATA_PARAMS CK_PTR CK_SEED_CBC_ENCRYPT_DATA_PARAMS_PTR;
-}}}
+</pre>
 
- * CK_PARAM_TYPE should be changed to CK_OTP_PARAM_TYPE throughout.  '''(errata)''' '''typographical error that should be corrected'''
- * Missing definition and deprecation of CK_PKCS5_PBKD2_PARAMS in favor of CK_PKCS5_PBKD2_PARAMS2.  '''(errata)''' '''missing from the specification text - we decided to make this change and deprecate the incorrect version which has the wrong type''' [[http://markmail.org/message/g4rwktabxyfmarsv#query:+page:1+mid:ivsjzbravrywwvvw+state:results|see this mail thread]]  
+* CK_PARAM_TYPE should be changed to CK_OTP_PARAM_TYPE throughout.  '''(errata)''' '''typographical error that should be corrected'''
+* Missing definition and deprecation of CK_PKCS5_PBKD2_PARAMS in favor of CK_PKCS5_PBKD2_PARAMS2.  '''(errata)''' '''missing from the specification text - we decided to make this change and deprecate the incorrect version which has the wrong type''' [[http://markmail.org/message/g4rwktabxyfmarsv#query:+page:1+mid:ivsjzbravrywwvvw+state:results|see this mail thread]]  
 
-{{{
+<pre>
 typedef struct CK_PKCS5_PBKD2_PARAMS2 {
 	CK_PKCS5_PBKDF2_SALT_SOURCE_TYPE saltSource;
 	CK_VOID_PTR pSaltSourceData;
@@ -40,8 +40,7 @@ typedef struct CK_PKCS5_PBKD2_PARAMS2 {
 	CK_UTF8CHAR_PTR pPassword;
 	CK_ULONG ulPasswordLen; /* CHANGE */
 } CK_PKCS5_PBKD2_PARAMS2;
-}}}
-
+</pre>
 * CKM_X9_42_DH_PKCS_PARAMETER_GEN should be changed to CKM_X9_42_DH_PARAMETER_GEN throughout.  '''(errata)''' '''typographical error repeated in multiple locations - contained in the v2.11, v2.20 and v2.30 docs'''
 * CKM_AES_XCBC_MAC-96 is incorrect in 2.8.12  '''(errata)''' '''typo in the one location - should be CKM_AES_XCBC_MAC_96'''
 * In 2.41.5.1 the CKA_OTP_CHALLENGE_REQUIREMENT table entry has an incorrect line break.  '''(errata)'''
@@ -66,53 +65,53 @@ pkcs11-hist-v2.40-csprd02a.doc
 * 2.7.1 "CKM_CAST128_CB C" should be changed to CKM_CAST128_CBC '''(errata)''' '''single instance typo - correct in all other usage in the doc'''
 * 2.3.6 CKM_DEA_DERIVE should be changed to CKM_KEA_DERIVE '''(errata)''' '''single instance typo - correct in all other usage in the doc'''
 * 2.16.2 CKM_RIMEMD128 should be changed to CKM_RIPEMD128 '''(errata)''' '''single instance typo - correct in all other usage in the doc'''
-* --(2.8.3.1 CK_PRIVATE_WRAP_PARAMS should be changed to 2.8.3.1 CK_SKIPJACK_PRIVATE_WRAP_PARAMS)-- '''(okay)''' '''was this already fixed as it isn't this way in the current OS documents?'''
+* <s>2.8.3.1 CK_PRIVATE_WRAP_PARAMS should be changed to 2.8.3.1 CK_SKIPJACK_PRIVATE_WRAP_PARAMS</s> '''(okay)''' '''was this already fixed as it isn't this way in the current OS documents?'''
 
 == Possibly missing definitions ==
 
 * CKA_DERIVE_TEMPLATE '''(errata)''' '''this is in the v2.30 header files but it is not referenced anywhere in the specification text'''
-{{{
+<pre>
 #define CKA_DERIVE_TEMPLATE      (CKF_ARRAY_ATTRIBUTE|0x00000213)
-}}}
+</pre>
 * CKM_CMS_SIG_PARAMS '''(unclear)''' '''there has never been a defined CKM_CMS_SIG_PARAMS mechanism in any header file. There has been references in the specification since v2.20'''
 * CKM_ECDSA_SHA224 '''(errata)''' '''this has never been defined in the spec. there is a value in the v2.30 header files'''
-{{{
+<pre>
 #define CKM_ECDSA_SHA224               0x00001043
-}}}
+</pre>
 * CKM_ECDSA_SHA256 '''(errata)''' '''this has never been defined in the spec. there is a value in the v2.30 header files'''
-{{{
+<pre>
 #define CKM_ECDSA_SHA256               0x00001044
-}}}
+</pre>
 * CKM_ECDSA_SHA384 '''(errata)''' '''this has never been defined in the spec. there is a value in the v2.30 header files'''
-{{{
+<pre>
 #define CKM_ECDSA_SHA384               0x00001045
-}}}
+</pre>
 * CKM_ECDSA_SHA512 '''(errata)''' '''this has never been defined in the spec. there is a value in the v2.30 header files'''
-{{{
+<pre>
 #define CKM_ECDSA_SHA512               0x00001046
-}}}
+</pre>
 * CKK_MD5_HMAC '''(errata)''' '''this has never been defined in the spec. there is a value in the v2.30 header files'''
-{{{
+<pre>
 #define CKK_MD5_HMAC        0x00000027
-}}}
+</pre>
 * CKK_RIPEMD128_HMAC '''(unclear)''' '''there is a value in the v2.30 spec and header files but no other reference'''
-{{{
+<pre>
 #define CKK_RIPEMD128_HMAC  0x00000029
-}}}
+</pre>
 * CKK_RIPEMD160_HMAC '''(unclear)''' '''there is a value in the v2.30 spec and header files but no other reference'''
-{{{
+<pre>
 #define CKK_RIPEMD160_HMAC  0x0000002A
-}}}
+</pre>
 * CK_CAMELLIA_CTR_PARAMS '''(errata)''' '''there is a definition in v2.20a3 and v2.30 header files but no other reference'''
-{{{
+<pre>
 typedef struct CK_CAMELLIA_CTR_PARAMS {
     CK_ULONG ulCounterBits;
     CK_BYTE cb[16];
 } CK_CAMELLIA_CTR_PARAMS;
 typedef CK_CAMELLIA_CTR_PARAMS CK_PTR CK_CAMELLIA_CTR_PARAMS_PTR;
-}}}
+</pre>
 * CK_ECDH2_DERIVE_PARAMS '''(errata)''' '''there is a definition in v2.20a3 and v2.30 header files but no other reference'''
-{{{
+<pre>
 typedef struct CK_ECDH2_DERIVE_PARAMS {
   CK_EC_KDF_TYPE kdf;
   CK_ULONG ulSharedDataLen;
@@ -125,9 +124,9 @@ typedef struct CK_ECDH2_DERIVE_PARAMS {
   CK_BYTE_PTR pPublicData2;
 } CK_ECDH2_DERIVE_PARAMS;
 typedef CK_ECDH2_DERIVE_PARAMS CK_PTR CK_ECDH2_DERIVE_PARAMS_PTR;
-}}}
+</pre>
 * CK_TLS_PRF_PARAMS '''(errata)''' '''there is a definition in v2.20 and v2.30 header files but no other reference'''
-{{{
+<pre>
 typedef struct CK_TLS_PRF_PARAMS {
   CK_BYTE_PTR  pSeed;
   CK_ULONG     ulSeedLen;
@@ -137,13 +136,13 @@ typedef struct CK_TLS_PRF_PARAMS {
   CK_ULONG_PTR pulOutputLen;
 } CK_TLS_PRF_PARAMS;
 typedef CK_TLS_PRF_PARAMS CK_PTR CK_TLS_PRF_PARAMS_PTR;
-}}}
+</pre>
 
 == Definitions that need adding to appendixes ==
 
 '''(errata)''' '''Note: definition values where they clash with a previously allocated value in v2.30 or earlier have been updated.'''
 
-{{{
+<pre>
 #define CKM_AES_CMAC_GENERAL 0x0000108B  /* WAS: 0x00001089 */
 #define CKM_AES_CTS          0x00001089  /* WAS: 0x0000108B */
 #define CKK_GOST28147 0x00000032    /* WAS: 0x00000062 */
@@ -244,7 +243,7 @@ typedef CK_TLS_PRF_PARAMS CK_PTR CK_TLS_PRF_PARAMS_PTR;
 #define CKP_PKCS5_PBKD2_HMAC_SHA512_256 0x00000008
 #define CKZ_DATA_SPECIFIED 0x00000001
 #define CKZ_SALT_SPECIFIED 0x00000001
-}}}
+</pre>
 
 == Additional items raised on comments list ==
 
