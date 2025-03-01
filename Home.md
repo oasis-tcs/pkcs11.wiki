@@ -65,7 +65,7 @@
 On the Cryptosense blog, in no way endorsed by OASIS
 
  * [RSA modes](http://cryptosense.com/algorithm-choice-in-pkcs11-part-2-changes-to-rsa-in-v2-40)
- * [Block ciphers](http://cryptosense.com/algorithm-choice-in-pkcs11-part-4-block-ciphers/) and [Block cipher modes([http://cryptosense.com/algorithm-choice-in-pkcs11-part-5-block-cipher-modes)
+ * [Block ciphers](http://cryptosense.com/algorithm-choice-in-pkcs11-part-4-block-ciphers/) and [Block cipher modes](http://cryptosense.com/algorithm-choice-in-pkcs11-part-5-block-cipher-modes)
  * [Hash functions](http://cryptosense.com/algorithm-choice-in-pkcs11-part-3-hash-functions)
  * [MAC functions](http://cryptosense.com/algorithm-choice-in-pkcs11-part-6-mac-modes)
 
