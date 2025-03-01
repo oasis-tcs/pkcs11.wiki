@@ -5,7 +5,10 @@
 [//]: # (This syntax works like a comment, and won't appear in any output.)
 [//]: # (It’s a little bizarre, but it works with MacDown and Pandoc.)
 [//]: # (# Mandatory OASIS header, do not move or remove next three lines:)
-|NOTE: This wiki is provided by the [[http://www.oasis-open.org/|OASIS]] standards consortium as a collaborative tool for members of the [[http://www.oasis-open.org/committees/pkcs11/|OASIS PKCS 11 Technical Committee]], who are permited to post to these pages. As this is an official workspace of the TC, the [[http://www.oasis-open.org/who/intellectualproperty.php|OASIS IPR Policy]] and [[http://www.oasis-open.org/who/policies_procedures.php|other OASIS rules]] apply to its use.  To learn more about the work of the TC, send a comment, or join this effort, visit the [[http://www.oasis-open.org/committees/pkcs11/|OASIS PKCS 11 TC]] homepage. |Wiki pages are transient documents, so intermediate edits may not be saved.  TC members should move all permanent work and stable artifacts to the TC's [[http://www.oasis-open.org/committees/documents.php?wg_abbrev=pkcs11|document repository]], where the archival work product of the TC also can be viewed by the public. |
+
+| | |
+| --- | ---- |
+| NOTE: This wiki is provided by the [OASIS](http://www.oasis-open.org/) standards consortium as a collaborative tool for members of the [OASIS PKCS11 Technical Committee](http://www.oasis-open.org/committees/pkcs11/), who are permited to post to these pages. As this is an official workspace of the TC, the [OASIS IPR Policy](http://www.oasis-open.org/who/intellectualproperty.php) and [other OASIS rules](http://www.oasis-open.org/who/policies_procedures.php) apply to its use.  To learn more about the work of the TC, send a comment, or join this effort, visit the [OASIS PKCS 11 TC][http://www.oasis-open.org/committees/pkcs11/) homepage. | Wiki pages are transient documents, so intermediate edits may not be saved.  TC members should move all permanent work and stable artifacts to the TC's [document repsitory](http://www.oasis-open.org/committees/documents.php?wg_abbrev=pkcs11), where the archival work product of the TC also can be viewed by the public. |
 
 # PKCS11 TC Wiki
 ## Header Files and Definitions
