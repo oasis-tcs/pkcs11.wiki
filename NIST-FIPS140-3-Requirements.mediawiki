@@ -1,0 +1,7 @@
+= NIST FIPS140-3 Requirements =
+Repository for items to be considered in relation to compatibility to developing FIPS140-3 requirements.
+
+== Requirements ==
+{|
+||'''Requirement''' ||'''NIST DOC Reference''' ||'''PKCS#11 Changes REq'd''' ||'''Owner''' ||'''Action Item''' ||'''Due Date''' ||'''Status''' ||
+|}
