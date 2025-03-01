@@ -20,12 +20,12 @@
   * v3.0 WD01 Headers (no git pull required): [[https://github.com/oasis-tcs/pkcs11/tree/master/working/3-00-wd-01]]
 
 ### Definition Files
- * [vNext pending allocations|vNextDefinitions]]: List of values pending allocation that are not yet official
- * [v2.40 Clearing page for definitions, headers, and constants|Definitions]]: discussion on previous version of header file
+ * [[vNext pending allocations|vNextDefinitions]]: List of values pending allocation that are not yet official
+ * [[v2.40 Clearing page for definitions, headers, and constants|Definitions]]: discussion on previous version of header file
 
 ## Future work Items to Consider
  * [[NIST FIPS140-3 Requirements]] Repository for items to be considered in relation to compatibility to developing FIPS140-3 requirements.
- * [Future Works Items|FutureWorkItems]] (Items that may be considered for future releases, rough notes from committee members.
+ * [[Future Works Items|FutureWorkItems]] (Items that may be considered for future releases, rough notes from committee members.
 
 ## Work items by Version
  * [[3.4 Work Items|3.4WorkItems]]
