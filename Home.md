@@ -8,31 +8,31 @@
 
 | | |
 | --- | ---- |
-| NOTE: This wiki is provided by the [OASIS](http://www.oasis-open.org/) standards consortium as a collaborative tool for members of the [OASIS PKCS11 Technical Committee](http://www.oasis-open.org/committees/pkcs11/), who are permited to post to these pages. As this is an official workspace of the TC, the [OASIS IPR Policy](http://www.oasis-open.org/who/intellectualproperty.php) and [other OASIS rules](http://www.oasis-open.org/who/policies_procedures.php) apply to its use.  To learn more about the work of the TC, send a comment, or join this effort, visit the [OASIS PKCS 11 TC][http://www.oasis-open.org/committees/pkcs11/) homepage. | Wiki pages are transient documents, so intermediate edits may not be saved.  TC members should move all permanent work and stable artifacts to the TC's [document repsitory](http://www.oasis-open.org/committees/documents.php?wg_abbrev=pkcs11), where the archival work product of the TC also can be viewed by the public. |
+| NOTE: This wiki is provided by the [OASIS](http://www.oasis-open.org/) standards consortium as a collaborative tool for members of the [OASIS PKCS11 Technical Committee](http://www.oasis-open.org/committees/pkcs11/), who are permited to post to these pages. As this is an official workspace of the TC, the [OASIS IPR Policy](http://www.oasis-open.org/who/intellectualproperty.php) and [other OASIS rules](http://www.oasis-open.org/who/policies_procedures.php) apply to its use.  To learn more about the work of the TC, send a comment, or join this effort, visit the [OASIS PKCS 11 TC](http://www.oasis-open.org/committees/pkcs11/) homepage. | Wiki pages are transient documents, so intermediate edits may not be saved.  TC members should move all permanent work and stable artifacts to the TC's [document repsitory](http://www.oasis-open.org/committees/documents.php?wg_abbrev=pkcs11), where the archival work product of the TC also can be viewed by the public. |
 
 # PKCS11 TC Wiki
 ## Header Files and Definitions
 ### Headers
  * 2.40 Errata 01 version of header file (Final)
-  * [[http://docs.oasis-open.org/pkcs11/pkcs11-base/v2.40/errata01/os/include/pkcs11-v2.40/|v2.40-errata version]] 
+  * [v2.40-errata version](http://docs.oasis-open.org/pkcs11/pkcs11-base/v2.40/errata01/os/include/pkcs11-v2.40/) 
  * Working github repository
   * [[https://github.com/oasis-tcs/pkcs11]]
   * v3.0 WD01 Headers (no git pull required): [[https://github.com/oasis-tcs/pkcs11/tree/master/working/3-00-wd-01]]
 
 ### Definition Files
- * [[vNextDefinitions|vNext pending allocations]]: List of values pending allocation that are not yet official
- * [[Definitions|v2.40 Clearing page for definitions, headers, and constants]]: discussion on previous version of header file
+ * [vNext pending allocations|vNextDefinitions]]: List of values pending allocation that are not yet official
+ * [v2.40 Clearing page for definitions, headers, and constants|Definitions]]: discussion on previous version of header file
 
 ## Future work Items to Consider
  * [[NIST FIPS140-3 Requirements]] Repository for items to be considered in relation to compatibility to developing FIPS140-3 requirements.
- * [[FutureWorkItems|Future Works Items]] (Items that may be considered for future releases, rough notes from committee members.
+ * [Future Works Items|FutureWorkItems]] (Items that may be considered for future releases, rough notes from committee members.
 
 ## Work items by Version
- * [[3.4WorkItems|3.4 Work Items]]
- * [[3.3WorkItems|3.3 Work Items]]
- * [[3.2WorkItems|3.2 Work Items]]
- * [[3.1WorkItems|3.1 Work Items]]
- * [[3.0WorkItems|3.0 Work Items]]
+ * [[3.4 Work Items|3.4WorkItems]]
+ * [[3.3 Work Items|3.3WorkItems]]
+ * [[3.2 Work Items|3.2WorkItems]]
+ * [[3.1 Work Items|3.1WorkItems]]
+ * [[3.0 Work Items|3.0WorkItems]]
 
 ## v2.40 Errata Release Documents
  * http://docs.oasis-open.org/pkcs11/pkcs11-base/v2.40/errata01/csprd01/pkcs11-base-v2.40-errata01-csprd01.doc:  (Base Specification Version 2.40 Errata 01)
@@ -64,10 +64,10 @@
 # Review of Cryptography Changes in v2.40
 On the Cryptosense blog, in no way endorsed by OASIS
 
- * [[http://cryptosense.com/algorithm-choice-in-pkcs11-part-2-changes-to-rsa-in-v2-40/|RSA modes]]
- * [[http://cryptosense.com/algorithm-choice-in-pkcs11-part-4-block-ciphers/|Block ciphers]] and [[http://cryptosense.com/algorithm-choice-in-pkcs11-part-5-block-cipher-modes/|Block cipher modes]]
- * [[http://cryptosense.com/algorithm-choice-in-pkcs11-part-3-hash-functions/|Hash functions]]
- * [[http://cryptosense.com/algorithm-choice-in-pkcs11-part-6-mac-modes/|MAC functions]]
+ * [RSA modes](http://cryptosense.com/algorithm-choice-in-pkcs11-part-2-changes-to-rsa-in-v2-40)
+ * [Block ciphers](http://cryptosense.com/algorithm-choice-in-pkcs11-part-4-block-ciphers/) and [Block cipher modes([http://cryptosense.com/algorithm-choice-in-pkcs11-part-5-block-cipher-modes)
+ * [Hash functions](http://cryptosense.com/algorithm-choice-in-pkcs11-part-3-hash-functions)
+ * [MAC functions](http://cryptosense.com/algorithm-choice-in-pkcs11-part-6-mac-modes)
 
 # Built In Wiki Pointers
 Interesting starting points:
@@ -88,4 +88,4 @@ A Wiki is a collaborative site, anyone can contribute and share:
 
 To learn more about what a WikiWikiWeb is, read about MoinMoin:WhyWikiWorks and the MoinMoin:WikiNature. Also, consult the HelpMiscellaneous/FrequentlyAskedQuestions page.
 
-This wiki is powered by [[http://moinmo.in/|MoinMoin]].
+This wiki is powered by [MoinMoin]|(http://moinmo.in/)
