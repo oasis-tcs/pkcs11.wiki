@@ -1,8 +1,8 @@
 == Definitions Pending ==
 
-'''Relative to [[http://docs.oasis-open.org/pkcs11/pkcs11-base/v2.40/errata01/csprd01/include/pkcs11-v2.40/pkcs11t.h|v2.40 errata header file]]'''
+'''Relative to [https://docs.oasis-open.org/pkcs11/pkcs11-base/v2.40/errata01/csprd01/include/pkcs11-v2.40/pkcs11t.h v2.40 errata header file]'''
 
- * [[https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/57779/latest/SHA_3.doc|SHA3 proposal ]]
+* [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/57779/latest/SHA_3.doc SHA3 proposal]
 
 '''Note: definition values are not in the current header file.'''
 
