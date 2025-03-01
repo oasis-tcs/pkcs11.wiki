@@ -45,14 +45,14 @@
  * http://docs.oasis-open.org/pkcs11/pkcs11-hist/v2.40/errata01/csprd01/pkcs11-hist-v2.40-errata01-csprd01-complete.doc:  (Historical Mechanisms OASIS Standard Incorporating Public Review Draft 01 of Errata 01)
 
 ## Note: work on 2.40 is complete, with the official release of 2.40 Errata 01: Work items for 2.40
- * NextSteps: Next Steps in completing v2.40
+ * [[NextSteps]]: Next Steps in completing v2.40
  * [[Proposals]]: Active proposals working their way through the TC
- * CommonBugs: Common bugs in PKCS #11 implementations
- * DocumentClarifications: Areas where the documentation needs clarification to help implementers
- * SecurityWorkItems: Things related to vulnerabilities in the spec or implementations
- * ShortTermItems: Things that might make it into our intial 2.40 version
- * LongerTermItems: Catch-all for things that don't fit into the above categories
- * InteropEvents: PKCS11 Interop Events
+ * [[CommonBugs]]: Common bugs in PKCS #11 implementations
+ * [[DocumentClarifications]]: Areas where the documentation needs clarification to help implementers
+ * [[SecurityWorkItems]]: Things related to vulnerabilities in the spec or implementations
+ * [[ShortTermItems]]: Things that might make it into our intial 2.40 version
+ * [[LongerTermItems]]: Catch-all for things that don't fit into the above categories
+ * [[InteropEvents]]: PKCS11 Interop Events
 
 # Meeting Minutes
  * [[MeetingMinutes|TC Meeting Minutes]]
