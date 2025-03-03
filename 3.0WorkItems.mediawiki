@@ -37,9 +37,10 @@ Proposers should plan to review the relevant sections of the updated documents r
 |style="color:<#ffff00>;" |Tim Hudson ||CKA_DERIVE_TEMPLATE ||Addition of CKA_DERIVE_TEMPLATE ||https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/60505/pkcs11-base-v2.40-derive-template-v1-changes.pdf ||31 May 2017 ||https://www.oasis-open.org/apps/org/workgroup/pkcs11/ballot.php?id=3075 ||Base Spec WD02 || || ||
 |-
 |style="color:<#ffff00>;" |Tim Hudson ||Array Attribute || ||https://www.oasis-open.org/apps/org/workgroup/pkcs11/document.php?document_id=61978 ||27 November 2017 ||https://www.oasis-open.org/apps/org/workgroup/pkcs11/ballot.php?id=3150 ||Base Spec WD02 / Base Spec WD04 || || ||
+|-
 |style="color:<#ffff00>;" |Tony Cox ||v2.40 Errata - Item 13 - ck-ecdh2-derive-params || ||https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/61980/latest/ck-ecdh2-derive-params_tc.docx ||27 November 2017 ||https://www.oasis-open.org/apps/org/workgroup/pkcs11/ballot.php?id=3145 ||Curr Mech WD03 / Base Spec WD04 ||Dieter Bong / May 2019 || ||
 |-
-|style="color:<#ffff00>Tony Cox ||v2.40 Errata - Item 13 - ck-tls-prf-params || ||https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/61981/latest/ck-tls-prf-params_tc.docx ||27 November 2017 ||https://www.oasis-open.org/apps/org/workgroup/pkcs11/ballot.php?id=3146 ||Curr Mech WD03 || || ||
+|style="color:<#ffff00>;" |Tony Cox ||v2.40 Errata - Item 13 - ck-tls-prf-params || ||https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/61981/latest/ck-tls-prf-params_tc.docx ||27 November 2017 ||https://www.oasis-open.org/apps/org/workgroup/pkcs11/ballot.php?id=3146 ||Curr Mech WD03 || || ||
 |-
 |style="color:<#ffff00>;" |Tony Cox ||v2.40 Errata - Item 13 - ck-camellia-ctr-params || ||https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/61982/latest/ck-camellia-ctr-params_tc.docx ||27 November 2017 ||https://www.oasis-open.org/apps/org/workgroup/pkcs11/ballot.php?id=3147 ||Curr Mech WD06 || || ||
 |-
