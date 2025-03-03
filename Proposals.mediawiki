@@ -1,0 +1,31 @@
+= Proposals =
+
+This page is intended to link to the latest versions of active proposals in the TC.
+
+Add your proposed items here if you are willing to update and remove them as appropriate.
+
+== Voting ==
+
+stefw: Remove restrictions on R/O sessions with CKU_SO<<BR>>
+https://www.oasis-open.org/apps/org/workgroup/pkcs11/ballot.php?id=2433
+
+stefw: All constants should have UL suffix<<BR>>
+https://www.oasis-open.org/apps/org/workgroup/pkcs11/ballot.php?id=2434
+
+stefw: Close sessions with regards to multiple callers<<BR>>
+https://www.oasis-open.org/apps/org/workgroup/pkcs11/ballot.php?id=2435
+
+
+== Ready ==
+
+stefw: Proposal: CKA_DESTROYABLE attribute and CKR_ACTION_PROHIBITED return code<<BR>>
+https://lists.oasis-open.org/archives/pkcs11/201306/msg00117.html
+
+stefw: Define CKA_CERTIFICATE_CATEGORY constants<<BR>>
+https://lists.oasis-open.org/archives/pkcs11/201306/msg00118.html
+
+stefw: Define CKA_JAVA_MIDP_SECURITY_DOMAIN constants<<BR>>
+https://lists.oasis-open.org/archives/pkcs11/201306/msg00119.html
+
+stefw: Use CK_UNAVAILABLE_INFORMATION with C_GetAttributeValue<<BR>>
+https://lists.oasis-open.org/archives/pkcs11/201306/msg00120.html
