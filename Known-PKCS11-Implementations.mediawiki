@@ -1,0 +1,57 @@
+= PKCS11 Implementations known to the PKCS11 TC =
+{|
+||NOTE: The Following list of known PKCS11 implementations that have been brought to the attention of the OASIS PKCS11 Technical Committee. <BR><BR>  The PKCS11 TC in no way endorses these implementations nor does it make any statements as to the suitability, quality, availability or level of conformance to the PKCS11 Specification or Profiles. <BR><BR>  This list is provided as a repository for the convenience of OASIS TC Members and parties interested in the adoption of PKCS11. <BR><BR>
+|}
+
+
+<BR>  '''PKCS11 Implementations - OASIS Interoperability Demonstrations'''
+{|
+||NOTE: The following implementations have participated in OASIS Interoperability Demonstrations noted below. <BR>-This list is moderated by the PKCS11 Interop Coordinator for each year.
+|}
+
+{|
+!'''Company''' !!'''Name''' !!'''Interop (year)'''
+|-
+|[[http://www.cryptsoft.com/|Cryptsoft]] ||[[http://www.cryptsoft.com/kmip/|KMIP C Server SDK HSM Integration Module]] [[http://www.cryptsoft.com/kmip/|PKCS11 SDK]] ||2014, 2015
+|-
+|[[http://www.cryptosense.com/|Cryptosense]] ||[[http://cryptosense.com/analyzer/|Cryptosense Analyser]] ||2014, 2015
+|-
+|[[http://www.ftsafe.com/|Feitain]] || - ||2014, 2015
+|-
+|[[http://www.oracle.com/|Oracle]] ||[[http://www.oracle.com/us/products/servers-storage/solaris/index.html|Oracle Solaris Cryptographic Framework]] ||2014, 2015
+|-
+||[[http://www.vormetric.com/|Vormetric]] ||[[http://www.vormetric.com/products/enterprise-key-management/data-security-manager|Data Security Manager]] ||2014, 2015
+|}
+
+
+
+
+<BR>  '''Commercially Available PKCS11 Products''' <BR>
+{|
+||NOTE: As a general guide, an implementations noted as Commercially Available PKCS11 Product is included if: <BR>- it is generally available for sale with '''claimed''' PKCS11 support and noted on a vendor web page as such; '''or''' <BR>- an OASIS PKCS11 TC member can publicly state that some form of PKCS11 conformance has been verified.
+|}
+
+
+{| style="tablewidth=658px; tableheight=296px;"
+! '''Company''' !! '''Name'''
+|-
+|[[http://www.cryptsoft.com/|Cryptsoft]] || [[http://www.cryptsoft.com/kmip/|KMIP C Server SDK HSM Integration Module]] [[http://www.cryptsoft.com/kmip/|PKCS11 SDK]]
+|-
+|[[http://ibm.com/|IBM]] || [[http://www-03.ibm.com/software/products/en/key-lifecycle-manager/|Security Key Lifecycle Manager]]
+|-
+|[[http://http://www.oracle.com/|Oracle]] ||[[http://www.oracle.com/us/products/servers-storage/solaris/index.html|Oracle Solaris Cryptographic Framework]]
+|-
+|[[https://www.quintessencelabs.com/|QuintessenceLabs]] || [[https://www.quintessencelabs.com/resource-library/|qClient KMIP and PKCS#11 SDK]]
+|-
+|[[https://www.emc.com/domains/rsa/index.htm|RSA]] || [[https://australia.emc.com/security/rsa-data-protection-manager.htm|Data Protection Manager]]
+|-
+|[[https://www.safenet-inc.com/|SafeNet]] || [[https://www.safenet-inc.com/data-encryption/hardware-security-modules-hsms/|HSMs]]
+|-
+|[[https://www.ncipher.com/|nCipher Security]] || [[https://www.ncipher.com/products | nCipher Security Products]]
+|-
+|[[https://www.vormetric.com/|Vormetric]] || [[https://www.vormetric.com/products/enterprise-key-management/data-security-manager|Data Security Manager]]
+|-
+|[[https://www.p6r.com/|P6R]] || [[https://www.p6r.com/software/skc.html#pkcs11|SKC KMIP and PKCS#11 SDK]]
+|-
+|[[https://hsm.utimaco.com/|Utimaco]] || [[https://hsm.utimaco.com/cryptoserver/|CryptoServer HSMs]]
+|}
