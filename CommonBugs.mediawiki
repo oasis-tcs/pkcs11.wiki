@@ -1,7 +1,9 @@
+{{{
 ##master-page:CategoryTemplate
 ##master-date:Unknown-Date
 #format wiki
 #language en
+}}}
 
 This page documents common bugs in PKCS #11 implementations.  The items in here could both go into an "Implementers Notes" section of the documentation and should definitely be present in any conformance-test suite.
 
