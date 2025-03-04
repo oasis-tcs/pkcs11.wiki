@@ -1,0 +1,131 @@
+= November 30, 2016 Meeting Minutes - DRAFT =
+__NOTOC__
+== Meeting commenced 8:00PM GMT ==
+* Roll call (Valerie F) - quorum achieved
+
+== Proposed agenda ==
+
+* Roll call
+* Review / approval of the agenda
+* Review of previous meeting minutes (November 9, 2016)
+* Old Business
+** GitHub Repo update
+** V3.0
+*** Discussion around ECC curves and interest in including in v3.0 (Darren J)
+*** TLS 1.X text improvements (Dina)
+**** Note Tim's request to split to documents for clarity and review
+*** DSA text improvements, new mechanism (Dina)
+*** EncryptCancel, DigestCancel, etc (???)
+*** C_GenerateRandom (Christian/Dieter)
+*** C_renameToken, ChangeLabel and/or ClearToken (Oracle)
+*** CKA_UNIQUE_ID (John Leser)
+**** Awaiting identifier
+*** Associating Attributes to Wrapped Keys (Graham S)
+*** AEAD - Message Based Encryption Functions (Bob R)
+*** AES GCM proposal (Bob R)
+*** Extending Function table (Bob R)
+**** Forking (remove fork behaviour from standard, add fork_safe flag) (Bob R)
+*** C_LoginUser (Hai-May)
+*** KMIP mappings (Tim H)
+* Comments from David Woodhouse (Sue G)
+* New Business
+** PKCS11 RSA 2017 Interop (Tony C)
+** PKCS11 Face to Face
+*** Wed Feb 8
+*** Agenda
+*** Host
+* Next meeting date (14 Nov)
+* Late Arrivals
+* Review Action Items
+* Adjourn
+
+===== Motion to approve Agenda =====
+* Tim H Moves, Sue G seconds, no comments, objections or abstentions. Agenda approved.
+
+==== Motion to approve meeting minutes ====
+* [[Meetingminutes/Minutes09112016|November 09, 2016]]
+* Tim H Moves, Mark J seconds, no comments, objections or abstentions. Minutes approved.
+
+== Old Business ==
+=== GitHub Repo update ===
+* Still in process - no update
+
+=== v3.0 ===
+==== Discussion around ECC curves and interest in including in v3.0 (Darren J) ====
+
+==== TLS 1.X text improvements (Dina) ====
+* Note Tim's request to split to documents for clarity and review
+* No update - deferred
+
+==== DSA text improvements, new mechanism (Dina) ====
+* No updated - deferred
+
+==== EncryptCancel, DigestCancel, etc (???) ====
+* Darren J has voluteered to be the owner
+
+==== C_GenerateRandom (Deiter & Christian) ====
+* No update - deferred
+
+==== C_renameToken, ChangeLabel and/or ClearToken (Oracle) ====
+* No update - deferred
+
+==== CKA_UNIQUE_ID - (John Leser) ====
+* No update - deferred
+
+==== Associating Attributes to Wrapped Keys (Graham S) ====
+* No update - deferred
+
+==== AEAD - Message Based Encryption Functions (BobR) ====
+* No update, Bob not in attendance - deferred
+* Valerie stated that discussions concerning increased atomicity are moving forward.
+* Darren J asked that the API consider adding a cancel function
+* Tim H asked if this was a new or different cancel approach
+* Darren indicated that new functionality should bring in associated new cancel mechanisms
+* Darren J concerned about overloading old APIs
+* Tim H stated that we should be clear about which cancel API (new or old) should be used with which mechanism - an implementer should not have to guess
+* Darren J to suggest new cancel API
+
+==== AES GCM proposal (Bob R) ====
+* As per AEAD
+
+==== Extending Function table (Bob R) ====
+* As per AEAD
+
+==== Forking (remove fork behavior from standard, add fork_safe flag) (Bob R) ====
+* As per AEAD
+
+==== C_LoginUser (Hai-May) ====
+* No update - deferred
+
+==== KMIP mappings (Tim H) ====
+* No update - deferred
+
+== New Business ==
+=== PKCS11 RSA 2017 Interop (Tony C) ===
+* No update
+
+=== PKCS11 Face to Face ===
+* Wed Feb 8
+* Motion to hold the meeting on February 8 2016
+===== Motion to hold the meeting on February 8 2016 =====
+* Tim H Moves, Dieter B seconds, no comments, objections or abstentions. Motion approved.
+* Agenda - Valerie will start pulling together an agenda
+* Host - Valerie asked for a voluteer to host the meeting
+
+=== Comments from David Woodhouse (Sue G) ===
+*  No update - deferred
+
+== Next meeting date ==
+* 14th December, 2016
+
+=== Action Items ===
+* See Jira - https://issues.oasis-open.org/browse/PKCS/?selectedTab=com.atlassian.jira.jira-projects-plugin:issues-panel
+
+== Call for late arrivals ==
+* Gerry S - Fornetix noted
+* Jim Susoy - P6R
+
+== Motion to Adjourn ==
+* Tim H Moves, Gerry S seconds, No objections, no comments, no abstentions. Meeting adjourned.
+
+= Meeting Adjourned at 8:27PM GMT =
