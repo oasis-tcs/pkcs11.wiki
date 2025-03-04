@@ -1,0 +1,139 @@
+= January, 25 2017 Meeting Minutes - DRAFT =
+__NOTOC__
+== Meeting commenced 8:00PM GMT ==
+* Roll call (Valerie F) - quorum achieved
+
+== Proposed agenda ==
+
+* Roll call
+* Review / approval of the agenda
+* Review of previous meeting minutes (January 11, 2016)
+* Old Business
+** Secretary role - volunteers?
+** GitHub Repo update
+** V3.0
+*** Discussion around ECC curves and interest in including in v3.0 (Darren J)
+*** TLS 1.X text improvements (Dina)
+**** Note Tim's request to split to documents for clarity and review
+*** DSA text improvements, new mechanism (Dina)
+*** EncryptCancel, DigestCancel, etc (Darren J)
+*** C_GenerateRandom (Christian/Dieter)
+*** C_renameToken, ChangeLabel and/or ClearToken (Oracle)
+*** CKA_UNIQUE_ID (John Leser)
+**** Awaiting identifier
+*** Associating Attributes to Wrapped Keys (Graham S)
+*** AEAD - Message Based Encryption Functions (Bob R)
+*** AES GCM proposal (Bob R)
+*** Extending Function table (Bob R)
+**** Forking (remove fork behaviour from standard, add fork_safe flag) (Bob R)
+*** C_LoginUser (Hai-May)
+*** KMIP mappings (Tim H)
+*** PKCS11 RSA 2017 Interop (Tony C)
+*** PKCS11 Face to Face
+**** Wed Feb 8
+**** Agenda
+**** Host
+** Comments from David Woodhouse (Sue)
+* New Business
+* Next meeting date (8 Feb)
+* Late Arrivals
+* Review Action Items
+* Adjourn
+
+===== Motion to approve Agenda =====
+* Tim H Moves, Jeff B seconds, no comments, objections or abstentions. Agenda approved.
+
+==== Motion to approve meeting minutes ====
+* [[Meetingminutes/Minutes11012017|January 11, 2017]]
+* Tim H Moves, Jeff B seconds, no comments, objections or abstentions. Minutes approved.
+
+== Old Business ==
+=== Secretary role - volunteers? ===
+* No volunteers yet
+
+=== GitHub Repo update ===
+* Still in process - no update
+
+=== v3.0 ===
+==== Discussion around ECC curves and interest in including in v3.0 (Darren J) ====
+* No update - deferred
+
+==== TLS 1.X text improvements (Dina) ====
+* Note Tim's request to split to documents for clarity and review
+* No update - deferred
+* Bob R to send mechanism to Dina
+
+==== DSA text improvements, new mechanism (Dina) ====
+* Dina not sure she'll get to it
+
+==== EncryptCancel, DigestCancel, etc (Darren J) ====
+* Darren has sent a proposal
+* Darren introduced the proposal
+* Darren asked if we should be considering enhanced error reporting on failed function calls
+* Dina suggested that a richer error set is needed on a failed function call & concerns about level of atomicity for cancels
+* Darren suggested a richer set could be specified
+
+==== C_GenerateRandom (Dieter & Christian) ====
+* No update - deferred
+
+==== C_renameToken, ChangeLabel and/or ClearToken (Oracle) ====
+* No update - deferred
+
+==== CKA_UNIQUE_ID - (John Leser) ====
+* Note as removed
+
+==== Associating Attributes to Wrapped Keys (Graham S) ====
+* No update - deferred
+
+==== AEAD - Message Based Encryption Functions (BobR) ====
+* Tim & Bob to discuss and bring forward discussion.
+
+==== AES GCM proposal (Bob R) ====
+* As per AEAD
+
+==== Extending Function table (Bob R) ====
+* As per AEAD
+
+==== Forking (remove fork behavior from standard, add fork_safe flag) (Bob R) ====
+* As per AEAD
+
+==== C_LoginUser (Hai-May) ====
+* No update - deferred
+
+==== KMIP mappings (Tim H) ====
+* No update - deferred
+
+== New Business ==
+=== PKCS11 RSA 2017 Interop (Tony C) ===
+* No update
+
+=== PKCS11 Face to Face ===
+* Wed Feb 8, 2017
+* Agenda items should be sent to the mailing list
+* Looking forward to discussion on CMVP status & engagement
+* Loolking for final/clos to final proposals to review
+* Event will be hosted at Oracle (Santa Clara)
+* Any changes to attendance - please notify Valerie ASAP
+
+
+=== Comments from David Woodhouse (Sue G) ===
+*  No update - deferred
+
+== New Business ==
+*
+
+== Next meeting date ==
+* 8th February, 2017 (Face-to-face)
+
+
+=== Action Items ===
+* See Jira - https://issues.oasis-open.org/browse/PKCS/?selectedTab=com.atlassian.jira.jira-projects-plugin:issues-panel
+
+== Call for late arrivals ==
+* 1 arrival noted
+
+== Motion to Adjourn ==
+* Tim H Moves, Jeff B seconds, No objections, no comments, no abstentions. Meeting adjourned.
+
+= Meeting Adjourned at 8:29PM GMT =
+[rrelyea@localhost src]$ 
