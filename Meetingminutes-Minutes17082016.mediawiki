@@ -1,0 +1,146 @@
+= August 17, 2016 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 8:00PM GMT ==
+* Roll call (Valerie) - quorum achieved
+
+== Proposed agenda ==
+
+* Roll call
+* Review / approval of the agenda
+* Review of previous meeting minutes (July 20,2016)
+* GitHub Repo update
+* V3.0
+** AES-XTS: Mark
+** TLS 1.X text improvements - Dina
+** DSA text improvements, new mechanism - Dina
+** SHA3/Shake - Bob R
+** ChaCha20 - Chris Z
+** Poly1305 - Chris Z
+** ECDH Key Derivation - Christian/Dieter
+** EncryptCancel, DigestCancel, etc - Valerie
+** C_GenerateRandom - Christian/Dieter
+** C_renameToken, ChangeLabel and/or ClearTOken - Oracle
+** CKA_UUID - Oracle
+** Associating Attributes to Wrapped Keys - Graham S.
+** AEAD - Message Based Encryption Functions (BobR)
+** AES GCM proposal (Bob R)
+** Extending Function table (Bob R)
+*** Forking (remove fork behaviour from standard, add fork_safe flag) - BobR
+** C_LoginUser (Hai-May)
+** KMIP mappings - Tim
+* NIST CMVP Feedback - Tim.
+* New Business
+** Usage Guide Editor
+* Next meeting date
+* Review Action Items
+* Adjourn
+
+===== Motion to approve Agenda =====
+* Greg S Moves, Jeff B seconds, no comments, objections or abstentions. Agenda approved.
+
+==== Motion to approve meeting minutes ====
+* July 20, 2016[[Meetingminutes/Minutes2072016|July 20, 2016]]
+* Greg S Moves, Ajay P seconds, no comments, objections or abstentions. Minutes approved.
+
+== GitHub Repo update ==
+* GitHub Repo is live (Non-OASIS)
+* OASIS have now announced availability of an OASIS GitHub Repo
+* Valerie and Bob to prepare Description and Purpose to take a motion or ballot on the next call.
+* Valerie also thanked Tim & Chris for their efforts.
+
+== v3.0 ==
+=== AES-XTS - Mark P ===
+* Proposal was previously approved for 2.41, however as we are going to 3.0, we need to action this. The updated identifiers have been included.
+
+==== Motion for a ballot to add AES-XTS to V3.0 ====
+* Greg S moved, Dieter B Seconds, no comments, objections or abstentions. Ballot approved
+* Valerie to set up ballot.
+
+=== TLS 1.X text improvements - Dina ===
+* Updated content has been uploaded prior to formalising into a proposal.
+* Valerie has requested TC to review prior to taking it to a proposal.
+* Dina requested comments be sent to her privately
+* Tony stated that the discussion needs to then be posted back to the list as that's how the discussion is recorded.
+
+=== DSA text improvements, new mechanism - Dina ===
+* No updated - deferred
+
+=== SHA3/Shake - Bob R ===
+* Ballot closed with a yes vote with most items referencing a conditional yes based on edits being made
+* There was a large number of corrections posted however as they were mainly editorial we will upload a version and take a motion to replace the voted-in document.
+
+=== ChaCha20 - Chris Z ===
+* Clarification for comment posted to ballot - the ballot was for inclusion in the next version of the specification.
+* Tony indicated that TC Admin maintains a standard list of motions for TC chairs to use (posted at https://www.oasis-open.org/committees/download.php/53768)
+* Ballot passed. Content to be rolled into next update.
+
+=== Poly1305 - Chris Z ===
+* TC content that work should continue to include Poly1305 in V3.0
+* Ballot for ChaCha20 also included Poly1305 and has passed.
+
+=== ECDH Key Derivation - Christian/Dieter ===
+* Valerie will open a ballot to include the draft 2-version of the proposal in the next PKCS#11 spec, as follow-up to the motion made in our July 6 meeting.
+
+=== EncryptCancel, DigestCancel, etc - Valerie ===
+* No update - deferred
+
+=== C_GenerateRandom - Deiter & Christian ===
+* No update - deferred
+
+=== C_renameToken, ChangeLabel and/or ClearToken - Oracle ===
+* No update - deferred
+* Author requested
+
+=== CKA_UUID - Oracle ===
+* Discussion already flowing on this
+* Mark J suggested that KMIP be used as a model and volunteered to assist
+* Development of content to be continued between John Leser, Tim H & Mark J. Will bring back a summary of issues and resolution to TC.
+
+=== Associating Attributes to Wrapped Keys - Graham S. ===
+* Graham not on call - deferred
+* Chris asked a tangential question about C_unwrap in asymmetric use (used for wrap but not unwrap), discussion followed, content to be posted to the usage guide to clarify use.
+
+=== AEAD - Message Based Encryption Functions (BobR) ===
+* Awaiting comments from Tim H
+
+=== AES GCM proposal (Bob R) ===
+* Awaiting comments from Tim H
+
+=== Extending Function table (Bob R) ===
+* Awaiting comments from Tim H
+
+=== Forking (remove fork behavior from standard, add fork_safe flag) - Bob R ===
+* Awaiting comments from Tim H
+
+=== C_LoginUser (Hai-May) ===
+* No update - deferred
+
+=== KMIP mappings (Tim H) ===
+* No update - deferred
+
+== NIST CMVP Feedback ==
+* Ballot was passed, awaiting review from OASIS legal on content of letter prior to sending
+* Valerie to provide update when available
+
+== New Topic ==
+
+=== Usage Guide editor ===
+* John Leiseboer has indicated he can assist but is looking for someone to do the bulk of the work. Other co-editor (Bob Griffin) retired.
+* Discussion to progress to outline time commitments etc for next meeting
+
+== Other ==
+* None
+
+== Next meeting date ==
+* 31st August, 2016
+
+=== Action Items ===
+* See Jira - https://issues.oasis-open.org/browse/PKCS/?selectedTab=com.atlassian.jira.jira-projects-plugin:issues-panel
+
+== Call for late arrivals ==
+* 2 members noted
+
+== Motion to Adjourn ==
+* Chris Z Moves, Greg S seconds. No objections, no comments, no abstentions. Meeting adjourned.
+
+= Meeting Adjourned at 8:51PM GMT =
