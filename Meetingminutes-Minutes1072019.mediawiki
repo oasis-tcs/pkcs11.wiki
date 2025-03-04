@@ -1,0 +1,51 @@
+= July 10, 2019 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PST ==
+* Roll call (Valerie) - quorum achieved.
+* Valerie F. taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (June 12, 2019)
+* V3.0 Items
+* V3.1
+* Comment regarding SetPIN
+* New business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+== Motion to approve Agenda ==
+* Daniel moved, Gerry seconded. No objections, comments or abstentions. Agenda approved.
+
+== Motion to approve 12 June 2019 meeting minutes ==
+* Gerry moved, Dieter seconded. No objections, comments or abstentions. Minutes approved.
+
+== V3.0 ==
+* Collected public review comments [https://www.oasis-open.org/apps/org/workgroup/pkcs11/document.php?document_id=65599  into an excel spreadsheet,] and public review is closed.
+* A number of comments came through from TC members on the TC private list. not sure if we are required to address or if that will force a restart of our public review. Tony is reaching out to TC Admin to see what to address.
+* Reviewed public comment list. One item has been around for awhile, and some mismatches to header files. Another brought up a potential vulnerability in CKM_AES_GCM/CCM, in general we don't address vulnerabilities outside of our specification but should review the comment.
+
+== V3.1 ==
+* Still waiting for starter documents.
+
+== Comment: C_SetPIN with multiple PINs; authenticated CKO_DATA handling ==
+* Pending action from Tony.
+
+== New business ==
+* none
+
+== Next meeting ==
+* Next meeting will be 24 July 2019.
+
+== Call for late arrivals ==
+* none noted.
+
+== Motion to adjourn today's meeting ==
+* Justin moved, Gerry seconded. No objections, comments or abstentions. Meeting adjourned.
+
+== Meeting Adjourned at 1:20 PM PST ==
