@@ -8,7 +8,7 @@
 {|
 ! '''Name''' !! '''Description'''
 |-
-| [[http://www-archive.mozilla.org/projects/security/pki/pkcs11/|Netscape/Mozilla]] || Netscape PKCS #11 Test Suites.
+| [http://www-archive.mozilla.org/projects/security/pki/pkcs11/ Netscape/Mozilla] || Netscape PKCS #11 Test Suites.
 |}
 
 
@@ -19,5 +19,5 @@
 {|
 ! '''Name''' !! '''Description'''
 |-
-| [[https://www.ietf.org/mail-archive/web/tls/current/msg03416.html|TLS1.2 PRF test vectors]] || test vectors from nCipher for TLS1.2PRF-SHA224, TLS1.2PRF-SHA256, TLS1.2PRF-SHA512, TLS1.2PRF-SHA384
+| [https://www.ietf.org/mail-archive/web/tls/current/msg03416.html TLS1.2 PRF test vectors] || test vectors from nCipher for TLS1.2PRF-SHA224, TLS1.2PRF-SHA256, TLS1.2PRF-SHA512, TLS1.2PRF-SHA384
 |}
