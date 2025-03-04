@@ -1,0 +1,134 @@
+= October 12, 2016 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 8:00PM GMT ==
+* Roll call (Bob R) - quorum achieved
+
+== Proposed agenda ==
+
+* Roll call
+* Review / approval of the agenda
+* Review of previous meeting minutes (September 28, 2016)
+* Old Business
+** GitHub Repo update
+** V3.0
+*** TLS 1.X text improvements - Dina
+*** DSA text improvements, new mechanism - Dina
+*** SHA3/Shake - Bob R
+*** SHA1/SHA2 - Darren J
+*** EncryptCancel, DigestCancel, etc - Valerie
+*** C_GenerateRandom - Christian/Dieter
+*** C_renameToken, ChangeLabel and/or ClearToken - Oracle
+*** CKA_UUID - John Leser
+*** Associating Attributes to Wrapped Keys - Graham S.
+*** AEAD - Message Based Encryption Functions - Bob R
+*** AES GCM proposal - Bob R
+*** Extending Function table - Bob R
+**** Forking (remove fork behaviour from standard, add fork_safe flag) - Bob R
+*** C_LoginUser - Hai-May
+*** KMIP mappings - Tim
+* NIST CMVP Feedback - Co-Chairs
+* New Business
+** Comments from David Woodhouse
+* Next meeting date (26 Oct)
+* Late Arrivals
+* Review Action Items
+* Adjourn
+
+===== Motion to approve Agenda =====
+* Tim Moves, Dina seconds, no comments, objections or abstentions. Agenda approved.
+
+==== Motion to approve meeting minutes ====
+* [[Meetingminutes/Minutes28092016|September 28, 2016]]
+* Tim Moves, Dina seconds, no comments, objections or abstentions. Minutes approved.
+
+== Old Business ==
+=== GitHub Repo update ===
+* Still in process
+
+=== v3.0 ===
+==== TLS 1.X text improvements - Dina ====
+* Dina still waiting for comments from BobR
+* Bob R to provide an ID for use in an updated draft
+* Tim noted that some items sill need to be split out
+* TC should review updated version at next meetinog prior to taking to ballot.
+
+==== DSA text improvements, new mechanism - Dina ====
+* No updated - deferred
+
+==== SHA3/Shake - Bob R ====
+* Bob R has made some some changes and noticed in the process that there was still some content from a previous version. A new version was posted yesterday for review.
+* Motion to accept new version
+
+==== Motion to approve SHA3/Shake ====
+* Motion to proceed with incorporation of the SHA3/Shake proposal into PKCS11 v3.0
+* Tim H Moves, Mark J seconds, no comments, objections or abstentions. Motion approved.
+
+==== SHA1/SHA2 - Darren J ====
+* Update was posted
+* Motion to go to ballot for inclusion in v 3.0
+
+==== Motion to take SHA1/SHA2 to ballot ====
+* Motion to proceed with a ballot for inclusion of SHA1/SHA2 proposal into PKCS11 v3.0
+* Tim H Moves, Mark J seconds, no comments, objections or abstentions. Motion approved.
+
+==== EncryptCancel, DigestCancel, etc - Valerie ====
+* No update - deferred
+
+==== C_GenerateRandom - Deiter & Christian ====
+* No update - deferred
+
+==== C_renameToken, ChangeLabel and/or ClearToken - Oracle ====
+* No update - deferred
+
+==== CKA_UUID - Oracle ====
+* John Leser stated that he has not yet posted an update
+* Mark J requested  we take it to a motion conditional on the changes being posted
+
+==== Motion to approve CKA_UUID (with conditions) ====
+* Motion to proceed with incorporation of the CKA_UUID proposal into PKCS11 v3.0 conditional on previously discussed changed being incorporated prior to inclusion.
+* Tim H Moves, Mark J seconds, no comments, objections or abstentions. Motion approved.
+
+==== Associating Attributes to Wrapped Keys - Graham S. ====
+* No update - deferred
+
+==== AEAD - Message Based Encryption Functions (BobR) ====
+* Tim to sync up with Bob R
+
+==== AES GCM proposal (Bob R) ====
+* As per AEAD
+
+==== Extending Function table (Bob R) ====
+* As per AEAD
+
+==== Forking (remove fork behavior from standard, add fork_safe flag) - Bob R ====
+* As per AEAD
+
+==== C_LoginUser (Hai-May) ====
+* No update - deferred
+
+==== KMIP mappings (Tim H) ====
+* No update - deferred
+
+=== NIST CMVP Feedback ===
+* No further updates
+
+== New Business ==
+=== Comments from David Woodhouse ===
+* TC to review comments from David W and discuss next week.
+
+=== Interop ===
+* Tony noted that interop test dfor RSA2017 will appear on the agenda during October.
+
+== Next meeting date ==
+* 26th October , 2016
+
+=== Action Items ===
+* See Jira - https://issues.oasis-open.org/browse/PKCS/?selectedTab=com.atlassian.jira.jira-projects-plugin:issues-panel
+
+== Call for late arrivals ==
+* 1 members noted
+
+== Motion to Adjourn ==
+* Tim Moves, Mark seconds, No objections, no comments, no abstentions. Meeting adjourned.
+
+= Meeting Adjourned at 8:24PM GMT =
