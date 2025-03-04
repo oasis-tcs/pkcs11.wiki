@@ -36,7 +36,7 @@ __NOTOC__
 * Greg Moves, Hai May seconds, no comments, objections or abstentions. Agenda approved.
 
 ==== Motion to approve meeting minutes ====
-* [[Meetingminutes/Minutes7072016 | July 06, 2016]]
+* [[Meetingminutes/Minutes06072016 | July 06, 2016]]
 * Hai May Moves, Bruce R seconds, no comments, objections or abstentions. Minutes approved.
 
 == GitHub Repo update ==
