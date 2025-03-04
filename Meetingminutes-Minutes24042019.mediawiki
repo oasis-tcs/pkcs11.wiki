@@ -1,0 +1,88 @@
+= April 24, 2019 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PST ==
+* Roll call (Bob) - quorum achieved when Tony also joined slightly late to enable quorum.
+* Tim H taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (April 17, 2018)
+* ICMC 2019 Interop
+* V3.0 Items
+** Review v3.0 Spec & Mechanisms Status
+*** CKM_Null
+*** HKDF
+*** Outstanding comments
+** Review header files Status
+** Profiles document Status
+** Usage Guide Status
+** Planning to review/complete
+* New business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+== Motion to approve Agenda ==
+* Dieter B moved, Hamish seconded. No objections, comments or abstentions. Agenda approved.
+
+== Motion to approve meeting minutes ==
+* [[Meetingminutes/Minutes17042019|April 17, 2019]]
+* Bob noted two typos - KMIP/PKCS#11 - which Tim H updated 
+* Bruce R moved. Dieter B seconded. No objections, additional comments or abstentions. Minutes approved.
+
+== ICMC 2019 Interop ==
+* Tim noted (on behalf of Tony) Interop subcommittee meeting that was hoped to be held this week will be held next week to sort out technical details for the interop. 
+* Expect to see meeting invite to the interop subcomittee list.
+
+== v3.0 Items ==
+=== Review V3.0 Spec & Mechanisms ===
+
+* Dieter noted he is working on it. Expected updated document by next week.
+
+==== CKM_NULL ====
+* Dieter working on this. Expected updated document by next week.
+
+==== HKDF ====
+* Bob noted current draft uploaded is missing HKDF. 
+* Dieter B - has been folding in updated document which will be out by next week.
+
+==== Outstanding comments ====
+* Dieter B working on this - most comments folded in. Expected updated document by next week.
+
+=== Header files discussion ===
+* Bob R - No planned updates - this is in final state.
+
+=== Profiles document ===
+* Tim H - no planned updated - this is in final state.
+
+=== Usage guide ===
+* Bob - who is editor? Tony - John Leiseboer editor.
+* Waiting for update on this for a while. Tony expects we will need to proceed with other documents without it.
+
+===== Motion to move header files and profiles document to CSD =====
+** I move that the OASIS PKCS#11 TC issue OASIS PKCS#11 Profiles v3.0 WD05 and the associated artifacts packaged together in the PKCS#11 archive at https://www.oasis-open.org/apps/org/workgroup/pkcs11/document.php?document_id=65158 and https://github.com/oasis-tcs/pkcs11/tree/master/working/3-00-current repository as the PKCS#11 Profiles V3.0 Committee Specification Review Draft and further direct the Chairs to perform any actions required by the TC Administrator to accomplish that issuance as soon as practicable, noting the docx versions as authoritative. We further approve submitting these documents for a fifteen day public review.
+
+* Tony C approved. Dieter B  seconded. No objections, comments or abstentions. Motion approved
+
+=== Planning for review/complete ===
+* Dieter spec update by next week will be focus of the next meeting.
+* Suggestion that TC members make sure they all review once Dieter sends out in preparation for motion to CSD in next meeting. 
+
+== New business ==
+* None
+
+== Next meeting ==
+* Next meeting will be 1 May 2019. Dieter B noted that this is a public holiday in Germany but quorum should be able to be established - however Dieter B plans to attend.
+* Bob R noted will be travelling. Tony C will chair.
+
+== Call for late arrivals ==
+* 1 noted earlier was added to roster
+
+== Motion to Adjourn ==
+* Bruce R moved. Tony C seconded. No objections, comments or abstentions.
+
+== Meeting Adjourned at 1:17 PM PST ==
