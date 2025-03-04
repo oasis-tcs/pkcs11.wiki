@@ -7,7 +7,7 @@
 }}}
 __NOTOC__
 {|
-|NOTE: This wiki is provided by the [[http://www.oasis-open.org/|OASIS]] standards consortium as a collaborative tool for members of the [[http://www.oasis-open.org/committees/pkcs11/|OASIS PKCS11 Technical Committee]], who are permitted to post to these pages. As this is an official workspace of the TC, the [[http://www.oasis-open.org/who/intellectualproperty.php|OASIS IPR Policy]] and [[http://www.oasis-open.org/who/policies_procedures.php|other OASIS rules]] apply to its use.  To learn more about the work of the TC, send a comment, or join this effort, visit the [[http://www.oasis-open.org/committees/pkcs11/|OASIS PKCS11 TC]] homepage. ||Wiki pages are transient documents, so intermediate edits may not be saved.  TC members should move all permanent work and stable artifacts to the TC's [[http://www.oasis-open.org/committees/documents.php?wg_abbrev=kmip|document repository]], where the archival work product of the TC also can be viewed by the public.
+|NOTE: This wiki is provided by the [http://www.oasis-open.org/ OASIS] standards consortium as a collaborative tool for members of the [http://www.oasis-open.org/committees/pkcs11/ OASIS PKCS11 Technical Committee], who are permitted to post to these pages. As this is an official workspace of the TC, the [http://www.oasis-open.org/who/intellectualproperty.php OASIS IPR Policy] and [http://www.oasis-open.org/who/policies_procedures.php other OASIS rules] apply to its use.  To learn more about the work of the TC, send a comment, or join this effort, visit the [http://www.oasis-open.org/committees/pkcs11/ OASIS PKCS11 TC] homepage. || Wiki pages are transient documents, so intermediate edits may not be saved.  TC members should move all permanent work and stable artifacts to the TC's [http://www.oasis-open.org/committees/documents.php?wg_abbrev=kmip document repository], where the archival work product of the TC also can be viewed by the public.
 |}
 
 
@@ -287,7 +287,7 @@ __NOTOC__
 
 == March 2019 ==
 * [[Meetingminutes/Minutes20032019|March 20, 2019]]
-* [[https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/64922/latest/~%24CS%2311%20F2F%20Mar2019%20-%20Minutes%20v2.docx|March 1, 2019]] - Face to face meeting
+* [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/64922/latest/~%24CS%2311%20F2F%20Mar2019%20-%20Minutes%20v2.docx March 1, 2019] - Face to face meeting
 
 == February 2019 ==
 * [[Meetingminutes/Minutes20022019|February 20, 2019]]
@@ -487,7 +487,7 @@ __NOTOC__
 * [[MeetingMinutes/Minutes10092014|September 10, 2014]]
 
 == August 2014 Meeting Minutes ==
-* [[https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/54042/Minutes27082014.docx|27 August 2014]]
+* [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/54042/Minutes27082014.docx 27 August 2014]
 * [[MeetingMinutes/Minutes13082014|August 13, 2014]]
 
 == July 2014 Meeting Minutes ==
@@ -512,7 +512,7 @@ __NOTOC__
 * [[MeetingMinutes/Minutes26032014|March 26, 2014]]
 
 == February 2014 Meeting Minutes ==
-* [[https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/52232/PKCS%2011%20TC%20minutes%205feb14.pdf|February 05, 2014]]
+* [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/52232/PKCS%2011%20TC%20minutes%205feb14.pdf February 05, 2014]
 * [[MeetingMinutes/19022014Minutes|February 19, 2014]]
 * [[MeetingMinutes/28022014|February 28, 2014]]
 
