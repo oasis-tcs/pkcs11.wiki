@@ -1,0 +1,72 @@
+= October 2, 2019 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PST ==
+* Roll call (Tony) - quorum achieved.
+* Tony C taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Agenda
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (18 September 2019)
+* V3.0 Items
+** Approach for closing v3.0
+** PR comments review
+** Mechanisms vs header files
+* V3.1
+** Status
+* Comment: C_SetPIN with multiple PINs; authenticated CKO_DATA handling
+* Comment: Suggestion of two new functions in pkcs11-Version 3
+* Comment: Behavior of C_Decrypt in pkcs#11
+* New business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+== Motion to approve Agenda ==
+* Jerry S moved, Bruce R seconded. No objections, comments or abstentions. Agenda approved.
+
+== Motion to approve meeting minutes ==
+* [[Meetingminutes/Minutes18092019|September 18, 2019]]
+* Greg S moved, Dieter B seconded. No objections, additional comments or abstentions. Minutes approved.
+
+=== PR comments review ===
+* Tony C - Still working on this - any assistance would be welcome
+
+=== Mechanisms vs header file ===
+* Dieter B - noted that he has made a range of updates - see recent email to the list. A few updates waiting on updates from Bob R
+* Tony C - Will roll in changes made by Dieter and send an update
+* Tony C - Will follow up with Bob R and Tim H for remaining items
+
+== v3.1 ==
+=== Status ===
+* Tony C stated that he will create a 3.1 wiki page to track items
+* Dieter B rasied the question of post quantum crypto algorithms in v3.1 to match KMIP v2.0
+* All agreed more pqc algorithms to be added and paritykept with KMIP
+* Michael M indicated that they had already implemented at least one and  would look at proposing that as a new mechanism for the TC.
+
+== Comment: C_SetPIN with multiple PINs; authenticated CKO_DATA handling ==
+* Tony still working on this one
+
+== Comment: Suggestion of two new functions in pkcs11-Version 3 ==
+* Tony still working on this one
+
+== Comment: Behavior of C_Decrypt in pkcs#11 ==
+* Tony still working on this one
+
+== New business ==
+* Tony to raise ICMC Interop (Bethesda Apr2020) as item in next meeting to assist in early planning
+
+== Next meeting ==
+* Next meeting will be 16 October 2019.
+
+== Call for late arrivals ==
+* 0 noted 
+
+== Motion to Adjourn ==
+* Bruce R moved. Dieter B seconded. No objections, comments or abstentions.
+
+== Meeting Adjourned at 1:18 PM PST ==
