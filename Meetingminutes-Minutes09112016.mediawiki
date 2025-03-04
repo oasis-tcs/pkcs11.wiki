@@ -1,0 +1,136 @@
+= November 09, 2016 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 8:00PM GMT ==
+* Roll call (Valerie F) - quorum achieved
+
+== Proposed agenda ==
+
+* Roll call
+* Review / approval of the agenda
+* Review of previous meeting minutes (October 26, 2016)
+* Old Business
+** GitHub Repo update
+** V3.0
+*** TLS 1.X text improvements - Dina
+*** DSA text improvements, new mechanism - Dina
+*** SHA1/SHA2 - Darren J
+*** EncryptCancel, DigestCancel, etc - Valerie
+*** C_GenerateRandom - Christian/Dieter
+*** C_renameToken, ChangeLabel and/or ClearToken - Oracle
+*** CKA_UNIQUE_ID - John Leser
+*** Associating Attributes to Wrapped Keys - Graham S.
+*** AEAD - Message Based Encryption Functions - Bob R
+*** AES GCM proposal - Bob R
+*** Extending Function table - Bob R
+**** Forking (remove fork behaviour from standard, add fork_safe flag) - Bob R
+*** C_LoginUser - Hai-May
+*** KMIP mappings - Tim
+* Comments from David Woodhouse - Sue
+* New Business
+** PKCS11 RSA 2017 Interop
+** Cafe press shirts
+* Next meeting date (23 Nov)
+* Late Arrivals
+* Review Action Items
+* Adjourn
+
+===== Motion to approve Agenda =====
+* Tim H Moves, Jeff B seconds, no comments, objections or abstentions. Agenda approved.
+
+==== Motion to approve meeting minutes ====
+* [[Meetingminutes/Minutes26102016|October 26, 2016]]
+* Tim H Moves, Jeff B seconds, no comments, objections or abstentions. Minutes approved.
+
+== Old Business ==
+=== GitHub Repo update ===
+* Still in process - no update
+
+=== v3.0 ===
+==== TLS 1.X text improvements - Dina ====
+* Dina waiting for identifiers from Bob R
+* Tim asked about the status of the previously requested separating the non-TLS related changes from this proposal which hasn't yet happened as we are waiting on that specific item.
+* Dina has not made progress on removal/separation of the non-TLS related items and will work on that.
+
+==== DSA text improvements, new mechanism - Dina ====
+* No updated - deferred
+
+==== SHA1/SHA2 - Darren J ====
+* Ballot passed - included in next spec version.
+
+==== EncryptCancel, DigestCancel, etc - Valerie ====
+* Valerie has made some progress on finding a new owner but nothing to report at this stage.
+
+==== C_GenerateRandom - Deiter & Christian ====
+* No update - deferred
+
+==== C_renameToken, ChangeLabel and/or ClearToken - Oracle ====
+* No update - deferred
+
+==== CKA_UNIQUE_ID - Oracle ====
+* Ballot passed - included in next spec version.
+* Tim noted that an identifier is still required before this can be inserted into the specification
+* Valerie will work with Bob R. to make sure that happens.
+
+==== Associating Attributes to Wrapped Keys - Graham S. ====
+* No update - deferred
+* Tim noted that this is waiting on identifiers from KMIP (related to his other item).
+
+==== AEAD - Message Based Encryption Functions (BobR) ====
+* No update, Bob not in attendance - deferred
+
+==== AES GCM proposal (Bob R) ====
+* As per AEAD
+
+==== Extending Function table (Bob R) ====
+* As per AEAD
+
+==== Forking (remove fork behavior from standard, add fork_safe flag) - Bob R ====
+* As per AEAD
+
+==== C_LoginUser (Hai-May) ====
+* No update - deferred
+
+==== KMIP mappings (Tim H) ====
+* No update - deferred
+
+=== Comments from David Woodhouse ===
+*  No update - deferred
+
+== New Business ==
+=== General ===
+* Valerie requested a status from the editors
+* Chris Z noted that he was incorporating the ballots in his updates to the Specification.
+* Tim H noted that he had received no input for the Profiles
+* Valerie stated that we will begin discussions about a face-to-face meeting around the RSA2017 conference on next week's call
+
+=== RSA 2017 PKCS11 Interop ===
+* Motion to alter the TC's participation in the RSA 2017 Interop as a Showcase (rather than a Demonstration) with Tony acting the interop lead.
+
+==== Motion to alter the TC's participation in the RSA 2017 Interop as a Showcase (rather than a Demonstration) with Tony acting the interop lead. ====
+* Tim H Moves, Jeff B seconds, no comments, objections or abstentions. Motion approved.
+
+=== Cafe Press shirts ===
+* Noted that there were some designs available reflecting OASIS and TC logos
+* Valerie will let Carol (OASIS) know that there is some interest in the items
+
+=== Darren Johnson - ECC ===
+* Asked about the usage and interest in ECC modes/curves
+* Darren to draft a note about what SafeNet are doing and forward it.
+* Valerie to add it as an item at the next meeting
+
+== Next meeting date ==
+* 30th November, 2016 (pushed back a week in light of US Thanksgiving holiday)
+
+==== Motion to change the meeting schedule to 30th November ====
+* Tim H Moves, Jeff B seconds, no comments, objections or abstentions. Motion approved.
+
+=== Action Items ===
+* See Jira - https://issues.oasis-open.org/browse/PKCS/?selectedTab=com.atlassian.jira.jira-projects-plugin:issues-panel
+
+== Call for late arrivals ==
+* Gershon J attendance noted
+
+== Motion to Adjourn ==
+* Tim H Moves, Jeff B seconds, No objections, no comments, no abstentions. Meeting adjourned.
+
+= Meeting Adjourned at 8:46PM GMT =
