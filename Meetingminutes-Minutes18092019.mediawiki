@@ -1,0 +1,77 @@
+= September 18, 2019 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PST ==
+* Roll call (Tony) - quorum achieved.
+* Tony C taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Agenda
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (21 August 2019)
+* V3.0 Items
+** Approach for closing v3.0
+** PR comments review
+** Mechanisms vs header files
+* V3.1
+** Status
+* Comment: C_SetPIN with multiple PINs; authenticated CKO_DATA handling
+* Comment: Suggestion of two new functions in pkcs11-Version 3
+* Comment: Behavior of C_Decrypt in pkcs#11
+* New business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+== Motion to approve Agenda ==
+* Greg S moved, Daniel M seconded. No objections, comments or abstentions. Agenda approved.
+
+== Motion to approve meeting minutes ==
+* [[Meetingminutes/Minutes21082019|August 21, 2019]]
+* Bruce R moved, Daniel M seconded. No objections, additional comments or abstentions. Minutes approved.
+
+== v3.0 Items ==
+* Tony noted the updates Dieter has made to the v3.0 wiki - Thanks to Dieter
+
+=== Approach for closing v3.0 ===
+* Tony C discussed  how we proceed to closing out v3.0 including analysis of the mechanisms vs header fioles (below). In short we need to review and decide if each item is a material change - meaning it is a change that would affect an implementation. 
+* Bob R suggested that if an implementation was built purely from the spec & mechnisms (not the header file) that some documentation changes could be considered material.
+* Tony C - In most cases, given the header file is authoritative, any changes to the spec or mechnisms should allow sufficient assurance that it is non-material so long as the state of the header file is preserved.
+* Tim H noted that a material change is one that would break an existing implementation.
+
+=== PR comments review ===
+* Tony C - At this stage still looking for assistance in closing out 3 of the 4 items (one being the mech vs header which is next) and would endeavour to complete that by next meeting.
+
+=== Mechanisms vs header file ===
+* Tony C walked through analysis posted to list based on work done by Daniel M - thanks to Daniel. There a few items to check but mostly resolved as changes to the Current Mechanisms doc. Pending final review, it appears most will result in non-material changes.
+* Tony C to post updated file to reflector.
+
+== v3.1 ==
+=== Status ===
+* No comments made - review further in next meeting.
+
+== Comment: C_SetPIN with multiple PINs; authenticated CKO_DATA handling ==
+* Tony still working on this one
+
+== Comment: Suggestion of two new functions in pkcs11-Version 3 ==
+* Deferred - review in next meeting
+
+== Comment: Behavior of C_Decrypt in pkcs#11 ==
+* Deferred - review in next meeting
+
+== New business ==
+* None
+
+== Next meeting ==
+* Next meeting will be 2 October 2019.
+
+== Call for late arrivals ==
+* 2 noted 
+
+== Motion to Adjourn ==
+* Tim H moved. Greg S seconded. No objections, comments or abstentions.
+
+== Meeting Adjourned at 1:53 PM PST ==
