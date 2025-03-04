@@ -1,4 +1,5 @@
 = Short Term Work Items =
+__NOTOC__
 
 This page documents short term work items for possible inclusion in the initial (2.40?) version of the PKCS#11 spec produced by this technical committee.
 
