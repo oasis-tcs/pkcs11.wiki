@@ -1,0 +1,104 @@
+= September 20, 2017 Meeting Minutes - DRAFT =
+__NOTOC__
+== Meeting commenced 1:00  PM PST ==
+* Roll call (Bob R.) - quorum achieved.
+* Noted: Geoffrey Hird from MicroFocus attended, but not in roster.
+
+== Proposed agenda ==
+
+* Roll call
+* Review / approval of the agenda
+* Review of previous meeting minutes (September 13, 2017)
+*  V3.0 Items (Other business to be covered in the next meeting)
+*** Items from public review comments on 2.40 Errata (Comments: [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/58032  https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/58032] ) 
+**** Item 12 – make the doc match the header file wrt CK_TLS_MAC_PARAMS (Chris Z) 
+**** Item 13 - ECDH2 derive params are not in the docs, but in the header file. (Tony C)
+**** Item 14 - Definitions of CKK_MD5_HMAC, CKK_RIPEMD128_HMAC and CKK_RIPEMD160_HMAC were merged from draft of v2.30. They were not present in v2.40 and currently are not described in the docs.(TC decided to remove from header file: Bob R) 
+**** Item 17 –  Definitions of CKA_DERIVE_TEMPLATE is completely new in v2.40e1 headers. It was not present in any older version and currently is not described in the docs. This may be a leftover from v2.30 headers (see #2). (Ballot passed - Chris Z)
+**** Item 19 - Definitions of CKD_SHA224_KDF, CKD_SHA256_KDF, CKD_SHA384_KDF, CKD_SHA512_KDF and CKD_CPDIVERSIFY_KDF are completely new in v2.40e1 headers. This may be a leftover from v2.30 headers (see #2). (Bob R)
+**** Item 21 – CKM_TLS12_KDF is present in headers however it is not described in the docs. provide proposal for the proposed documentation content for header file items noted (Tony C)
+** Additional ECC Curves (Darren J) 
+** KMIP Mappings (Tim H) 
+** C_LoginUser (Tim H) 
+** IPsec Derive (Bob R) 
+** Provisioning (Bob R) 
+** SP-800-108 - KDF (Darren J) 
+** GCM/CCM Errors (David G)
+** Array Attributes wording update (Tim)
+** Provisioning (Bob R)
+* Forward planning
+* New business
+* Set next meeting date
+* Call for late arrivals 
+* Adjourn 
+
+===== Motion to approve Agenda =====
+*  Greg moved, Darren seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve meeting minutes ====
+* [[Meetingminutes/Minutes13092017|September 13, 2017]]
+* Greg moved.  Gershon seconded.  No objections, comments or abstentions. Minutes approved.
+
+== V3.0 ==
+=== Items from public review comments on 2.40 Errata 01 that TC wanted to try to take action on for 3.0 - proposals required. ===
+* Comments: [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/58032  https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/58032] ) 
+
+==== Item 12 – make the doc match the header file wrt CK_TLS_MAC_PARAMS (Chris Z)  ====
+* deferred. 
+
+==== Item 13 - ECDH2 derive params are not in the docs, but in the header file. (Tony C) ====
+* deferred.
+
+==== Item 14 - Definitions of CKK_MD5_HMAC, CKK_RIPEMD128_HMAC and CKK_RIPEMD160_HMAC were merged from draft of v2.30. They were not present in v2.40 and currently are not described in the docs.(TC decided to remove from header file: Bob R) ====
+* Bob has made changes, will be uploading soon. As soon as uploaded, will remove from list.
+
+==== Item 17 Definitions of CKA_DERIVE_TEMPLATE is completely new in v2.40e1 headers. It was not present in any older version and currently is not described in the docs. This may be a leftover from v2.30 headers (see #2). (Ballot passed - Chris Z) ====
+* deferred.
+
+==== Item 19 – Definitions of CKD_SHA224_KDF, CKD_SHA256_KDF, CKD_SHA384_KDF, CKD_SHA512_KDF and CKD_CPDIVERSIFY_KDF are completely new in v2.40e1 headers. This may be a leftover from v2.30 headers (see #2). (Bob R) ====
+* Bob posted text in May. https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/60820/SHA_ECC_KDF.doc and https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/60819/GOST_update.doc . 
+* Greg moves to open a ballot to approve these changes for 3.0, Darrin seconds. No objections, abstentions or comments. Motion approved to open a ballot.
+
+==== Item 21 - CKM_TLS12_KDF is present in headers however it is not described in the docs. provide proposal for the proposed documentation content for header file items noted (Tony C) ====
+* deferred.
+
+=== Additional ECC Curves (Darren J) ===
+* Darren: writing 3 lightweight proposals will share with the TC. 2 are ready, and a 3rd will be out shortly. People have different ideal approaches, want to let consensus decide. Please provide early feedback so he can flesh out one for voting.
+
+=== KMIP Mappings (Tim H) ===
+* deferred.
+
+=== IPsec Derive (Bob R) ===
+* Bob hasn’t written anything, yet, and it should be done by now if it was going to go in. Will push to next release.
+
+=== SP-800-108 - KDF (Darren J) ===
+* Been uploaded for awhile, only a small amount of feedback to date.
+* Darren moves to open a ballot for inclusion in 3.0 spec, Greg seconded. No objections, abstentions or comments. Motion approved.
+
+=== GCM/CCM Errors (David G) ===
+* Out for vote, please review and cast your vote.
+
+=== Array Attributes wording update (Tim) ===
+* Deferred.
+
+=== Provisioning (Bob R) ===
+* Greg S moves to open a ballot to approve Bob R's proposal for inclusion in 3.0, Gerry seconded. No objections, abstentions or comments. Motion approved.
+
+== Forward Planning ==
+* Tony hasn't had a chance to set up a call with Bob and Valerie, yet.
+
+== New business ==
+* Review Darren J's EC Key generation proposal for voting next week: https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/60639/EC_KeyGen_w_Extra_Bits.docx
+* Darren: Deprecated CKA_SECONDARY_AUTH mech - why did that get deprecated? How is it meant to work. Bob notes it is context specific. Darren will look into this further. 
+
+== Next meeting ==
+* Let's meet again next week: September 27, 2017. Greg Moves, Darren seconded. No objections, abstentions or comments. Approved.
+
+== Call for late arrivals ==
+* none.
+
+== Motion to Adjourn ==
+* Darren moved. Bruce seconded. No objections, comments or abstentions. Adjourned.
+
+== Meeting Adjourned at  1:35PM PST ==
+
