@@ -1,0 +1,141 @@
+= April 13, 2016 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 8:00PM GMT ==
+ * Roll call (Valerie) - quorum achieved
+
+== Proposed agenda ==
+
+ * Review / approval of the agenda
+ * Review of previous meeting minutes (March 30 , 2016)
+ * V2.40
+  * Errata Process update
+ * Header files
+  * Should we use github? or something to track edits? wiki?
+ * V3.0
+  * Motion to select starting point for 3.0 documents
+  * When/where to set identifiers 
+  * Dina: TLS 1.X text improvements
+  * Dina: DSA text improvements, new mechanism
+  * HMAC general mechanism. Signature length of 0. Issue closed
+  * SHA3/Shake - Bob R
+  * ChaCha20 - Chris Z
+  * Poly1305 - Chris Z
+  * ECDH Key Derivation - Christian
+  * EncryptCancel, DigestCancel, etc - Valerie
+  * C_GenerateRandom - needs owner
+  * C_renameToken, ChangeLabel and/or ClearTOken - Oracle
+  * CKA_UUID - Oracle
+  * Associating Attributes to Wrapped Keys - Graham S.
+  * AEAD - Message Based Encryption Functions (BobR)
+  * AES GCM proposal (Bob R)
+  * Extending Function table (Bob R)
+  * Forking (remove fork behaviour from standard, add fork_safe flag) - needs owner
+  * C_LoginUser (Hai-May)
+  * KMIP mappings - needs owner
+ * NIST CMVP Feedback - Bob R.
+ * New Business
+ * Review Action Items
+ * Adjourn
+
+===== Motion to approve Agenda =====
+ * Tim Moves, Sue G seconds, no comments, objections or abstentions. Agenda approved.
+
+==== Motion to approve meeting minutes ====
+* March 30: https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes16032016
+* Deferred to add motion related to Dina > HMAC
+
+== v2.40  ==
+=== Errata process update ===
+ * No progress - review next week
+
+== Header Files ==
+=== Use of GitHub ===
+ * discussion was held with Chet
+ * existing P11 IPR to remain
+ * Chet & Jamie working on a suitable GitHub Repository
+ * Review next week.
+
+== v3.0 ==
+
+==== Motion to select starting point for 3.0 documents====
+ * Motion use 2.40 Errata document as the starting point for 3.0 documents.
+ * Hai May Moves, Tim seconds, no comments, objections or abstentions. Motion carried.
+
+=== When/where to set identifiers ===
+ * Pending completion of offline discussion - discussion is still ongoing.
+ * Deferred to next week where Valerie will bring a proposal in relation to backwards compatibility with v2.40.
+
+=== Dina: TLS 1.X text improvements ===
+ * Deferred pending proposal
+
+=== Dina: DSA text improvements, new mechanism ===
+ * Deferred pending discussion with Bob R and following proposal
+
+=== HMAC general mechanism. Signature length of 0. Issue closed. ===
+ * Pending updates to previous meeting's minutes
+
+=== SHA3/Shake - Bob R ===
+ * Deferred pending resolution of identifiers discussion
+
+=== ChaCha20 - Chris Z ===
+ * Deferred pending resolution of identifiers discussion
+
+=== Poly1305 - Chris Z ===
+ * Deferred pending resolution of identifiers discussion
+ 
+=== ECDH Key Derivation - Christian ===
+ * Deferred - proposal uploaded but insufficient reviews completed
+
+=== EncryptCancel, DigestCancel, etc - Valerie ===
+ * Deferred - no update
+
+=== C_GenerateRandom - needs owner ===
+ * Dieter & Christian will volunteer to take this and bring forward a proposal
+
+=== C_renameToken, ChangeLabel and/or ClearToken - Oracle ===
+ * Deferred
+
+=== CKA_UUID - Oracle ===
+ * Deferred
+
+=== Associating Attributes to Wrapped Keys - Graham S. ===
+ * Deferred
+
+=== AEAD - Message Based Encryption Functions (BobR) ===
+ * Deferred
+
+=== AES GCM proposal (Bob R) ===
+ * Deferred
+
+=== Extending Function table (Bob R) ===
+ * Deferred
+
+=== Forking (remove fork behavior from standard, add fork_safe flag) - Bob R ===
+ * Deferred
+
+=== C_LoginUser (Hai-May) ===
+ * Deferred
+
+=== KMIP mappings - needs owner ===
+ * Deferred
+
+== NIST CMVP Feedback ==
+ * Ballot yet to be raised
+ * Chris rasied some concerns
+
+== Next meeting date ==
+ *  27th April, 2016
+
+== New Topic ==
+ * Nothing.
+
+=== Action Items ===
+* See Jira - https://issues.oasis-open.org/browse/PKCS/?selectedTab=com.atlassian.jira.jira-projects-plugin:issues-panel
+
+== Call for late arrivals ==
+ * Justin C - Cryptsoft. 
+
+== Motion to Adjourn ==
+ * Tim moves. Chris Z seconds. No objections. No abstentions. Meeting adjourned.
+
+= Meeting Adjourned at 8:29PM GMT =
