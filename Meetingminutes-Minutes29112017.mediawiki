@@ -1,0 +1,84 @@
+= November 29, 2017 Meeting Minutes - DRAFT =
+__NOTOC__
+== Meeting commenced 1:00  PM PST ==
+* Roll call (Tony) - quorum achieved.
+
+== Proposed agenda ==
+
+* Roll call
+* Review / approval of the agenda
+* Review of previous meeting minutes (November 15, 2017)
+* Forward Planning
+*  V3.0 Items (Other business to be covered in the next meeting)
+*** Items from public review comments on 2.40 Errata (Comments: [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/58032  https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/58032] ) 
+**** Item 16 - Definitions of CKM_ECDSA_SHA224, CKM_ECDSA_SHA256, CKM_ECDSA_SHA384 and CKM_ECDSA_SHA512 are completely new in v2.40e1 headers. They were not present in any older version and currently are not described in the docs. This may be a leftover from v2.30 headers (see #2). (Bob R)
+* Additional ECC Curves (Darren J) 
+* Provisioning (Bob R)
+* Drafting Timeframe
+* Comment on comments list (Girish Kumar, CKA_TRUSTED). (https://lists.oasis-open.org/archives/pkcs11-comment/201709/msg00000.html)
+* Letter to NIST regarding AES GCM IV generation (Tony)
+* New business
+* Set next meeting date
+* Call for late arrivals 
+* Adjourn 
+
+===== Motion to approve Agenda =====
+* Bruce R moved, Tim seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve meeting minutes ====
+* [[Meetingminutes/Minutes15112017|November 15, 2017]]
+* Greg S moved. Dieter seconded. No objections, comments or abstentions. Minutes approved.
+
+== Forward Planning ==
+* Executing and moving forward. Ballots all out for remaining items, only one item needs further discussion.
+
+== v3.0 Items ==
+=== Items from public review comments on 2.40 Errata 01 that TC wanted to try to take action on for 3.0 - proposals required. ===
+* Comments: [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/58032  https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/58032] ) 
+
+
+==== Item 16 - Definitions of CKM_ECDSA_SHA224, CKM_ECDSA_SHA256, CKM_ECDSA_SHA384 and CKM_ECDSA_SHA512 are completely new in v2.40e1 headers. They were not present in any older version and currently are not described in the docs. This may be a leftover from v2.30 headers (see #2). (Bob) ====
+* Ballot passed, no negative votes. Just a note about missing hash symbol for PKCS#8.  Valerie noted it was also in another ballot, but she could not find it when it was time to vote.
+
+=== Additional ECC Curves (Darren J) ===
+* ballot passed, no negative votes. Some comments came in from Dieter over email, some naming things and some discussion on OIDs that need further discussion.
+* OID, there is no published OID for this curve. so how do we assign them? we don't want to create more confusion.
+* Tim wonders who uses the algorithm in the wild, are they using the OID?  Can we line up with them, instead of making our own OID.
+* Darren: most protocols have their own method to learn algorithms, not relying on ECC.
+* Tim: so, we either go to a string name approach, or issue our own OIDs? unique to PKCS11? not desirable. 
+* Valerie: why is this a new problem?
+* Darren: most other curves are old and have been in use a long time. These are newer, and people that used them seemed to have no interest in standardizing their OIDs. Various implementations come up with their own.
+* Valerie: could we go to another body and ask for them to issue a standard OID? we are a standard's group, so we could set a standard, maybe.
+* Tim and Darren: But, should we?
+* Dieter: maybe we should have a name based curve method?  Tony asked Dieter if he could make a proposal on this, while the rest of the document editing moves forward.
+* Tony: leave ballot stand as is, amend with follow up based on Dieter's proposal. No concerns voiced with that approach.
+
+=== Provisioning (Bob R) - Ballot approved ===
+* ballot passed, some comments. Comments are minor, can be handled by the editor.
+
+=== Drafting Timeframe ===
+* Tony will take another quick pass through the 3.0 work items. Chris thinks the initial content looks good, he will work on this before the next meeting.
+
+== Comment on comments list (Girish Kumar, CKA_TRUSTED). (https://lists.oasis-open.org/archives/pkcs11-comment/201709/msg00000.html) (Tony) ==
+* Tony still working on this
+
+== Letter to NIST regarding AES GCM IV generation (Tony) ==
+* Tony still working on this 
+
+== New business ==
+* Tony agrees with comments received on CKM_DeriveParams, Was drafted to address just the comment that came in, was not meant to be a complete overhaul of the section.
+** Darren: we need to at least change the mechanism and point to it, or reference existing mechanism. Or, delete the reference? Tim suggesting a simple resolution to remove it. Until we add the other mechanisms, it is just confusing. Should remove and ignore the ballot. Tony will update the wiki to make this clear.
+** Tim moves to remove CK_ECDH2_DeriveParams from the headerfile. Darren seconds. No objections, abstentions or comments. Motion approved.
+
+
+== Next meeting ==
+* Going back to fortnightly, since major proposals are all ready.
+* December 13,2017
+
+== Call for late arrivals ==
+* 1 member
+
+== Motion to Adjourn ==
+* Tim moved. Jeff seconded. No objections, comments or abstentions. Adjourned.
+
+== Meeting Adjourned at 1:37 PM PST ==
