@@ -4,7 +4,7 @@
 #format wiki
 #language en
 }}}
-__NOTOC_
+__NOTOC__
 
 Other things that don't fit easily into the bugs/clarifications sections
 
