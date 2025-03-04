@@ -1,0 +1,114 @@
+= October 26, 2016 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 8:00PM GMT ==
+* Roll call (Bob R) - quorum achieved
+
+== Proposed agenda ==
+
+* Roll call
+* Review / approval of the agenda
+* Review of previous meeting minutes (October 12, 2016)
+* Old Business
+** GitHub Repo update
+** V3.0
+*** TLS 1.X text improvements - Dina
+*** DSA text improvements, new mechanism - Dina
+*** SHA1/SHA2 - Darren J
+*** EncryptCancel, DigestCancel, etc - Valerie
+*** C_GenerateRandom - Christian/Dieter
+*** C_renameToken, ChangeLabel and/or ClearToken - Oracle
+*** CKA_UUID - John Leser
+*** Associating Attributes to Wrapped Keys - Graham S.
+*** AEAD - Message Based Encryption Functions - Bob R
+*** AES GCM proposal - Bob R
+*** Extending Function table - Bob R
+**** Forking (remove fork behaviour from standard, add fork_safe flag) - Bob R
+*** C_LoginUser - Hai-May
+*** KMIP mappings - Tim
+* NIST CMVP Feedback - Co-Chairs
+* Comments from David Woodhouse
+* New Business
+* Next meeting date (26 Oct)
+* Late Arrivals
+* Review Action Items
+* Adjourn
+
+===== Motion to approve Agenda =====
+* Tim Moves, Sue seconds, no comments, objections or abstentions. Agenda approved.
+
+==== Motion to approve meeting minutes ====
+* [[Meetingminutes/Minutes12102016|October 12, 2016]]
+* Tim Moves, Chris seconds, no comments, objections or abstentions. Minutes approved.
+
+== Old Business ==
+=== GitHub Repo update ===
+* Still in process
+
+=== v3.0 ===
+==== TLS 1.X text improvements - Dina ====
+* Bob R to provide an ID for use in an updated draft
+
+==== DSA text improvements, new mechanism - Dina ====
+* No updated - deferred
+
+==== SHA1/SHA2 - Darren J ====
+* Ballot open at https://www.oasis-open.org/apps/org/workgroup/pkcs11/ballot.php?id=3008
+
+==== EncryptCancel, DigestCancel, etc - Valerie ====
+* No update - deferred
+
+==== C_GenerateRandom - Deiter & Christian ====
+* No update - deferred
+
+==== C_renameToken, ChangeLabel and/or ClearToken - Oracle ====
+* No update - deferred
+
+==== CKA_UUID - Oracle ====
+* Ballot open at https://www.oasis-open.org/apps/org/workgroup/pkcs11/ballot.php?id=3009
+
+==== Associating Attributes to Wrapped Keys - Graham S. ====
+* No update - deferred
+
+==== AEAD - Message Based Encryption Functions (BobR) ====
+* Tim to sync up with Bob R
+
+==== AES GCM proposal (Bob R) ====
+* As per AEAD
+
+==== Extending Function table (Bob R) ====
+* As per AEAD
+
+==== Forking (remove fork behavior from standard, add fork_safe flag) - Bob R ====
+* As per AEAD
+
+==== C_LoginUser (Hai-May) ====
+* No update - deferred
+
+==== KMIP mappings (Tim H) ====
+* No update - deferred
+
+=== NIST CMVP Feedback ===
+* Letter has been sent out by OASIS today (26-Oct-2016)
+
+=== Comments from David Woodhouse ===
+* Noted that comments do need a response and much of this should end up in the Usage Guide.
+* Sue agreed to take a stab at addressing some of them.
+
+== New Business ==
+* Darren Johnson pose some questions:
+** IV Generation - SafeNet has been combining the IV generation into the call. Can this be extended to be any mechanism.BobR indicated that this was included in the AES GCM proposal. Perhaps other mechanisms can be modeled off that.
+** Key derivation - NIST SP800-108 has much more flexibility for key derivation mechanisms - can PKCS11 cope with a more flexible approach to key derivation. Bob R indicated that this sounds like a proposal for a generic mechanism. Darren J to provide a proposal. SafeNet had dropped a range of existing mechanisms due to specific exploits.
+
+== Next meeting date ==
+* 9th November, 2016
+
+=== Action Items ===
+* See Jira - https://issues.oasis-open.org/browse/PKCS/?selectedTab=com.atlassian.jira.jira-projects-plugin:issues-panel
+
+== Call for late arrivals ==
+* 1 members noted
+
+== Motion to Adjourn ==
+* Tim H Moves, Sue G seconds, No objections, no comments, no abstentions. Meeting adjourned.
+
+= Meeting Adjourned at 8:26PM GMT =
