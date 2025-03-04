@@ -30,8 +30,8 @@ __NOTOC__
  * Tim moves. Greg seconds. No objections. No abstentions. Minutes approved.
 
 == Motion to approve meeting minutes ==
- * Jan 27: https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes27012016
- * Tim moves. Greg seconds. No objections. No abstentions. Minutes approved.
+* Jan 27: https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes27012016
+* Tim moves. Greg seconds. No objections. No abstentions. Minutes approved.
 
 == v2.40  ==
 
@@ -87,9 +87,9 @@ __NOTOC__
  * Nothing.
 
 === Action Items ===
- * Open action item. Tony to file to Jira.
- * See Jira - https://issues.oasis-open.org/browse/PKCS/?selectedTab=com.atlassian.jira.jira-projects-plugin:issues-panel
- * We will review action items in the face to face meeting. A lot of those are older items for the co-chairs.
+* Open action item. Tony to file to Jira.
+* See Jira - https://issues.oasis-open.org/browse/PKCS/?selectedTab=com.atlassian.jira.jira-projects-plugin:issues-panel
+* We will review action items in the face to face meeting. A lot of those are older items for the co-chairs.
 
 == Call for late arrivals ==
  * Late arrivals noted. MarkJ, JimS, AnthonyB.
