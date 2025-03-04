@@ -1,0 +1,118 @@
+= July 06, 2016 Meeting Minutes  =
+__NOTOC__
+== Meeting commenced 8:00PM GMT ==
+* Roll call (Valerie) - quorum achieved
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Review of previous meeting minutes [[Meetingminutes/Minutes22062016|June 22, 2016]]
+* V2.40
+** Errata Process update
+* GitHub Repo update
+* V3.0
+** When/where to set identifiers
+** TLS 1.X text improvements - Dina
+** DSA text improvements, new mechanism - Dina
+** SHA3/Shake - Bob R
+** ChaCha20 - Chris Z
+** Poly1305 - Chris Z
+** ECDH Key Derivation - Christian
+** EncryptCancel, DigestCancel, etc - Valerie
+** C_GenerateRandom - Christian/Dieter
+** C_renameToken, ChangeLabel and/or ClearTOken - Oracle
+** CKA_UUID - Oracle
+** Associating Attributes to Wrapped Keys - Graham S.
+** AEAD - Message Based Encryption Functions (BobR)
+** AES GCM proposal (Bob R)
+** Extending Function table (Bob R)
+*** Forking (remove fork behavior from standard, add fork_safe flag) - BobR
+** C_LoginUser (Hai-May)
+** KMIP mappings - Tim
+* NIST CMVP Feedback - Tim.
+* New Business
+* Review Action Items
+* Adjourn
+===== Motion to approve Agenda =====
+* Tim Moves, Chris seconds, no comments, objections or abstentions. Agenda approved.
+==== Motion to approve meeting minutes ====
+* June 22, 2016: https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes22062016
+* Tim Moves, Chris seconds, no comments, objections or abstentions. Minutes approved.
+== v2.40  ==
+=== Errata process update ===
+* Approve PKCS11 v2.40 has been approved and is now part of the OASIS PKCS11 Standard
+* Chris Z volunteered to update the reference in the PKCS11 TC wiki
+== GitHub Repo update ==
+* Chris has a GitHub account set up and ready to go with committer rights assigned to Chris & BobR
+* Tim set up a group account for shared ownership 
+* Both agreed OASIS hasn't weighed in about how this should be done, since this won't be official, although Tim noted that the official repository when OASIS sets it up will be done under a group account and most open source is also done as a group. Chris disagrees on various items.
+* No other TC member expressed a view on this
+* Discussion to be taken offline (Valerie, Bob, Chris & Tim) concerning which repository to point to
+== v3.0 ==
+=== When/where to set identifiers ===
+* Standing rule motion has passed and has been checked with TC Admin. Valerie will update the TC public page
+=== TLS 1.X text improvements - Dina ===
+* Dina provided an overview of the changes she drafted
+* Tim noted that the changes made change the implementation that Wan-Teh supplied
+* Dina indicated that Wan-Teh's implementation got jumbled with other proposals and was difficult to understand and didn't do what she was looking for
+* BobR indicated that we should not just change approved implementations
+* Dina questioned the implementation in relation to TLS 1.2 functionality
+* Valerie indicated that Dina's focus was on making the implementation easier
+* Dina described the content that she couldn't find and/or could find no use for or reason for retaining
+* Tim pointed out there is stuff included that isn't TLS specific that really belongs in another document. Dina agreed.
+* BobR checked the implementation to note that some stuff Dina assumed wasn't used or couldn't be used had actually been implemented.
+* Bob & Dina to generate the list of affected items offline and bring it back to the TC
+* Dina once again requested folks to review her document
+=== DSA text improvements, new mechanism - Dina ===
+* No updates - deferred
+=== SHA3/Shake - Bob R ===
+*  No updates - deferred
+=== ChaCha20 - Chris Z ===
+* No updates - deferred
+=== Poly1305 - Chris Z ===
+* No updates - deferred
+=== ECDH Key Derivation - Christian/Deiter ===
+* No feedback received - happy to take it to ballot
+==== Motion to take ECDH Key Derivation to ballot ====
+* Chris Moves, Dieter seconds.No Objections, comments or abstentions. Motion approved.
+* Valerie to initiate ballot
+=== EncryptCancel, DigestCancel, etc - Valerie ===
+* No updates - deferred
+=== C_GenerateRandom - Deiter & Christian ===
+* No updates - deferred
+=== C_renameToken, ChangeLabel and/or ClearToken - Oracle ===
+* No updates - deferred
+=== CKA_UUID - Oracle ===
+* No updates - deferred
+=== Associating Attributes to Wrapped Keys - Graham S. ===
+* No updates - deferred
+* Valerie plans to talk to Graham S before next meeting to see if he's ready to take this to ballot.
+=== AEAD - Message Based Encryption Functions (BobR) ===
+* No updates - deferred
+=== AES GCM proposal (Bob R) ===
+* No updates - deferred
+=== Extending Function table (Bob R) ===
+* No updates - deferred
+=== Forking (remove fork behavior from standard, add fork_safe flag) - Bob R ===
+* Working through feedback - deferred
+=== C_LoginUser (Hai-May) ===
+* No updates - deferred
+=== KMIP mappings (Tim H) ===
+* No updates - deferred
+== NIST CMVP Feedback ==
+* Feedback from John L incorporated
+* Awaiting feedback on Chris' alternative wording approach.
+* Discussion followed
+* Tim to apply grammatical changes prior to ballot
+==== Motion to ballot new CMVP letter with grammatical updated ====
+* Tim moves, Chris seconds. No Objections, comments or abstentions. Motion approved.
+== Next meeting date ==
+* 20th July, 2016
+== New Topic ==
+* Weakened keys for export compliance - do we need to consider deprecating this?
+=== Action Items ===
+* See Jira - https://issues.oasis-open.org/browse/PKCS/?selectedTab=com.atlassian.jira.jira-projects-plugin:issues-panel
+== Call for late arrivals ==
+* 0 members noted
+== Motion to Adjourn ==
+* Tim moves. Greg seconds. No objections, no comments, no abstentions. Meeting adjourned.
+= Meeting Adjourned at 8:58PM GMT =
