@@ -1,0 +1,110 @@
+= June 22, 2016 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 8:00PM GMT ==
+* Roll call (Bob R) - quorum achieved
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Review of previous meeting minutes [[Meetingminutes/Minutes08062016|June 8, 2016]]
+* V2.40
+** Errata Process update
+* Header files/GitHub
+* V3.0
+** When/where to set identifiers
+*** Valerie's proposal
+** TLS 1.X text improvements - Dina
+** DSA text improvements, new mechanism - Dina
+** HMAC general mechanism. Signature length of 0 - Dina
+*** Ballot results
+** SHA3/Shake - Bob R
+** ChaCha20 - Chris Z
+** Poly1305 - Chris Z
+** ECDH Key Derivation - Christian
+** EncryptCancel, DigestCancel, etc - Valerie
+** C_GenerateRandom - Christian/Dieter
+** C_renameToken, ChangeLabel and/or ClearTOken - Oracle
+** CKA_UUID - Oracle
+** Associating Attributes to Wrapped Keys - Graham S.
+** AEAD - Message Based Encryption Functions (BobR)
+** AES GCM proposal (Bob R)
+** Extending Function table (Bob R)
+** Forking (remove fork behaviour from standard, add fork_safe flag) - BobR
+** C_LoginUser (Hai-May)
+** KMIP mappings - Tim
+* NIST CMVP Feedback - Tim.
+* New Business
+* Review Action Items
+* Adjourn
+===== Motion to approve Agenda =====
+* Tim Moves, Chris seconds, no comments, objections or abstentions. Agenda approved.
+==== Motion to approve meeting minutes ====
+* June 8, 2016: https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes08062016
+* Chris Moves, Greg seconds, no comments, objections or abstentions. Minutes approved.
+== v2.40  ==
+=== Errata process update ===
+* Waiting for TC admin to complete
+* If any changes are required to the header files, they need to go through the TC process
+* Dina to provide a proposal to reinstate the "missing" mechanisms
+* Dina indicated the copyright notice on the header files did not pass oracle legal internal review and is working directly with Chet to see if it can be changed.
+* Dina asked what the process was to update the 2.40 header files
+* Tim indicated that this will be a proposal for 3.0
+* Dina indicated she will have to check internally as this will impact oracle products. 
+== Header Files ==
+=== Use of GitHub ===
+* No updates - deferred
+== v3.0 ==
+=== When/where to set identifiers ===
+* No updates - deferred
+=== DSA text improvements, new mechanism - Dina ===
+*  No updates - deferred
+=== TLS 1.X text improvements - Dina ===
+* Dina circulting (internally to Oracle) a proposal will upload to TC when internal review is complete
+=== HMAC general mechanism. Signature length of 0 - Dina ===
+*  No updates - deferred
+=== SHA3/Shake - Bob R ===
+*  No updates - deferred
+=== ChaCha20 - Chris Z ===
+*  No updates - deferred
+=== Poly1305 - Chris Z ===
+*  No updates - deferred
+=== ECDH Key Derivation - Christian/Deiter ===
+*  No updates - deferred
+==== Motion ballot approve ECDH Key Derivation ====
+*  No updates - deferred
+=== EncryptCancel, DigestCancel, etc - Valerie ===
+*  No updates - deferred
+=== C_GenerateRandom - Deiter & Christian ===
+*  No updates - deferred
+=== C_renameToken, ChangeLabel and/or ClearToken - Oracle ===
+*  No updates - deferred
+=== CKA_UUID - Oracle ===
+*  No updates - deferred
+=== Associating Attributes to Wrapped Keys - Graham S. ===
+*  No updates - deferred
+=== AEAD - Message Based Encryption Functions (BobR) ===
+*  No updates - deferred
+=== AES GCM proposal (Bob R) ===
+*  No updates - deferred
+=== Extending Function table (Bob R) ===
+*  No updates - deferred
+=== Forking (remove fork behavior from standard, add fork_safe flag) - Bob R ===
+*  No updates - deferred
+=== C_LoginUser (Hai-May) ===
+*  No updates - deferred
+=== KMIP mappings (Tim H) ===
+*  No updates - deferred
+== NIST CMVP Feedback ==
+* Tim applied updates from John L and left Chris's comments out for comment - no further comments received to date.
+* Tim and Chris would like a view from other team members on Chris's suggested updates as they have a different view on which wording to use.
+* TC Chairs request that all TC members review the two draftings and attend next meeting to resolve a path forward.
+== Next meeting date ==
+* 6th July, 2016
+== New Topic ==
+* none
+=== Action Items ===
+* See Jira - https://issues.oasis-open.org/browse/PKCS/?selectedTab=com.atlassian.jira.jira-projects-plugin:issues-panel
+== Call for late arrivals ==
+* 4 members noted
+== Motion to Adjourn ==
+* Chris moves. Tim seconds. No objections. No abstentions. Meeting adjourned.
+= Meeting Adjourned at 8:26PM GMT =
