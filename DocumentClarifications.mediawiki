@@ -4,7 +4,7 @@
 #format wiki
 #language en
 }}}
-
+__NOTOC__
 This page documents areas where, as one commentator said at the first PKCS #11 TC meeting, "the documentation appears to set things out clearly and then goes on to completely muddle the issue".
 
 == Use of CKA_ID and CKA_LABEL ==
