@@ -3,5 +3,5 @@ Repository for items to be considered in relation to compatibility to developing
 
 == Requirements ==
 {|
-||'''Requirement''' ||'''NIST DOC Reference''' ||'''PKCS#11 Changes REq'd''' ||'''Owner''' ||'''Action Item''' ||'''Due Date''' ||'''Status''' ||
+! '''Requirement''' !! '''NIST DOC Reference''' !! '''PKCS#11 Changes REq'd''' !!'''Owner''' !!'''Action Item''' !! '''Due Date''' !!'''Status'''
 |}
