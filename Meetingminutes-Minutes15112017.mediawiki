@@ -1,0 +1,78 @@
+= November 15, 2017 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00  PM PST ==
+* Roll call (Tony) - quorum achieved.
+
+== Proposed agenda ==
+
+* Roll call
+* Review / approval of the agenda
+* Review of previous meeting minutes (November 8, 2017)
+* Forward Planning
+*  V3.0 Items (Other business to be covered in the next meeting)
+*** Items from public review comments on 2.40 Errata (Comments: [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/58032  https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/58032] ) 
+**** Item 12 – make the doc match the header file wrt CK_TLS_MAC_PARAMS (Chris Z) 
+**** Item 16 - Definitions of CKM_ECDSA_SHA224, CKM_ECDSA_SHA256, CKM_ECDSA_SHA384 and CKM_ECDSA_SHA512 are completely new in v2.40e1 headers. They were not present in any older version and currently are not described in the docs. This 
+
+may be a leftover from v2.30 headers (see #2). (Bob R)
+* Additional ECC Curves (Darren J) 
+* Provisioning (Bob R)
+* Comment on comments list (Girish Kumar, CKA_TRUSTED). (https://lists.oasis-open.org/archives/pkcs11-comment/201709/msg00000.html)
+* New business
+* Set next meeting date
+* Call for late arrivals 
+* Adjourn 
+
+===== Motion to approve Agenda =====
+* Bruce R moved, Gerry S seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve meeting minutes ====
+* [[Meetingminutes/Minutes08112017|November 08, 2017]]
+* Greg S moved. Gerry S seconded. No objections, comments or abstentions. Minutes approved.
+
+== Forward Planning ==
+* V3.0 items to be closed off (or balloted this week)
+* Items that have been balloted (including open ballots) have been removed from the agenda and are now being tracked on the v3.0 wiki.
+* Last items approved for ballot this week will close off the content - task now falls to the document editors to incoporate all changes in the wiki.
+
+== v3.0 Items ==
+=== Items from public review comments on 2.40 Errata 01 that TC wanted to try to take action on for 3.0 - proposals required. ===
+* Comments: [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/58032  https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/58032] ) 
+
+==== Item 12 – make the doc match the header file wrt CK_TLS_MAC_PARAMS (Chris Z)  ====
+* No input from Chriz - moved to next release
+
+==== Item 16 - Definitions of CKM_ECDSA_SHA224, CKM_ECDSA_SHA256, CKM_ECDSA_SHA384 and CKM_ECDSA_SHA512 are completely new in v2.40e1 headers. They were not present in any older version and currently are not described in the docs. This may be a leftover from v2.30 headers (see #2). (Bob) ====
+* Dieter has updated this item and it is now ready for ballot.
+===== Motion to take the proposal for Definitions for ECDSA SHA2 & SHA3 to ballot for inclusion on PKCS#11 v3.0 =====
+* Greg S Moves Dieter B seconds. No objections, comments or abstentions. Motion carried.
+
+=== Additional ECC Curves (Darren J) ===
+* Darren provided a completed proposal for option #3 and it is now ready for ballot. 
+===== Motion to take the proposal for Additional ECC Curves to ballot for inclusion on PKCS#11 v3.0 =====
+* Justin C moves, Gerry S seconded. No objections, comments or abstentions. Motion carried.
+
+=== Provisioning (Bob R) - Ballot approved ===
+* Bob has amended the wiki
+
+== Comment on comments list (Girish Kumar, CKA_TRUSTED). (https://lists.oasis-open.org/archives/pkcs11-comment/201709/msg00000.html) (Tony) ==
+* Tony still working on this
+
+== Letter to NIST regarding AES GCM IV generation (Tony) ==
+* Tony still working on this 
+
+== New business ==
+* Comment on ballot raised for ck_ecdh2-derive-params
+===== Motion to ensure comment made by Bob & Dieter is carried into drafting of the PKCS#11 v3.0 spec by the document editors upon completion of the ballot =====
+* Greg S moves, Gerry S seconded. No objections, comments or abstentions. Motion carried.
+
+== Next meeting ==
+* November 29, 2017
+
+== Call for late arrivals ==
+* 1 member
+
+== Motion to Adjourn ==
+* Bruce moved. Gerry  seconded. No objections, comments or abstentions. Adjourned.
+
+== Meeting Adjourned at 1:25 PM PST ==
