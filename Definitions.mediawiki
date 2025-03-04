@@ -1,4 +1,5 @@
 = PKCS#11 2.40 Definition Conflicts, Errors and Notes =
+__NOTOC__
 
 These are issues that will likely need to be addressed in an PKCS#11 v2.40 amendment.
 
