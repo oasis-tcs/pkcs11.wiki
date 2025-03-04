@@ -1,0 +1,112 @@
+= October 25, 2017 Meeting Minutes - DRAFT =
+__NOTOC__
+== Meeting commenced 1:00  PM PST ==
+* Roll call (Tony) - quorum achieved.
+
+== Proposed agenda ==
+
+* Roll call
+* Review / approval of the agenda
+* Review of previous meeting minutes (September 27, 2017)
+*  V3.0 Items (Other business to be covered in the next meeting)
+*** Items from public review comments on 2.40 Errata (Comments: [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/58032  https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/58032] ) 
+**** Item 12 – make the doc match the header file wrt CK_TLS_MAC_PARAMS (Chris Z) 
+**** Item 13 - ECDH2 derive params are not in the docs, but in the header file. (Tony C)
+**** Item 14 - Definitions of CKK_MD5_HMAC, CKK_RIPEMD128_HMAC and CKK_RIPEMD160_HMAC were merged from draft of v2.30. They were not present in v2.40 and currently are not described in the docs.(TC decided to remove from header file: Bob R) 
+**** Item 17 –  Definitions of CKA_DERIVE_TEMPLATE is completely new in v2.40e1 headers. It was not present in any older version and currently is not described in the docs. This may be a leftover from v2.30 headers (see #2). (Ballot passed - Chris Z)
+**** Item 19 - Definitions of CKD_SHA224_KDF, CKD_SHA256_KDF, CKD_SHA384_KDF, CKD_SHA512_KDF and CKD_CPDIVERSIFY_KDF are completely new in v2.40e1 headers. This may be a leftover from v2.30 headers (see #2). (Bob R)
+**** Item 21 – CKM_TLS12_KDF is present in headers however it is not described in the docs. provide proposal for the proposed documentation content for header file items noted (Tony C)
+**** Item 16 - Definitions of CKM_ECDSA_SHA224, CKM_ECDSA_SHA256, CKM_ECDSA_SHA384 and CKM_ECDSA_SHA512 are completely new in v2.40e1 headers. They were not present in any older version and currently are not described in the docs. This may be a leftover from v2.30 headers (see #2). (Daniel M)
+** Additional ECC Curves (Darren J) 
+** KMIP Mappings (Tim H) 
+** C_LoginUser (Tim H) 
+** Provisioning (Bob R) 
+** SP-800-108 - KDF (Darren J)
+** EC Key generation (Darren J)
+** GCM/CCM Errors (David G)
+** Array Attributes wording update (Tim)
+** Provisioning (Bob R)
+** New comment on comments list (Girish Kumar, CKA_TRUSTED). (https://lists.oasis-open.org/archives/pkcs11-comment/201709/msg00000.html)
+* New business
+* Set next meeting date
+* Call for late arrivals 
+* Adjourn 
+
+===== Motion to approve Agenda =====
+*  Daniel moved, Greg seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve meeting minutes ====
+* [[Meetingminutes/Minutes20092717|September 27, 2017]]
+* Justin moved. Jerry seconded. No objections, comments or abstentions. Minutes approved.
+
+== V3.0 ==
+* Try to close out all proposals this week or next meeting.
+* Please do provide Chris Z on the first pass at the documents.
+** Should be first pass on rolling up the right things wrt header files and early proposals, not current ones.
+* Tony will close loop with Sue and Chris Z this week.
+
+=== Items from public review comments on 2.40 Errata 01 that TC wanted to try to take action on for 3.0 - proposals required. ===
+* Comments: [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/58032  https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/58032] ) 
+
+==== Item 12 – make the doc match the header file wrt CK_TLS_MAC_PARAMS (Chris Z)  ====
+* deferred. 
+
+==== Item 13 - ECDH2 derive params are not in the docs, but in the header file. (Tony C) ====
+* deferred. 
+
+==== Item 14 - Definitions of CKK_MD5_HMAC, CKK_RIPEMD128_HMAC and CKK_RIPEMD160_HMAC were merged from draft of v2.30. They were not present in v2.40 and currently are not described in the docs.(TC decided to remove from header file: Bob R)  Pending upload of new headers ====
+* deferred.
+
+==== Item 17 Definitions of CKA_DERIVE_TEMPLATE is completely new in v2.40e1 headers. It was not present in any older version and currently is not described in the docs. This may be a leftover from v2.30 headers (see #2). (Ballot passed - Chris Z) ====
+* deferred 
+
+==== Item 19 – Definitions of CKD_SHA224_KDF, CKD_SHA256_KDF, CKD_SHA384_KDF, CKD_SHA512_KDF and CKD_CPDIVERSIFY_KDF are completely new in v2.40e1 headers. This may be a leftover from v2.30 headers (see #2). (Bob R) ====
+* deferred
+
+==== Item 21 - CKM_TLS12_KDF is present in headers however it is not described in the docs. provide proposal for the proposed documentation content for header file items noted (Tony C) ====
+* deferred
+
+==== Item 16 - Definitions of CKM_ECDSA_SHA224, CKM_ECDSA_SHA256, CKM_ECDSA_SHA384 and CKM_ECDSA_SHA512 are completely new in v2.40e1 headers. They were not present in any older version and currently are not described in the docs. This may be a leftover from v2.30 headers (see #2). (Daniel M/Bob) ====
+* Daniel: Dieter and himself noticed it was missing from agenda, Bob provided a proposal on May 24, and provided some comments. Someone needs to revive that proposal from May, incorporate or reject the comments.  Tony thought he saw a motion to approve, Valerie thought she saw a ballot - but it was for CKD_SHA224_KDF and friends.   
+* TOny to reach out to Bob R. and see if he could incorporate or reject the comments on his proposal, upload a new draft and move to ballot our next meeting.
+
+=== Additional ECC Curves (Darren J) ===
+* As far as we can tell, Darren has not received further comments on which proposal to pursue, please take a look.
+* Redhat group liked the CFRG OKP
+
+=== KMIP Mappings (Tim H) ===
+* deferred. 
+
+=== SP-800-108 - KDF (Darren J) ===
+* Ballot approved.
+
+=== EC Key generation (Darren J) ===
+* No feedback, other than Dieter's editorial feedback. Darren hadn't seen it, Daniel reports it was sent in August. Darren will look for it and incorporate.
+
+=== GCM/CCM Errors (David G) ===
+* Ballot was passed, wiki needs updated.
+
+=== Array Attributes wording update (Tim) ===
+* deferred. Tony will reach out to Tim.
+
+=== Provisioning (Bob R) ===
+* Ballot approved.
+
+=== New comment on comments list (Girish Kumar, CKA_TRUSTED). (https://lists.oasis-open.org/archives/pkcs11-comment/201709/msg00000.html) (Mark J./Tim) ===
+* Tony will follow up with Mark Johnson and TIm.
+
+== New business ==
+* none.
+
+
+== Next meeting ==
+* Recommending going weekly to close out 3.0. 
+* November 1, 2017
+
+== Call for late arrivals ==
+* Darren and one other noted by Tony.
+
+== Motion to Adjourn ==
+* Darren moved. Greg seconded. No objections, comments or abstentions. Adjourned.
+
+== Meeting Adjourned at 1:27 PM PST ==
