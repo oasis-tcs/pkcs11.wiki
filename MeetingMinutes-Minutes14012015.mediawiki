@@ -37,9 +37,9 @@ __NOTOC__
  * Tim moved, Chris seconded. No objections or abstentions or discussions.
 
 == Approve Previous Meeting Minutes ==
- * [[MeetingMinutes/Minutes03122014|December 03, 2014]]
- * [[MeetingMinutes/Minutes08102014|October 08, 2014]] (they were published late, so could not be voted on in November 05, 2014 meeting and they were differed, but were mistakenly left off of future agendas.
- * Motion to approve both sets of minutes - Tim moved, Chris seconded. No objections or abstentions or discussions.
+* [[MeetingMinutes/Minutes03122014|December 03, 2014]]
+* [[MeetingMinutes/Minutes08102014|October 08, 2014]] (they were published late, so could not be voted on in November 05, 2014 meeting and they were differed, but were mistakenly left off of future agendas.
+* Motion to approve both sets of minutes - Tim moved, Chris seconded. No objections or abstentions or discussions.
 
 == Old Business ==
 === V2.40 ===
