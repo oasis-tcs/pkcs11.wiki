@@ -14,11 +14,11 @@
 |-
 |[http://www.cryptsoft.com/ Cryptsoft] ||[http://www.cryptsoft.com/kmip/ KMIP C Server SDK HSM Integration Module]] [http://www.cryptsoft.com/kmip/ PKCS11 SDK]] ||2014, 2015
 |-
-|[http://www.cryptosense.com/ Cryptosense]] ||[http://cryptosense.com/analyzer/ Cryptosense Analyser] ||2014, 2015
+|[http://www.cryptosense.com/ Cryptosense] ||[http://cryptosense.com/analyzer/ Cryptosense Analyser] ||2014, 2015
 |-
-|[http://www.ftsafe.com/ Feitain]] || - ||2014, 2015
+|[http://www.ftsafe.com/ Feitain] || - ||2014, 2015
 |-
-|[http://www.oracle.com/ Oracle]] ||[http://www.oracle.com/us/products/servers-storage/solaris/index.html Oracle Solaris Cryptographic Framework] ||2014, 2015
+|[http://www.oracle.com/ Oracle] ||[http://www.oracle.com/us/products/servers-storage/solaris/index.html Oracle Solaris Cryptographic Framework] ||2014, 2015
 |-
 ||[http://www.vormetric.com/ Vormetric] ||[http://www.vormetric.com/products/enterprise-key-management/data-security-manager Data Security Manager] ||2014, 2015
 |}
@@ -45,9 +45,9 @@
 |-
 |[https://www.emc.com/domains/rsa/index.htm RSA] || [https://australia.emc.com/security/rsa-data-protection-manager.htm Data Protection Manager]
 |-
-|[https://www.safenet-inc.com/ SafeNet]] || [https://www.safenet-inc.com/data-encryption/hardware-security-modules-hsms/ HSMs]
+|[https://www.safenet-inc.com/ SafeNet] || [https://www.safenet-inc.com/data-encryption/hardware-security-modules-hsms/ HSMs]
 |-
-|[https://www.ncipher.com/ nCipher Security]] || [https://www.ncipher.com/products nCipher Security Products]
+|[https://www.ncipher.com/ nCipher Security] || [https://www.ncipher.com/products nCipher Security Products]
 |-
 |[https://www.vormetric.com/ Vormetric] || [https://www.vormetric.com/products/enterprise-key-management/data-security-manager Data Security Manager]
 |-
