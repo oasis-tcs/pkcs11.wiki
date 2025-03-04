@@ -1,10 +1,12 @@
 = PKCS11 Future  Work Items =
+__NOTOC__
 
 Initially populated with items left on the 2.40/3.0  wiki, some may be done.  TC to review.
 
 {|
-||'''Owners''' || '''Issue Summary''' || '''Detailed Description''' || Link to Proposal ||
-||  .  || Key lookup issues  || Some of this is addressed by the CKA_ID/CKA_LABEL clarification in DocumentClarifications, but at the moment it's far too painful to deal with object lookup, and deletion is even worse (there can be multiple related objects linked to a given object, so saying "Delete the key `MyKey`" requires complex iterated lookups and probing to find associated public keys, private keys, and certificates to delete.||. ||
+! '''Owners''' !! '''Issue Summary''' !! '''Detailed Description''' !! Link to Proposal
+|-
+|  .  || Key lookup issues  || Some of this is addressed by the CKA_ID/CKA_LABEL clarification in DocumentClarifications, but at the moment it's far too painful to deal with object lookup, and deletion is even worse (there can be multiple related objects linked to a given object, so saying "Delete the key <code>MyKey</code>" requires complex iterated lookups and probing to find associated public keys, private keys, and certificates to delete.||.
 |}
 
 == Key lookup issues ==
@@ -29,4 +31,4 @@ Some of the stuff needed to make multiple callers in a single process is longer 
 
 == Authenticated Attributes for Key Wrap ==
 
-In 2.40 a new key mechanism was added to allow key attributes to be included (and authenticated) along with the wrapped key blob using RSA OAEP encryption (CKM RSA AES KEY WRAP). We should have a counterpart using symmetric key encryption, I propose to do it using the new AES GCM mechanism that was also added in 2.40. Full proposal [https://cryptosense.com/resources/pkcs11-authenticated-encryption-key-transport.pdf here]]. 
+In 2.40 a new key mechanism was added to allow key attributes to be included (and authenticated) along with the wrapped key blob using RSA OAEP encryption (CKM RSA AES KEY WRAP). We should have a counterpart using symmetric key encryption, I propose to do it using the new AES GCM mechanism that was also added in 2.40. Full proposal [https://cryptosense.com/resources/pkcs11-authenticated-encryption-key-transport.pdf here]. 
