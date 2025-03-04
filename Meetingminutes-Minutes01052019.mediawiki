@@ -1,0 +1,100 @@
+= May 1, 2019 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PST ==
+* Roll call (Tony) - quorum achieved.
+* Tony C taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (April 24, 2018)
+* ICMC 2019 Interop
+* V3.0 Items
+** Review v3.0 Spec & Mechanisms Status
+*** CKM_Null
+*** HKDF
+*** Outstanding comments
+** Review header files Status
+** Profiles document Status
+** Usage Guide Status
+** Planning to review/complete
+* New business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+== Motion to approve Agenda ==
+* Tim H moved, Gerry S seconded. No objections, comments or abstentions. Agenda approved.
+
+== Motion to approve meeting minutes ==
+* [[Meetingminutes/Minutes24042019|April 24, 2019]]
+* Tim C moved. Hamish seconded. No objections, additional comments or abstentions. Minutes approved.
+
+== ICMC 2019 Interop ==
+* Expect to see meeting invite to the interop subcomittee list.
+
+== v3.0 Items ==
+=== Review V3.0 Spec & Mechanisms ===
+* Dieter uploaded a new version.
+
+==== CKM_NULL ====
+* Dieter provided updated version.
+* Dieter to move to it's own top level heading
+
+==== HKDF ====
+* Dieter provided updated version & allocated identifiers not yet present in header file.
+
+==== Outstanding comments ====
+* Dieter provided updated versions for review.
+
+=== Header files discussion ===
+* Requires update for HKDF item identifiers
+
+=== Profiles document ===
+* CSPRD request submitted
+
+=== Usage guide ===
+* N/A
+
+===== Motion to move Base Specification document to CSPRD & request Public Review =====
+** I move that the OASIS PKCS#11 TC issue OASIS PKCS#11 Base Specification v3.0 WD09 and the associated artefacts packaged together in the PKCS#11 archive at https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/65214/pkcs11-base-v3.0-wd09.docx as the PKCS#11  Base Specification V3.0 Public Review Draft and further direct the Chairs to perform any actions required by the TC Administrator to accomplish that issuance as soon as practicable, noting the docx versions as authoritative. We further approve submitting these documents for a fifteen day public review.
+
+* Tim H Moved. Hamish C seconded. No objections, comments or abstentions. Motion approved
+
+===== Motion to move Historical Mechanisms document to CSPRD & request Public Review =====
+** I move that the OASIS PKCS#11 TC issue OASIS PKCS#11 Historical Mechanisms v3.0 WD01 and the associated artefacts packaged together in the PKCS#11 archive at https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/65216/pkcs11-hist-v3.0-wd01.docx as the PKCS#11 Historical Mechanisms V3.0 Public Review Draft and further direct the Chairs to perform any actions required by the TC Administrator to accomplish that issuance as soon as practicable, noting the docx versions as authoritative. We further approve submitting these documents for a fifteen day public review.
+
+* Tim C moved. Hamish C seconded. No objections, comments or abstentions. Motion approved
+
+===== Motion to move Current Mechanisms document to CSPRD & request Public Review =====
+** Based on the following items being resolved prior to the TC admin request being raised:
+ - The CKM_Null section is moved out of the TLS section and made it's own heading level;
+ - The header file values noted by Dieter Bong in the documents being confirmed and updated in the header files with an appropriate motion to approve the amendment to the motion to approve the header files for publication as a CSPRD document by TC Admin:
+I move that the OASIS PKCS#11 TC issue OASIS PKCS#11 Current Mechanisms v3.0 WD10 Rev2 and the associated artefacts packaged together in the PKCS#11 archive at https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/65215/pkcs11-curr-v3.0-wd10.docx and https://github.com/oasis-tcs/pkcs11/tree/master/working/3-00-current as the PKCS#11 Current Mechanisms V3.0 Public Review Draft and further direct the Chairs to perform any actions required by the TC Administrator to accomplish that issuance as soon as practicable, noting the docx versions as authoritative. We further approve submitting these documents for a fifteen day public review.
+
+* Tim C approved. Greg S seconded. No objections, comments or abstentions. Motion approved
+
+===== Motion to move Amend Submission to PKCS#11 v3.0 header files as submitted for CSPRD =====
+** I move that the OASIS PKCS#11 TC issue OASIS PKCS#11 Header Files v3.0 as noted as an artefact for the PKCS#11 v3.0 Profiles CSPRD request be modified to include the with the identifiers noted by Dieter Bong with the subsequent version in the PKCS#11 GitHub Repository at https://github.com/oasis-tcs/pkcs11/tree/master/working/3-00-current.
+
+* Tim C moved. Daniel M seconded. No objections, comments or abstentions. Motion approved
+
+=== Planning for review/complete ===
+* Assuming all changes are made as noted - we are finished v3.0 
+
+== New business ==
+* None
+
+== Next meeting ==
+* Next meeting will be 8 May 2019. 
+
+== Call for late arrivals ==
+* 1 noted 
+
+== Motion to Adjourn ==
+* Tim C moved. Greg S seconded. No objections, comments or abstentions.
+
+== Meeting Adjourned at 1:53 PM PST ==
