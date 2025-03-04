@@ -1,0 +1,90 @@
+= April 17, 2019 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PST ==
+* Roll call (Tony) - quorum achieved.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (April 3, 2018)
+* ICMC 2019 Interop
+* V3.0 Items
+** Review v3.0 Spec & Mechanisms Status
+*** CKM_Null
+*** HKDF
+*** Outstanding comments
+** Review header files Status
+** Profiles document Status
+** Usage Guide Status
+** Planning to review/complete
+* New business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+== Motion to approve Agenda ==
+* Jerry S moved, Dieter B seconded. No objections, comments or abstentions. Agenda approved.
+
+== Motion to approve meeting minutes ==
+* [[Meetingminutes/Minutes03042019|April 3, 2019]]
+* Daniel M moved. Jerry S seconded. No objections, comments or abstentions. Minutes approved.
+
+== ICMC 2019 Interop ==
+* Tony C: TC Admin has set up interop subcomittee. Tony invited interested members to join.
+* Interop subcomitte meeting to be held next week to sort out technical details for the interop. Tony encouraged participants to join the subcommittee if they haven't already done so.
+* Bruce questioned membership of the subcommittee - Tony responded that it is open to all PKCS#11 TC members
+* Valerie to organise informal get together of TC members at ICMC
+
+== v3.0 Items ==
+=== Review V3.0 Spec & Mechanisms ===
+==== CKM_NULL ====
+* Discussion about approval status for PKCS#11 v3.0 - minutes from F2F still valid regarding CKM_NULL. It just needs a volunteer to draft some small content.
+* Daniel to draft some text for meeting in two weeks ands if nothing is provided by then, the TC will consider making an alternatice motion to push it to PKCS#11 v3.1. Tim will assist Daniel as necessary. The text for the CKM_NULL appears trivial.
+
+==== HKDF ====
+* Work complete
+
+===== Motion to approve HKDF drafting and header file changes for inclusion in PKCS#11 v3.0 =====
+* Bob R approved, Bruce R seconded. No objections, comments or abstentions. Motion approved
+
+==== Outstanding comments ====
+* No comments received beyond https://www.oasis-open.org/apps/org/workgroup/pkcs11/message.php/201904/msg00017.html
+* Tony C called on editors to simply draft apporpriate text and responsibility then falls to the TC members to either comment or approve the text.
+
+=== Header files discussion ===
+* Awaiting final approval with Spec & Mechanisms
+* Header files updated with new items during meeting.
+
+=== Profiles document ===
+* Pending further work but needs 3 issues resolved
+* Bob R to put in CKP_PUBLIC_CERTIFICATES_TOKEN https://www.oasis-open.org/apps/org/workgroup/pkcs11/message.php/201904/msg00018.html
+* Tim H to remove the CKA_USER reference in https://www.oasis-open.org/apps/org/workgroup/pkcs11/message.php/201904/msg00019.html which Bob indicated was probably just a left-over from a much earlier pre-v2.40 proposal
+* Dieter B to fix the typo noted at https://www.oasis-open.org/apps/org/workgroup/pkcs11/message.php/201904/msg00020.html
+
+===== Motion to remove the third option to remove the user from the public profile set =====
+* Bob R approved. Daniel M  seconded. No objections, comments or abstentions. Motion approved
+
+=== Usage guide ===
+* Deferred - John L not present
+
+=== Planning for review/complete ===
+* Work to continue with items for review on next week's call
+* Final review in two weeks and hopefully push to CSD at that point.
+
+== New business ==
+* Question raised (Hamish) regarding members whose company names change and impact on voting rights
+* Tony responded that as per usual TC practice, if all other criteria were met, voting rights would then be established once membership established under correct company name.
+
+== Next meeting ==
+* Next meeting will be 24 April 2019. Noted that this is a public holiday in Australia but quorum should be able to be established.
+
+== Call for late arrivals ==
+* 3 noted
+
+== Motion to Adjourn ==
+* Jerry S moved. Bruce R seconded. No objections, comments or abstentions.
+
+== Meeting Adjourned at 1:53 PM PST ==
