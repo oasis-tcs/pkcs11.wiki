@@ -1,0 +1,81 @@
+= November 28, 2018 Meeting Minutes - Draft =
+__NOTOC__
+== Meeting commenced 1:00 PM PST ==
+* Roll call (Tony) - quorum achieved.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (November 14, 2018)
+* ICMC 2019 Interop
+* OASIS call for 2019 events
+* V3.0 Items
+** Review Spec & Mechanisms V3
+** Profiles document
+** Revisit Function list
+** Update header files
+** HKDF
+** Planning to review/complete
+* New business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+== Motion to approve Agenda ==
+* Daniel moved, Greg seconded. No objections, comments or abstentions. Agenda approved.
+
+== Motion to approve meeting minutes ==
+* [[Meetingminutes/Minutes14112018|November 14, 2018]]
+* Dieter moved. Greg seconded. No objections, comments or abstentions. Minutes approved.
+
+== ICMC 2019 Interop ==
+* Tony: ICMC organisers are happy to feature the event and are working with OASIS now.
+* Tony: Members should consider participating - OASIS will be seeking interest in the coming months.
+
+== OASIS call for 2019 events ==
+* No items noted - we will continue to revisit over the next month or so.
+
+== v3.0 Items ==
+=== Review Spec  & Mechanisms V3 ===
+* Deiter introduced latestr draft - no content or funtion changes - purely formatting and clean up.
+* C_Getfunctionlist in incorporated.
+
+==== Motion to approve current drafting of C_GetFunctioList for inclusion in PKCS#11 v3.0 ====
+* Daniel moved. Bruce seconded. No objections, comments or abstentions. Motion approved.
+
+=== Profiles document ===
+* Deferred
+
+=== Revisit Functions List in headers and update header files overall ===
+* See Spec & Mechanisms discussion
+
+=== Update header files ===
+* Header file license discusison deferred
+
+=== Usage guide ===
+* John L: No update - deferred.
+
+=== HKDF ===
+* Bob posted a range of questions and some proposed answers on list.
+* Dieter & Tony are comfortable with Bob's approach but need further time for review & discussion
+* Tony asked for discussion on list before the next call and will work through it then.
+
+=== Planning for review/complete ===
+* Need to focus on remaining items - will revisit on next call.
+
+== New business ==
+* None
+
+== Next meeting ==
+* Next meeting will be 12 December 2018.
+
+== Call for late arrivals ==
+* 0 noted
+
+== Motion to Adjourn ==
+* Hamish moved. Bruce seconded. No objections, comments or abstentions. Adjourned.
+
+== Meeting Adjourned at 1:17 PM PST ==
