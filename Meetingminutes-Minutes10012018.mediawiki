@@ -1,0 +1,100 @@
+= January 10 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00  PM PST ==
+* Roll call (Bob) - quorum achieved.
+
+== Proposed agenda ==
+
+* Roll call
+* Review / approval of the agenda
+* Review of previous meeting minutes (December 13, 2017)
+*  V3.0 Items (Other business to be covered in the following meetings)
+*** Additional ECC Key Types Ballot
+*** Review Spec V3 from Chris Z
+*** Review Mechanisms V3 form Chris Z
+*** Planning for review/complete
+* Proposal - Salsa20 & CHaCHa20 - Stef M
+* Proposal - Blake2b - Stef M
+* Proposal - X3DH & DoubleRatchet - Stef M
+* Proposal - XEDDSA signateur mechanism - Stef M
+* Comment on comments list (Girish Kumar, CKA_TRUSTED). (Tony C) (https://lists.oasis-open.org/archives/pkcs11-comment/201709/msg00000.html)
+* Comments list query (Timo Teras, ETSI TS 103 097 certificates)
+* Letter to NIST regarding AES GCM IV generation (Tony)
+* PKCS#11 Repository (Tony C)
+* New business
+* Set next meeting date
+* Call for late arrivals
+* Adjourn
+
+===== Motion to approve Agenda =====
+* Daniel moved, Dieter seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve meeting minutes ====
+* [[Meetingminutes/Minutes13122017|December 13, 2017]]
+* Greg moved.  Justin seconded. No objections, comments or abstentions. Minutes approved.
+
+== v3.0 Items ==
+
+=== Additional ECC Key Types Ballot ===
+* Tony opened the 7 day ballot this week. Please take a look and vote.
+
+=== Review Spec V3 from Chris Z, Review Mechanisms V3 form Chris Z ===
+* Tony: Any comments on the ballot?
+* Bob: Some of my comments were more for the larger committee than Chris (editor).  Where are the SHA3 mechanisms for ECC? Bob will check his initial proposal to see if they were there. Dieter thinks it was there. Bob noted most of it was in there, but not for ECC (also missing SHA2 for ECC). Dieter thinks they were missing, but were in other updates to the proposals.
+* Bob: I added some SHA3 CKK, and SHA2 had some boilerplate that SHA3 didn't have - could be handled as editorial.
+* Bob: A bunch of PBE mechs were added, but no SHA3 versions of them. seems like a committee decision if we want to do this? They just need identifiers assigned. Bob is willing to do this. Tony called for objections, none heard. Bob will go ahead.
+* Clarifying comments from Dieter, posted to list
+*** Bob’s ecdsa_sha2_sha3  proposal had (most) constants for SHA2 and SHA3 mechanisms for ECC. I added these in my commented version of Chris’ working draft 3.
+***Both Bob’s proposal and my comments did not include CKD_SHA3_224_KDF, CKD_SHA3_256_KDF, CKD_SHA3_384_KDF and CKD_SHA3_512_KDF. These should still be added to the list in section 2.3.2.
+
+
+=== Planing for review/complete ===
+* Please spend as much time as you can over the next two weeks so we can wrap up discussions in our next meeting.
+
+== Proposal - Salsa20 & CHaCHa20 - Stef M ==
+* All of the four new proposals are linked together. These are stream ciphers. There was already a proposal for ChaCha20, but needed to be ammended since the original was the IETF version, which has problem with nonce reuse and other improvements.  As a side effect, came Salsa20 - it's a cheap add and widely used.
+
+== Proposal - Blake2b - Stef M.==
+* Hash function , allows for code reuse of other hash rounds. Can also be keyed.
+
+== Proposal - XEDDSA signateur mechanism - Stef M ==
+* Darren J introduced new representations of some EC curves, that have different representations than the NIST curves. depending on which representation you use, you can use DH key exchange or a signature with them. However, you need to have one curve that can use one key for key exchange and signature. This is XEDDSA protocol. THis is a precursor of the signal protocol.
+
+== Proposal - X3DH & DoubleRatchet - Stef M ==
+* This is the signal protocol. The extended triple DH is the start of the exchange. This is when two peers start communicating with each other. this needs XEDDSA signature mechanism, to get us a shared derived secret. Protocol is used by things like WhatsApp.
+* Bob: ChaCha and Poly are currently two separate mechanisms. Stef notes ChaCha and Salsa can be used interchangeably, some apps use one or the other.  Bob - we may want to look at the AES CCM/GCM to see if we could have a combined mechanisms. Stef agrees that it may be worth looking at in respect to AEAD manner. Stef will make sure he's following the AEAD proposal
+* Tony: what's the general feeling on these proposals?
+** Tim: They look well formed, and agrees with Bob for wanting to see the AEAD versions as well.
+** Bob: Let's review and consider for 3.10.
+** Valerie: Given our timelines for making a new revision, would we want to consider this for 3.00?
+** Bob: Want to keep our line in the sand and not try to force it last minute into 3.00.
+** Tony: Let's get them ready for ballot and TC can think about 3.00 or 3.10 - also will get Chris Z's input on additional content.
+
+== Comment on comments list (Girish Kumar, CKA_TRUSTED). (Tony) (https://lists.oasis-open.org/archives/pkcs11-comment/201709/msg00000.html) ==
+* No progress this week
+
+== Comments list query (Timo Teras, ETSI TS 103 097 certificates) ==
+* Tony: Folks, please take alook and see if you feel comfortable commenting on it.
+
+== Letter to NIST regarding AES GCM IV generation (Tony) ==
+* No progress this week. (letter was sent, but Tony will check to see if we received a response and if not, see if OASIS will ping)
+
+== PKCS#11 Repository (Tony C) ==
+* Tony to confirm he's got the permissions to move the repository to the OASIS github repo (the OASIS github repo is set up)
+* Valerie wants to make sure the files are reviewed in parallel with the documents, as sometimes inconsistencies are more visible in machine language. (and to make sure consistent with normative text). Tony agrees and hopes to have this done before next meeting
+
+== New business ==
+* none
+
+
+== Next meeting ==
+* January 24, 2018.
+* Bob will be traveling.
+
+== Call for late arrivals ==
+* none announced
+
+== Motion to Adjourn ==
+* Greg moved. Bruce seconded. No objections, comments or abstentions. Adjourned.
+
+== Meeting Adjourned at 1:38 PM PST ==
