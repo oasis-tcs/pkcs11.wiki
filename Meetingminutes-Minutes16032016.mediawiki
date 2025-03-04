@@ -130,7 +130,7 @@ __NOTOC__
 
 === KMIP mappings ===
  *  Deferred
- 
+
 == NIST CMVP feedback, BobR ==
  *  Deferred
 
