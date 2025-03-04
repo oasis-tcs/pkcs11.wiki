@@ -28,7 +28,7 @@ __NOTOC__
 
 == Approve Previous Meeting Minutes ==
 * [[MeetingMinutes/Minutes18032015|March 18, 2015]] - Tim moved, Jim S seconded. No objections or abstentions or discussions.
-* [[MeetingMinutes/Minutes01042015|April 1, 2015]] - Tim moved, Jim S seconded. No objections or abstentions or discussions.
+* [[MeetingMinutes/Minutes02042015|April 1, 2015]] - Tim moved, Jim S seconded. No objections or abstentions or discussions.
 == Old Business ==
 === V2.40 ===
  * BobG: OASIS Ballots have closed – we have all the documents across the line.
