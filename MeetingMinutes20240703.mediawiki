@@ -1,0 +1,76 @@
+= July 3, 2024 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:03 PM PT ==
+* Roll call taken by Valerie F, quorum achieved.
+* Valerie F taking minutes.
+
+=== Attendance ===
+* Attendance: Valerie Fenwick, Bob Relyea, Tony Cox, Jonathan Schulze-Hewett, Darren Johnson, Dieter Bong, Scott Marshall, Tim Hudson
+*
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (June 5, 2024)
+* PKCS#11 v3.2
+** Work Items
+** Action Items
+** Public Comments Items
+* PKCS#11 V3.0 Errata
+* New Business
+* Next Meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Motion: That the agenda for this meeting be approved.
+* Moved: Tim. Seconded: Dieter. No objections, abstentions or comments. Agenda approved.
+
+==== Motion to approve Minutes ====
+* Motion: That the minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes20240605  June 5, 2024] be approved.
+* Moved: Dieter. Seconded: Bob Relyea. No objections, abstentions or comments. Minutes approved.
+
+== PKCS#11 v3.2 ==
+* Items tracked in [https://wiki.oasis-open.org/pkcs11/3.2WorkItems  Wiki]
+
+=== 3.2 Work Items ===
+* Item #6.1: Bob: Dieter has sent a comment on Bob's latest draft. Tim believes they can be considered editorial. Bob agrees they need the new spec names.
+* Dieter moves to accept KEM algorithms Draft 6 with Dieter's email comments incorporated. Tim seconded.  No objections, abstentions or comments. Motion passes.
+*** Reference: Dieter's email comments: https://groups.oasis-open.org/discussion/kem-algs-draft-6-uploaded#bmd0808f54-a12a-4a2e-83b5-adc325a4f938     
+* Item #6.2: Bob:
+*** Tim moves to accept the draft 3 KEM API.  Dieter seconded. No objections, abstentions or comments. Motion passes
+* Item #9 : Tim sent out a proposed change to the XML changes, for profiles. Generally people like it
+* Item #15: Greg will be picking this up shortly.
+* Item #1: Dieter in Dec 2022, we had approved a version.  There was more discussion, and there was a new version 5)   See email from Dieter on June 10 (re-uploaded Version 5 to new portal).  Dieter added a summary of changes. The changes had been discussed in TC meetings, though does not look like we ever officially voted on it. 
+*** Tim moves to approve version 5 Async Process for keygen. Dieter seconded. No objections, abstentions or comments. Motion passes.
+
+
+
+=== 3.2 Action Items ===
+* No Updates.
+
+=== Public Comments Items ===
+* PC Item #1. 
+
+=== Other v3.2 Items ===
+* General: Bob needs to start working on the header file, and people should start reviewing the items they worked on that Dieter has incorporated, to be sure everything looks good.
+* Dieter is working on WD04, and he hopes to finalize before our next meeting.
+* There is a lot of struggle with the current wiki, as it is no longer fully supported by ADMIN.  Some TCs are starting to use Git Wiki functionality. Would be curious if there is migration path.
+
+== PKCS#11 v3.0 Errata ==
+* Paul sent out draft for 30 day review on June 4, 2024. (not May 24, as erroneously recorded in last minutes)
+
+== New Business ==
+* none
+
+== Next Meeting ==
+* Tim moved to set next meeting for July 17. Seconded: Dieter. No objections, abstentions, or comments. Motion passed.
+
+
+== Call for Late Arrivals ==
+* none
+
+==== Motion to Adjourn ====
+* Motion: That the meeting be adjourned.
+* Moved: Tim. Seconded Tony. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned at 1:31 PM PT
