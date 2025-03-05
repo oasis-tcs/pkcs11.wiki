@@ -8,23 +8,15 @@ __NOTOC__
 
  * V2.40
   * Errata process update
-
  * V2.41
   * Next Steps
-
  * V3.0
   * any discussion
-
  * Face to face
-
  * Interop update
-
  * Topics for next call
-
  * New Business
-
  * Review Action Items
-
  * Adjourn
 
 === Motion to approve Agenda ===
@@ -46,7 +38,6 @@ __NOTOC__
  * Valerie would like to consider adding SHA3. Tim concurs. 
  * Valerie. ChaCha20 and Poly - should also be included. BobR agrees.
 
- 
 === New mechanisms ===
  * Handling new mechanisms. What did we discuss?
  * Tim - we discussed this as a separate document and take to committee note draft and then wrap into next spec or at least have it as committee draft.
@@ -96,9 +87,7 @@ __NOTOC__
 == Call for late arrivals ==
  * None
 
- 
 == Motion to Adjourn ==
  * Tim Moves, Greg seconds, no abstentions, no objections. Motion approved
-
  
 = Meeting Adjourned at 8:33PM GMT =
