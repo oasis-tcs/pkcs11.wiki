@@ -1,0 +1,77 @@
+= December 06, 2023 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:01 PM PDT ==
+* Roll call (Bob R) – quorum achieved.
+* Greg S taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (November 08, 2023)
+* PKCS#11 v3.2
+*** Work Items
+*** Action Items
+*** Work Items Deferred from 3.1
+*** Public Comments Items
+* PKCS#11 V3.0 Errata
+* New Business
+*** Kavi Update
+* Next Meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Motion: That the agenda for this meeting be approved.
+* Moved: Time H. Seconded: Hamish C. No objections, abstentions or comments. Agenda approved.
+
+==== Motion to approve Minutes (November 08, 2023) ====
+* Motion: That the minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes20231108  November 08, 2023] be approved.
+* Moved: Jonathan S. Seconded: Greg S. No objections, abstentions or comments. Minutes approved.
+
+== PKCS#11 v3.2 ==
+* Items tracked in [https://wiki.oasis-open.org/pkcs11/3.2WorkItems  Wiki]
+
+=== 3.2 Work Items ===
+* Item #3 - Meeting reviewed the proposal, some changes discussed, Dieter B has notes and will update proposal.
+* Item #6.1 No update.
+* Item #6.2 No update.
+* Item #6.3 No update.
+* Item #9 No update.
+* Item #13 No update.
+* Item #15 No update.
+* Item #16 Hardware Object. Need some way to be able to indicate the RNG is in HW.
+
+=== 3.2 Action Items ===
+* Action #7 - No update.
+
+=== Work Items Deferred Items from 3.1 ===
+* No items outstanding.
+
+=== Public Comments Items ===
+* PC Item #1 GCM and CCM Wrapping - Hamish C Hamish has released draft 6 of a proposal for review on 4-Dec-2023. Since then Darren J has provided feedback nd Hamish intends to update this as draft 7.
+* PC Item #3 C_SetPIN - No Update.
+
+== PKCS#11 v3.0 Errata ==
+* Circulated link to [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/69606/pkcs11-curr-v3.0-E01-WD02.docx  Working Draft 2 of Errata V3.0] in Minutes of the Meeting on 8-Nov-2023.
+
+== New Business ==
+* Kavi Update on 14-Dec discussed
+*** Kavi is the system that OASIS TCs use to record attendance, Maintain a roster of eligible voters, schedule TC meetings, store documents, run ballots, email lists amongst other things. 
+*** The Wiki should remain as it but as we include links to Kavi Documents in the Wiki there is a risk that should a link not be available as a result of the upgrade process then we may have to trace where the document now is and update the Wiki link.
+*** The scheduled update is planned for 14-Dec-2023 and the system may be down for a period of time afterwards until problems are resolved. This may mean that the ability to upload documents may be interrupted for a period until the upgrade is complete.
+*** Greg S to perform an extract of the Roster outputs and Documents that are part of the current V3.2 working process prior to the update in 14-Dec-2023. 
+
+== Next Meeting ==
+* Motion: Next meeting will be January 17.
+* Moved: Tim H. Seconded: Jonathan S. No objections, abstentions, or comments. Motion passed.
+
+== Call for Late Arrivals ==
+* Darren J.
+
+==== Motion to Adjourn ====
+* Motion: That the meeting be adjourned.
+* Moved: Jonathan S. Seconded: Dieter B. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned at 1:57 PM PDT
