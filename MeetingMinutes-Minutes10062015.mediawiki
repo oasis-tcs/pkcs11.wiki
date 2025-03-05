@@ -4,35 +4,28 @@ __NOTOC__
 * Valerie performed roll call, we have quorum. This will be an official meeting.
 
 == Proposed Agenda ==
-1 Opening remarks (co-chairs)
-
-2 Roll call
-
-3 Review / approval of the agenda
-
-4 Review of previous meeting minutes 
-
-5 Old Business 
-* V2.40
-** discussion of normative versus working header files.   
-** Suggestions from Chet on using SVN gate to store header files, and reference them with a committee note.
-* V2.41
-** discussion / motion to create a ballot for  AES-XTS proposal
-** AES GCM IV generation
-** AES GCM & CCM: CKA_VALUE_LEN and C_UnwrapKey (raised by Graham Steel)
-** ECDH key derivation function (raised by Dieter Bong)
-** discussion of responding to question on PKCS comment list
-** update on POSIX discussion
-* v3.0
-** any works items ready for discussion
-
-6 New Business
-* TC Public page
-** Any further comments?
-
-7 Review Action Items
-
-8 Adjourn
+# Opening remarks (co-chairs)
+# Roll call
+# Review / approval of the agenda
+# Review of previous meeting minutes
+# Old Business 
+#* V2.40
+#** discussion of normative versus working header files.   
+#** Suggestions from Chet on using SVN gate to store header files, and reference them with a committee note.
+#* V2.41
+#** discussion / motion to create a ballot for  AES-XTS proposal
+#** AES GCM IV generation
+#** AES GCM & CCM: CKA_VALUE_LEN and C_UnwrapKey (raised by Graham Steel)
+#** ECDH key derivation function (raised by Dieter Bong)
+#** discussion of responding to question on PKCS comment list
+#** update on POSIX discussion
+#* v3.0
+#** any works items ready for discussion
+# New Business
+#* TC Public page
+#** Any further comments?
+# Review Action Items
+# Adjourn
 
 == Opening Remarks ==
 * None
