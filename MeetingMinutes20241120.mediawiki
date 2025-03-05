@@ -1,0 +1,83 @@
+= November 20, 2024 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PT ==
+* Roll call taken by Bob R, quorum achieved.
+* Valerie F took minutes.
+
+=== Attendance ===
+* Attendance: Dieter Bong, Tony Cox, Valerie Fenwick, Scott Marshall, Robert Relyea, Jonathan Schulze-Hewett, Simo Sorce
+
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (November 6, 2024)
+* PKCS#11 v3.2
+** Work Items
+** Action Items
+** Public Comments Items
+* PKCS#11 V3.0 Errata
+* New Business
+* Next Meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Motion: That the agenda for this meeting be approved.
+* Moved: Jonathan. Seconded: Dieter. No objections, abstentions or comments. Agenda approved.
+
+==== Motion to approve Minutes ====
+* Motion: That the minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes20241106   November 6, 2024] be approved.
+* Could not approve, the wiki was down during this meeting.
+
+== PKCS#11 v3.2 ==
+* Items tracked in [https://wiki.oasis-open.org/pkcs11/3.2WorkItems  Wiki]
+*** Could not actively view the work items during the meeting, as the wiki was down.
+
+=== 3.2 Work Items ===
+
+* TLS work items
+*** Dieter posted a new version based on Simo’s latest. Believes he covered items from our last meeting, but could not check the minutes.
+***** Dieter did check against the header files, to make sure no new versions outside of the spec were there. Found structures in 6.39.2 and leveraged those. 
+***** Jonathan sent some comments to the list.
+***** Valerie is a bit hesitant to approve, as Dieter cannot verify against the minutes. Though we don’t know when they will be back up.
+***** Simo was wondering about a deprecation with CKM TLS12 MAC, and make sure we are deprecating all that we want.  Believes we may have discussed last time.
+******* TLS 1.3 went a different direction.
+******* We can mark as deprecated. The identical text is found in other sections. Will remain in header file.
+* CKA_SEED
+*** Bob sent out a few emails on this topic. 
+*** Dieter wants to get an opinion of a colleague regarding PQC. 
+*** Please take a look at the SEED spec and be prepared to vote.
+* WD06 Draft: 
+*** Jonathan sent some comments, some are just editorial suggestions 
+*** Was confused on the Hash ML-DSA signature. Bob is going to take a look.
+***** Could we get rid of “pre-hash” in those titles? Lots of “hash” being repeated.
+
+=== 3.2 Action Items ===
+
+
+=== Public Comments Items ===
+* 
+
+=== Other v3.2 Items ===
+
+* Email from: Robert Künnemann (shared by Darren Johnson)
+*** Outstanding action: Valerie to add the substantive changes to 3.3 work item list.
+
+== PKCS#11 v3.0 Errata ==
+* Pending Jira ticket/action. 
+*** Valerie tried to submit the ticket and discovered the wiki was down.  Could not submit the JIRA, which requires a link to approved minutes.
+
+== New Business ==
+* Simo has a question on ML-DSA. 
+
+== Next Meeting ==
+* Simo moved to set next meeting for December 4, 2024. Seconded: Jonathan. No objections, abstentions, or comments. Meeting date set.
+
+== Call for Late Arrivals ==
+* None.
+
+==== Motion to Adjourn ====
+* Motion: That the meeting be adjourned.
+* Moved: Jonathan. Seconded: Simo. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned 1:27 PM PT.
