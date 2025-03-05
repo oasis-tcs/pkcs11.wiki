@@ -1,0 +1,77 @@
+= March 16, 2022 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PDT ==
+* Roll call (Bob) - quorum achieved.
+* Greg S taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (Mar 2, 2022)
+* Co-chair/Secretary
+** we need a replacement co-editor and co-chair with Tony leaving.
+* PKCS#11 v3.1
+* PKCS#11 v3.2
+** FIPS indicators
+* v3.0 Errata
+* New Business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Jonathan S moved, Greg S seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve Minutes (March 2, 2022) ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes02032022  March 2, 2022] 
+* Greg S moved, Jonathan S seconded. No objections, comments or abstentions. Minutes approved.
+
+==== Motion to Nominate Co-Chair ====
+* No nominations at this point. 
+
+==== Motion to Nominate Co-Editor ====
+* No nominations at this point. 
+
+== PKCS#11 V3.1 ==
+* Tasks Raised - Committee Specification being processed 
+
+== PKCS#11 V3.2 ==
+=== FIPS indicator ===
+* No change to current status
+
+=== 3.2 Work Items ===
+* Proposal #1 - Async Process for Keygen - Jonathan S believe this made it into 3.1 as a return code - to be marked complete
+* Action #2 - Find an Owner for Async Proposal referenced above - Noted by Jonathan S that this could go away as well
+* Action #3 - Appears to be a change in 3.1 which was a change of wording and reference to ECDH_AES Key Wrap - Noted by Hamish C - To be marked as unknown and if no interest in a couple of weeks then we will drop the item.
+* Action #4 - Token support for SHA-2 for OAEP or PSS - To be placed on Agenda for next week
+* Action #5 Add definition for CKA_Transport_Info from CKM_ECDH_Key_Wrap proposal - Dieter B not in the Meeting
+
+=== Deferred Items from 3.1 ===
+* Spec addition for CKA_??? from PR Comment review v2.40 - Oscar S not available
+* GetMechanismInfo related to SHA2 OAEP (as per Action #4 above)
+* NIST - waiting for NIST - expecting that an announcement is due on Post-Quantum.
+
+=== Public Comments ===
+* Some public comments which we will have to address later noted in the Wiki
+
+== v3.0 Errata ==
+* Comments received from Paul Knight, Greg S to process this for next meeting.
+
+== New business ==
+* Hamish C Advised that Entrust will be dropping sponsorship in April.
+* SAM Threshold Sharing Scheme is now an OASIS Standard - Possible mechanism for 3.2.
+
+== Next meeting ==
+* Next meeting will be March  30, 2022
+* Moved Bob R, Seconded Greg S. No objections, comments or abstentions. Next Meeting Scheduled. 
+
+== Call for late arrivals ==
+* One member
+
+==== Motion to Adjourn ====
+* Tim H moved, Hamish C seconded. No objections, comments or abstentions. Meeting adjourned.
+
+== Meeting Adjourned at 1:30 PM PDT ==
