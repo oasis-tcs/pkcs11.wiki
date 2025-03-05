@@ -1,0 +1,76 @@
+= February 2, 2022 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PDT ==
+* Roll call (Bob) - quorum achieved.
+* Greg S taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (Jan 26, 2022)
+* Co-chair
+** we need a replacement co-editor and co-chair with Tony leaving.
+* PKCS#11 v3.1
+** Approve WD-11
+* PKCS#11 v3.2
+** ECH Key Wrap Mechanisms
+** Packing of data structures on non-x86 Windows platforms
+** FIPS indicators
+* v3.0 Errata
+* New Business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Tim H moved, Daniel H seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve Minutes (January 26, 2022) ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes/Minutes01262022   January 26, 2022] 
+* Daniel M moved, Johnathon S seconded. No objections, comments or abstentions. Minutes approved.
+
+==== Motion to Nominate Co-Chair ====
+* No nominations at this point. 
+
+==== Co-Editor ====
+* Noted that a co-editor is also required.
+
+== PKCS#11 V3.1 ==
+=== Approve WD 11 & Profiles ===
+* I move that the TC approve PKCS#11 Specification Version 3.1 Working Draft 11 and PKCS#11 Profiles Version 3.1 Committee Specification draft 01 Update2 along with all associated artifacts packaged together in [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/69566/pkcs11-spec-v3.1-wd11.zip   pkcs11-spec-v3.1-wd11.zip] as a Committee Specification Draft and designate the PDF version of the specification as authoritative.
+* Greg S moved, Hamish C seconded. No objections, comments or abstentions. Motion approved.
+
+NOTE: Due to a technical issue with the inclusions in the zip file this motion was rescinded at the meeting of February 16 and replaced with new motions. [https://wiki.oasis-open.org/pkcs11/MeetingMinutes16022022  Meeting Minutes February 16, 2022]
+
+== PKCS#11 V3.2 ==
+=== ECH Key Wrap Mechanisms ===
+* Motion to accept Daniel's updated draft ecdh_aes_key_wrap_reworked_v3.docx 
+* Johnathan S moved, Dieter B seconded. No objections, comments or abstentions. Motion approved.
+
+=== FIPS indicator ===
+* No change to current status
+
+== v3.0 Errata ==
+* Noted that Errata Process Review Document had been uploaded into repository  in November 2021 asking if the issues listed were material or not. 
+* Please review by next meeting. 
+* Plan to discuss/vote and then ask Editor prepare draft of Errata.
+
+== New business ==
+* Formatting question, Dieter B has uploaded a new proposal for comment at [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/69561/Restructure-PKCS11-DSAwithHashing.docx   Restructure-PKCS11-DSAwithHashing.docx] for Review of the style proposed for future specification.
+* Suggested by the participants who reviewed that this is within the scope of the editors discretion as it does not change the document just formatted in a clearer fashion.
+* Dieter B proposed to continue on with RSA and Hash Functions and to upload a new proposal.
+
+== Next meeting ==
+* Next meeting will be Feb 16, 2022
+* Moved Bob R, Seconded Greg S. No objections, comments or abstentions. Next Meeting Scheduled. 
+
+== Call for late arrivals ==
+* None
+
+==== Motion to Adjourn ====
+* Tim H moved, Daniel M seconded. No objections, comments or abstentions. Meeting adjourned.
+
+== Meeting Adjourned at 1:26 PM PDT ==
