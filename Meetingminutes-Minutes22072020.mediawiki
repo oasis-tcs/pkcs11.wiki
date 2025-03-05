@@ -1,0 +1,76 @@
+= July 22, 2020 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PDT ==
+* Roll call (Tony) - quorum achieved.
+* Tony taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Agenda
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (June 24, 2020)
+* PKCS#11 V3.0 Status
+** Publication Issues
+* PKCS#11 V3.1
+** Wiki Items Review
+*** Updated AES Key Wrap specification (Dieter B.)
+*** CKM_ECDH Key Wrap (Dieter B & Bob R)
+*** CKA ec point discussion (Bob R)
+** F2F Meeting AIs
+* New Business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Greg S moved,  Dieter B seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve Minutes ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes08072020  July 08, 2020]
+* Greg S moved, Jonathan S seconded. No objections, comments or abstentions. Minutes approved.
+
+== PKCS#11 V3.0 Status ==
+* Tony noted that there were some incomplete references but they were being corrected and publication will commence soon.
+
+=== Publication Issues ===
+* Tony noted the email sent by Paul Knight (TC Admin) noting some reference issues
+* Tony to add AI for Tony & Dieter to review these
+** Tony to see if name can be corrected - incorrect spelling of markowitz in acknowledgements.
+
+== PKCS#11 V3.1 ==
+=== Wiki Items Review ===
+
+==== Updated AES Key Wrap specification (Dieter) ====
+* Dieter described the changes contained in the recent update (https://www.oasis-open.org/apps/org/workgroup/pkcs11/document.php?document_id=67499). Compared to the previous version this version picks up an item from Bob R discussion PKCS#7 padding (separate instance for each usage, i.e. for zero padding and PKCS#7 padding. It also discusses deprecating the older mechnisms CKM_AES_KEY_WRAP_PAD in favour of the new methods noted. Additional changes noted (mainly editorial) also included some references to AES_ECDH Key wrapping WRT to padding. Other content also looks at poadding in other instances.
+* Question for Bob R - Have you implemented CKM_RSA_AES_KEY_WRAP and/or ACKM_ECDH_AES_KEY_WRAP? Using zero-padding or PKCS#7 padding? If using PKCS#7 padding, should we use identifiers previously shared by Bob?
+* Bob R Happy to amend identifiers as nothing has been committed for that. 
+* Agreed two operations using PKCS#7 padding can now be dropped (that previously had identifiers allocated).
+
+==== CKM_ECDH Key Wrap ====
+* Uses only KWP mechanism covered in AES Key Wrap. Problem (raised by Timo) isthat the format of the public key is not specified. If we allow both the DER encoding and RAW encoding it becomes quite challenging to split the input when unwrapping. Suggest we look at DER encoding. 
+* Extended discussion was held - requires further discussion. General agreement that we require further clarity in the spec.
+
+==== CKA ec point discussion ====
+* Bob R noted that NSS is sending a DER wrapped EC point unless an alternate variable has been set (in which case it get's changed accordingly). It should be wrapped.
+* Tony to add an AI to clarify spec content in this area - seeking an owner.
+
+=== F2F Meeting AIs ===
+* Tony C deferred AI review.
+
+== New business ==
+*  Darren Johnson noted Key Wrapping clarification email sent to list
+** Members to review for discussion on our next call.
+
+== Next meeting ==
+* Next meeting will be July 22, 2020.
+
+== Call for late arrivals ==
+* 1 noted
+
+== Motion to Adjourn ==
+* Greg S moved. Hamish C seconded. No objections, comments or abstentions. Meeting adjourned.
+
+== Meeting Adjourned at 1:23 PM PDT ==
