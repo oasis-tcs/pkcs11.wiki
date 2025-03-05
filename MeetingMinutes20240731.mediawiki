@@ -1,0 +1,74 @@
+= July 31, 2024 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:02 PM PT ==
+* Roll call taken by Valerie F, quorum achieved.
+* Valerie F taking minutes.
+
+=== Attendance ===
+* Attendance: Valerie Fenwick, Bob Relyea, Scott Marshall, Jonathan Schulze-Hewett, Tim Hudson, Tony Cox, Dieter Bong,  Mike Markowitz
+* Leave of absence: Darren Johnson
+
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (July 17, 2024)
+* PKCS#11 v3.2
+** Work Items
+** Action Items
+** Public Comments Items
+* PKCS#11 V3.0 Errata
+* New Business
+* Next Meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Motion: That the agenda for this meeting be approved.
+* Moved: Tim. Seconded: Jonathan. No objections, abstentions or comments. Agenda approved.
+
+==== Motion to approve Minutes ====
+* Motion: That the minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes20240717  July 17, 2024] be approved.
+* Moved: Tim. Seconded: Dieter. No objections, abstentions or comments. Minutes approved.
+
+== PKCS#11 v3.2 ==
+* Items tracked in [https://wiki.oasis-open.org/pkcs11/3.2WorkItems  Wiki]
+
+=== 3.2 Work Items ===
+* Item #9 : Outstanding items: editorial updates from Dieter.  Valerie would like a little more time to review. 
+* Item #15: Dieter looked at the old version of the usage guide, and noticed there would only be a few edits.
+*** Last version of the document was a Committee Note, would we like to follow that process again? General consensus was to stick with Committee Note, as the document is suggestive and not normative. 
+
+
+=== 3.2 Action Items ===
+* Item #7: No update this meeting, hope to have an update by our next meeting.
+
+=== Public Comments Items ===
+* All addressed.  If we receive comments in our review period, we will need to do a comment disposition guide.  Public comments tracked on our work items were either remaining from earlier specs or general comments that came in that we took time to address.
+
+=== Other v3.2 Items ===
+* Email from: Robert Künnemann (shared by Darren Johnson)
+*** Valerie to add the substantive changes to 3.3 work item list.
+* Header file updates
+*** Bob hopes to get to this before our next meeting.
+
+== PKCS#11 v3.0 Errata ==
+* Valerie needs to file a JIRA ticket.
+
+== New Business ==
+* OpenSSL PKCS #11 module at RedHat
+** Bob's colleague found some inconsistencies with the TLS document, looks like cut & paste errors. Hopefully we can take care of these in 3.2 as editorial.
+** Bob will reach out to TC admin to get his colleague added to TC.
+
+
+== Next Meeting ==
+*  Tim moved to set next meeting for Aug 14. Seconded: Tony. No objections, abstentions, or comments. Meeting date set.
+
+
+== Call for Late Arrivals ==
+* 
+
+==== Motion to Adjourn ====
+* Motion: That the meeting be adjourned.
+* Moved: Tim Seconded: Dieter. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned at 1:20 PM PT
