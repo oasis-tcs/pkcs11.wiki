@@ -1,0 +1,99 @@
+= February 26, 2025 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PT ==
+* Roll call taken by Valerie F, quorum achieved.
+* Valerie F and Mike took minutes.
+
+=== Attendance ===
+* Attendance: Bob Relyea, Valerie Fenwick, Darren Johnson, Dieter Bong, Tim Hudson, Mike Markowitz, Scott Marshall, Simo Sorce
+
+
+
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (February 12, 2025, January 15, 2025)
+* PKCS#11 v3.2
+** Work Items
+** Action Items
+** Public Comments Items
+**** Comment received from Amine Najahi (return values for message digest APIs)
+** Other 3.2 Discussion Items
+* PKCS#11 V3.0 Errata
+* New Business
+* Next Meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Motion: That the agenda for this meeting be approved.
+* Moved: Tim. Seconded: Darren. No objections, abstentions or comments. Agenda approved.
+
+==== Motion to approve Minutes ====
+* Motion: That the minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes20250212   February 12, 2025] be approved.
+* Moved: Tim. Seconded: Simo. No comments. No abstentions. No objections. Minutes approved.
+* Motion: That the minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes20250115   January 15, 2025] be approved.
+* Moved: Michael. Seconded: Dieter. No comments. No abstentions. No objections. Minutes approved.
+
+== PKCS#11 v3.2 ==
+* Items tracked in [https://wiki.oasis-open.org/pkcs11/3.2WorkItems  Wiki]
+
+
+=== 3.2 Work Items ===
+
+
+
+=== 3.2 Action Items ===
+* 
+
+=== Public Comments Items ===
+* 
+
+=== Other v3.2 Items ===
+
+* Comment received from Amine Najahi (return values for message digest APIs)
+*** Comment seems generally reasonable to the committee (comment on earlier) 
+*** Tim moves to move PKCS#11 v 3.2 forward to the next phase, including the return code additions to message digest APIS per the email sent by Amine Najahi.
+***** Darren seconds. Comment from Simo thinks one of the return codes has been included in the latest draft. Bob notes Dieter can make sure it is in all functions. No objections. No abstentions. Motion passed.
+*** Last time we moved from working draft to committee specification draft, we had a zip file that included headerfiles, etc.   Dieter will work on creating that. 
+*** Profiles document is ready, can be included. The one comment from Dieter not included was not clear to Tim, and we resolved in discussion that it was not needed. So the document is ready.
+*** Usage guide was updated for v3.2 by Dieter, ready to publish. 
+*** Will need a zip file for each. Main spec plus header files in once zip.  Profiles in its own zip, usage guide also in own zip.
+
+* Old: Email from: Robert Künnemann (shared by Darren Johnson)
+*** Outstanding action: Valerie to add the substantive changes to 3.3 work item list.
+
+
+
+== PKCS#11 v3.0 Errata ==
+* Errata has been published: https://docs.oasis-open.org/pkcs11/pkcs11-curr/v3.0/errata01/
+
+== New Business ==
+* The 3.3 work items page is published: https://wiki.oasis-open.org/pkcs11/3.3WorkItems
+*** but do we want to start tracking work elsewhere? 
+*** let's use the wiki in our GH.
+***** KMIP example: https://github.com/oasis-tcs/kmip/wiki
+***** New PK11 wiki: https://github.com/oasis-tcs/pkcs11/wiki
+*** Could we had GH Issues? 
+***** Valerie: We had trouble using JIRA issues in the past as a committee, but hopeful with integrated tools we will have better luck.
+***** Example OpenSSL dashboard: https://github.com/orgs/openssl/projects/20/views/11 , https://github.com/orgs/openssl/projects/20/views/13
+*** Tim moves to begin using GH Issues and GH Wiki beginning with 3.3, and to authorize a subcommittee to migrate existing data from the obsolete OASIS wiki.  Michael seconds.
+***** No comments. No abstentions. No objections. Motion passes.
+***** Tim will share contacts from KMIP that did their migration to see if there is something usable.
+* Simo ponders: could we switch to markdown in GH? Given our current normative document is in Word, that may be time consuming to move into Markdown. 
+*** Several of us haven't used this format to edit a document, and would like to see a proof of concept before making a decision 
+*** Tim moves to accept Simo's suggestion to create a proof of concept of our main specification in Markdown (a chapter or two) for us to experience what it may be like to edit and maintain a large document in markdown. Simo seconded. No comments. No abstentions. No objections. Motion passes.
+
+
+
+== Next Meeting ==
+* Tim moved to set next meeting for March 12, 2025. Seconded: Dieter. No objections, abstentions, or comments. Meeting date set.
+
+== Call for Late Arrivals ==
+* None.
+
+==== Motion to Adjourn ====
+* Motion: That the meeting be adjourned.
+* Moved: Tim. Seconded: Darren. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned 1:43 PM PT.
