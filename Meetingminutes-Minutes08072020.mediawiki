@@ -1,0 +1,72 @@
+= July 8, 2020 Meeting Minutes - Draft =
+__NOTOC__
+== Meeting commenced 1:00 PM PDT ==
+* Roll call (Tony) - quorum achieved.
+* Tony taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Agenda
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (June 24, 2020)
+* PKCS#11 V3.0 Status
+* PKCS#11 V3.1
+** Wiki Items Review
+*** CKM_ECDH Key Wrap (Dieter B & Bob R)
+*** Edwards ECC Curve usage in TLS
+** F2F Meeting AIs
+* New Business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Greg S moved,  Jerry S seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve Minutes ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes24062020  June 24, 2020]
+* Hamish C moved, Jerry S seconded. No objections, comments or abstentions. Minutes approved.
+
+== PKCS#11 V3.0 Status ==
+* Tony noted that he had spoken with TC admin and in the absence of clearer instruction, TC Admin just pulled the GitHub release that matched the last CS date. This has exposed a hole in the process - TC Admin are looking into it. Tony thanked Chet & Paul (TC Admin) for the assistance in chasing this down.
+* TC Admin will pull the approved release and simply put an administrative pointer in the final location.
+* Tony also noted that the acknowledgement list was incorrect - TC admin are willing to permit an administrative update.
+* Tony called for a motion to update the acknowledgement list with all members who had participated during the authoring timeframe of the PKCS#11 v3.0 document set (from starter doc through to the ballot to submission of the CoS
+
+==== Motion to update the v3.0 acknowledgements per discussion ====
+* Greg S moved,  Dieter B seconded. No objections, comments or abstentions. Motion approved.
+
+== PKCS#11 V3.1 ==
+=== Wiki Items Review ===
+==== CKM_ECDH Key Wrap ====
+* Dieter is requesting assistance/information for coding and concatenation from those who have implemented it. We either need something that works or we can define it ourselves.
+* Dieter & Bob R - Dieter noted discussion for next week
+
+==== Edwards ECC Curve usage in TLS ====
+* Bob R - Disucssion has been completed with Jakub feeling was that the specification is correct already so no changes needed. No further comments or objections raised in meeting.
+
+=== F2F Meeting AIs ===
+* Tony C deferred AI review.
+
+== New business ==
+* SHA-2 for OAEP/PSS
+** Jonathan noted discussion on email list discussing ho one can determine whether a token supports SHA-2 for OAEP or PSS
+** Robert suggested we could look a profile to clearly define the steps you would need to take to make the determination.
+** Jonathan volunteered to own an action item to investigate this some more.
+
+*  Darren Johnson noted Key Wrapping clarification email sent to list
+** Members to review for discussion on our next call.
+
+== Next meeting ==
+* Next meeting will be July 22, 2020.
+
+== Call for late arrivals ==
+* 0 noted
+
+== Motion to Adjourn ==
+* Dieter B moved. Jerry S seconded. No objections, comments or abstentions. Meeting adjourned.
+
+== Meeting Adjourned at 1:23 PM PDT ==
