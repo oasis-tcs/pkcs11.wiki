@@ -1,0 +1,64 @@
+= September 1, 2021 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PDT ==
+* Roll call (Tony) - quorum achieved.
+* Tony taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Agenda
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (August 18, 2021)
+* PKCS#11 V3.1
+** WD Status
+** Wiki & Actions Items Review (Closing off v3.1)
+*** Line by line review
+* PKCS#11 v3.2
+** FIPS indicator
+* GitHub
+* New Business
+** Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Daniel M moved, Hamish C seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve Minutes (August 18, 2021) ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes18082021  August 18, 2021] 
+* Dieter B moved, Daniel M seconded. No objections, comments or abstentions. Minutes approved.
+
+== PKCS#11 V3.1 ==
+=== WD Status ===
+* Tony C noted that a new WD was under way following last meeting and contained wiki items resolved in that meeting as well some other updates (editorial) noted by Daniel, Dieter and others.
+
+
+=== Wiki & Actions Items Review (Closing off v3.1) ===
+* Item 1 - Bob R And Hamish confirmed complete - Hamish will update that item on the wiki
+* Item 13 - Jonathan sent an email to the list - further discussion required for this item. Will revisit on next call. Check email from Daniel M on Aug 24 for a detailed analysis.
+* Action Item 19 can be closed ad Bob updated the header file following the last meeting. Tony to update the wiki
+
+== PKCS#11 V3.2 ==
+=== FIPS indicator ===
+* No comments so far - discuss next meeting
+* Bob will be presenting this as VERY draft at ICMC this week and will solicit comments to the TC
+
+== Github updates ==
+* no action so far - revisit next meeting
+
+== New business ==
+* Noted the email sent to the comment list and answered by Tim. Tim's response was noted and Bob agreed with the response as given. No further action required.
+
+== Next meeting ==
+* Next meeting will be September 15, 2021.
+
+== Call for late arrivals ==
+* 0 noted
+
+==== Motion to Adjourn ====
+* Daniel M moved. Dieter B seconded. No objections, comments or abstentions. Meeting adjourned.
+
+== Meeting Adjourned at 1:17 PM PDT ==
