@@ -52,7 +52,7 @@ __NOTOC__
 
 === V2.41 ===
 ==== AES-XTS proposal ====
-** Valerie: Ok so for 2.41, which we are still planning to do I would like to Mark Powers has had a proposal out for a few weeks now and he has made the modifications between bit and byte that were requested since the last time we met, so I was wondering if there was anyone that was willing to move to take the AES-XTS proposal to ballot?
+* Valerie: Ok so for 2.41, which we are still planning to do I would like to Mark Powers has had a proposal out for a few weeks now and he has made the modifications between bit and byte that were requested since the last time we met, so I was wondering if there was anyone that was willing to move to take the AES-XTS proposal to ballot?
 * Motion proposed - A Full Majority ballot be created to determine whether the TC accepts the addition of the AES-XTS mechanism to the PKCS #11 Current Mechanisms v2.41 as defined in the proposal https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/55813/latest/AES-XTS.pdf by Mark Powers on 08-June-2015.
 * Tim moves, Dina seconds, No objections or abstentions or discussions.
 * Valerie to raise the ballot
