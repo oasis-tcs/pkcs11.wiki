@@ -4,28 +4,21 @@ __NOTOC__
 * Bob performed roll call, we have quorum. This will be an official meeting.
 
 == Proposed Agenda ==
-1 Opening remarks (co-chairs)
-
-2 Roll call
-
-3 Review / approval of the agenda
-
-4 Review of previous meeting minutes (January 14 & 28, Feb 11 had no quorum)
-
-5 Old Business 
-* RSA Conference
-** Interop 
-** Face to Face
-* V2.40 seminar
-* V2.41 proposals
-* v3.0 Status of outstanding proposals
-* Topics for next call
-
-6 New Business
-
-7 Review Action Items
-
-8 Adjourn
+# Opening remarks (co-chairs)
+# Roll call
+# Review / approval of the agenda
+# Review of previous meeting minutes (January 14 & 28, Feb 11 had no quorum)
+# Old Business 
+#* RSA Conference
+#** Interop 
+#** Face to Face
+#* V2.40 seminar
+#* V2.41 proposals
+#* v3.0 Status of outstanding proposals
+#* Topics for next call
+# New Business
+# Review Action Items
+# Adjourn
 
 == Opening Remarks ==
 * Motion to add a secretary - Tony Cox
@@ -93,10 +86,10 @@ __NOTOC__
 * Tony: No progress yet.
 
 === v3.0 ===
-** BobG: looking at proposals for root of trust in a post-quantum crypto environment. Looking at PKCS11 for infrastructure to provide cryptographic material. If there are any folks who would like to attend a meeting in Gaithersburg to discuss this, please let me know.We need to examine the role that PKCS11 would have in this. Search for Nist post-quantum workshop for details. I'll mention this to the KMIP TC as there are some implications also.
+* BobG: looking at proposals for root of trust in a post-quantum crypto environment. Looking at PKCS11 for infrastructure to provide cryptographic material. If there are any folks who would like to attend a meeting in Gaithersburg to discuss this, please let me know.We need to examine the role that PKCS11 would have in this. Search for Nist post-quantum workshop for details. I'll mention this to the KMIP TC as there are some implications also.
 
 === Topics for next call ===
-** Next call to be scheduled on 18 March 2015
+* Next call to be scheduled on 18 March 2015
 
 == New Business ==
 * Nominations for TC Secretary - Mark Nominates Tony Cox, Dina seconds, no objections, no abstentions. Tony approved as secretary

@@ -4,28 +4,21 @@ __NOTOC__
 * Bob performed roll call, we have quorum. This will be an official meeting.
 
 == Proposed Agenda ==
-1 Opening remarks (co-chairs)
-
-2 Roll call
-
-3 Review / approval of the agenda
-
-4 Review of previous meeting minutes (January 14 & 28, Feb 11 had no quorum)
-
-5 Old Business 
-* RSA Conference
-** Face to Face
-** Interop 
-* V2.40 webinar
-* V2.41 proposals
-* v3.0 Status of outstanding proposals
-* Topics for next call
-
-6 New Business
-
-7 Review Action Items
-
-8 Adjourn
+# Opening remarks (co-chairs)
+# Roll call
+# Review / approval of the agenda
+# Review of previous meeting minutes (January 14 & 28, Feb 11 had no quorum)
+# Old Business 
+#* RSA Conference
+#** Face to Face
+#** Interop 
+#* V2.40 webinar
+#* V2.41 proposals
+#* v3.0 Status of outstanding proposals
+#* Topics for next call
+# New Business
+# Review Action Items
+# Adjourn
 
 == Opening Remarks ==
 * BobG: Bert Kaliski and some colleagues are interested in seeing if their new proposed trust model can fit with PKCS11. I'll circulate a link for folks top review ahead of a discussion at the face to face meeting.
@@ -67,10 +60,10 @@ __NOTOC__
 * No status update on items
 
 === v3.0 ===
-** None
+* None
 
 === Topics for next call ===
-** Dina's inquiry about Oscar So's questions - needs to be discussed at the face to face
+* Dina's inquiry about Oscar So's questions - needs to be discussed at the face to face
 
 == New Business ==
 * None

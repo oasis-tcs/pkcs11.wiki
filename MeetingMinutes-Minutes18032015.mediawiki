@@ -4,28 +4,21 @@ __NOTOC__
 * Bob performed roll call, we have quorum. This will be an official meeting.
 
 == Proposed Agenda ==
-1 Opening remarks (co-chairs)
-
-2 Roll call
-
-3 Review / approval of the agenda
-
-4 Review of previous meeting minutes (January 14 & 28, Feb 11 had no quorum)
-
-5 Old Business 
-* RSA Conference
-** Interop 
-** Face to Face
-* V2.40 webinar
-* V2.41 proposals
-* v3.0 Status of outstanding proposals
-* Topics for next call
-
-6 New Business
-
-7 Review Action Items
-
-8 Adjourn
+# Opening remarks (co-chairs)
+# Roll call
+# Review / approval of the agenda
+# Review of previous meeting minutes (January 14 & 28, Feb 11 had no quorum)
+# Old Business 
+#* RSA Conference
+#** Interop 
+#** Face to Face
+#* V2.40 webinar
+#* V2.41 proposals
+#* v3.0 Status of outstanding proposals
+#* Topics for next call
+# New Business
+# Review Action Items
+# Adjourn
 
 == Opening Remarks ==
 * Motion to add a secretary - Tony Cox
@@ -68,10 +61,10 @@ __NOTOC__
 * BobG: Registration code provided by OASIS for entry into the RSA conference expo - check the OASIOS website for that.
 
 === v3.0 ===
-** None
+* None
 
 === Topics for next call ===
-** Oscar So's questions.
+* Oscar So's questions.
 
 == New Business ==
 * Dina: Asked about 2.40 attributes (modifyable, copyable and destroyable) and how they interplay with sensitive and extractable. How should this look/be used.

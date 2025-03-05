@@ -4,21 +4,21 @@ __NOTOC__
 * Bob performed roll call, we have quorum. This will be an official meeting.
 
 == Proposed Agenda ==
-1 Opening remarks (co-chairs)
-2 Roll call
-3 Review / approval of the agenda
-4 Review of previous meeting minutes (March 18, April 1)
-5 Old Business 
-* V.40 items 
-* RSA Conference
-** Interop 
-* V2.41 items
-* V3.0 Status Items
-* Review outputs from NIST workshop
-* Topics for next call
-6 New Business
-7 Review Action Items
-8 Adjourn
+# Opening remarks (co-chairs)
+# Roll call
+# Review / approval of the agenda
+# Review of previous meeting minutes (March 18, April 1)
+# Old Business 
+#* V.40 items 
+#* RSA Conference
+#** Interop 
+#* V2.41 items
+#* V3.0 Status Items
+#* Review outputs from NIST workshop
+#* Topics for next call
+# New Business
+# Review Action Items
+# Adjourn
 == Opening Remarks ==
 * BobG: Dinner to be started at 6pm
 

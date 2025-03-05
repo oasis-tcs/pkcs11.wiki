@@ -4,29 +4,22 @@ __NOTOC__
 * Valerie performed roll call, we have quorum. This will be an official meeting.
 
 == Proposed Agenda ==
-1 Opening remarks (co-chairs)
-
-2 Roll call
-
-3 Review / approval of the agenda
-
-4 Review of previous meeting minutes 
-
-5 Old Business 
-* V2.40
-** discussion / motion to accept header files
-* V2.41
-** discussion / motion to accept AES-XTS proposal
-** discussion of responding to question on PKCS comment list
-* v3.0 Status of outstanding proposals
-** any works items ready for discussion
-* Topics for next call
-
-6 New Business
-
-7 Review Action Items
-
-8 Adjourn
+# Opening remarks (co-chairs)
+# Roll call
+# Review / approval of the agenda
+# Review of previous meeting minutes 
+# Old Business 
+#* V2.40
+#** discussion / motion to accept header files
+#* V2.41
+#** discussion / motion to accept AES-XTS proposal
+#** discussion of responding to question on PKCS comment list
+#* v3.0 Status of outstanding proposals
+#** any works items ready for discussion
+#* Topics for next call
+# New Business
+# Review Action Items
+# Adjourn
 
 == Opening Remarks ==
 * None
@@ -65,7 +58,7 @@ __NOTOC__
 * John L.:  Volunteered to review the comments.
 
 === v3.0 ===
-** Valerie: Will make time to work with BobR on this.
+* Valerie: Will make time to work with BobR on this.
 
 === Topics for next call ===
 * None
