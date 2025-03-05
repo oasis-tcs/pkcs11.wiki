@@ -1,0 +1,85 @@
+= July 17, 2024 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:02 PM PT ==
+* Roll call taken by Valerie F, quorum achieved.
+* Valerie F taking minutes.
+
+=== Attendance ===
+* Attendance: Valerie Fenwick, Bob Relyea, Dieter Bong, Jonathan Schulze-Hewett, Mike Markowitz, Tim Hudson, Tony Cox, Darren Johnson
+
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (July 3, 2024)
+* PKCS#11 v3.2
+** Work Items
+** Action Items
+** Public Comments Items
+* PKCS#11 V3.0 Errata
+* New Business
+* Next Meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Motion: That the agenda for this meeting be approved.
+* Moved: Tim. Seconded: Dieter. No objections, abstentions or comments. Agenda approved.
+
+==== Motion to approve Minutes ====
+* Motion: That the minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes20240703  July 3, 2024] be approved.
+* Moved: Dieter. Seconded: Jonathan. No objections, abstentions or comments. Minutes approved.
+
+== PKCS#11 v3.2 ==
+* Items tracked in [https://wiki.oasis-open.org/pkcs11/3.2WorkItems  Wiki]
+
+=== 3.2 Work Items ===
+* Item #9 : Tim sent out a proposed change to the XML changes, for profiles. Please check out the new documents that Tim has uploaded
+* Item #15: Can someone else pick this up? the item looks editorial (to remove the usage guide reference from the base spec).  Bob noted that there doesn't seem to be anything wrong with the usage guide, just that it hasn't been republished since 2.40.  There seems to be 2 options: remove references to the guide or re-release the guide. Dieter will take a look and share an opinion. 
+*** To fix the Usage guide, would need to put the Usage Guide into the new template and update references in Usage Guide.  if that looks like too much work, then we can remove references from the base spec.  Tim noted if we do revive the the Usage Guide, we should remove sections 5 and 6, as they are out of date and have lost relevance (in particular section 5). Comparing to KMIP may be more relevant, though is likely already covered by KMIP vendors.
+*** Tim moves that if Dieter does pick up the usage guide, we remove sections 5 (Comparison of Cryptoki and other APIs) and 6 (Deprecated PKCS #11 Functionality) in the update. Dieter seconds. No objections, abstentions or comments. Motion is approved.
+*** Valerie will request a template.
+* Item #18: CK_NULL, adding decapsulate/encapsulate
+Tim moves to accept.  Jonathan seconded. Jonathan. No objections, abstentions or comments. Proposal accepted.
+*** While Dieter was reviewing, he had a question about where to use the NULL mechanism, Bob noted that what is there looks correct and other methods would fail in sofftoken.
+* Item #19: Mechanism vs. Function table improvements: sometimes there is a footnote explaining what SR and VR (SignRecover and VerifyRecover), sometimes no foot note. Used very inconsistently.  There are also some incorrect assignments in the SEED specification (at least back to 2.30, probably longer).  Probably nobody noticed, because everyone knows ECB/CBC are not using this. 
+*** Jonathan moves. Tim seconded. 
+****** Question from Valerie: do we need to do any errata? Dieter: maybe, but by the time we have it done the spec will be out. Tim believes if we make an errata for any other reason, include it, but it's not worth running a full errata.  there is consensus on the errata plan. The motion is approved.
+
+
+
+=== 3.2 Action Items ===
+* Item #7: Could someone else pick this up? The proposal is to add some editorial language on Interoperability issue using OAEP. Mike & Jonathan will pick this up.
+*** https://groups.oasis-open.org/communities/community-home/digestviewer/viewthread?GroupId=2731&MessageKey=bae1c85c-c468-47c2-a57e-32ed5dcb7eca&CommunityKey=922ef643-1e10-4d65-a5ea-018dc7d3f0a4
+
+=== Public Comments Items ===
+* All addressed.  Open item: to create the update on how we addressed each comment.
+
+=== Other v3.2 Items ===
+* Email from: Robert Künnemann (shared by Darren Johnson)
+*** Selected feedback from Robert Künnemann was integrated into WD04(full stop, ulIvFixedBits most significant bits, paragraph break before CKG_GENERATE and CKG_NO_GENERATE, CWrapkey without the capital K)
+*** AEAD encoding of attributes:
+***** The binary encoding is not specified.  Could we use binary serialization from KMIP ? Tim thinks this should be considered, but may be too large for the timeline of 3.2.
+***** Considering which encoding to use is not straightforward. Need to consider who is on the other end, etc. 
+*** Valerie to add the substantive changes to 3.3 work item list.
+* Header file updates
+*** Bob hopes to get to this before our next meeting.
+
+== PKCS#11 v3.0 Errata ==
+* Correction again: Paul sent on Jun 4, but stated the review period from May 24 to June 7 (15 days).  Valerie has reached out re: next steps. Paul has retired.
+
+== New Business ==
+*
+
+== Next Meeting ==
+*  Tim moved to set next meeting for July 31. Seconded: Jonathan. No objections, abstentions, or comments. Meeting date set.
+* Jonathon move to give Darren Johnson a leave of absence for the next meeting.  Tim seconded. No objections, abstentions, or comments. Leave of absence for one meeting passed.
+
+
+== Call for Late Arrivals ==
+* Darren Johnson.
+
+==== Motion to Adjourn ====
+* Motion: That the meeting be adjourned.
+* Moved: Tim. Seconded: Dieter. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned at 1:42 PM PT
