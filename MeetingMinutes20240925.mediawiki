@@ -1,0 +1,73 @@
+= September 25, 2024 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:02 PM PT ==
+* Roll call taken by Bob, quorum achieved.
+* Jonathan took minutes, added to Wiki by Valiere
+
+=== Attendance ===
+* Attendance: Bob Relyea, Scott Marshall, Tony Cox, Tim Hudson, Darren Johnson, Dieter Bong, Simo, Michael Markowitz, Jonathan Schulze-Hewett
+
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (September 11, 2024)
+* PKCS#11 v3.2
+** Work Items
+** Action Items
+** Public Comments Items
+* PKCS#11 V3.0 Errata
+* New Business
+* Next Meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Motion: That the agenda for this meeting be approved.
+* Moved: Dieter. Seconded: Tim. No objections, abstentions or comments. Agenda approved.
+
+==== Motion to approve Minutes ====
+* Motion: That the minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes20240911  September 11, 2024] be approved.
+* Moved: Dieter. Seconded: Jonathan. No comments. No abstentions. No objections. Minutes approved.
+
+== PKCS#11 v3.2 ==
+* Items tracked in [https://wiki.oasis-open.org/pkcs11/3.2WorkItems  Wiki]
+
+=== 3.2 Work Items ===
+
+* Bob says the header files are ready to review (note this isn’t true – see the 3rd item where they’ve decided to rename things)
+* Bob has a new tool that compares the headers to the document. It’s in github. It’s awesome and has found all kinds of issues that Dieter has already fixed.
+* Tim, Bob, and Simo discussed the naming of the PQC signature mechanisms and what they should be. Bob moved to change them from the current CKM_ALG_PREHASH (say CKM_ML_DSA_PREHASH_SHA256) format to CKM_HASH_ALG form (say CKM_HASH_ML_DSA_SHA256). Tim seconded.
+* Tim, Bob, and Simo discussed adding separate key types for the “prehash” vs “not-prehash” variants of ML-DSA and SLH-DSA. Bob and Simo are opposed to separate key types. Tim is slightly in favor of them. No decision was formally made.
+* Tim, Bob, Simo, and Darren discussed whether to include “deterministic” variants as mechanisms. They settled on no, but to add a tri-state value called “variant” that could be “deterministic”, “prefer-hedged”, “hedged”. Bob will write something up for review.
+* Tim, Bob, and Simo discussed whether there should be one mechanism or a mechanism for each parameter set for ML-DSA and SLH-DSA (i.e., just CKM_ML_DSA vs CKM_ML_DSA_44, CKM_ML_DSA_87, etc.). Nothing formal decided but most of the group preferred just the one mechanism.
+
+
+
+=== 3.2 Action Items ===
+
+
+=== Public Comments Items ===
+* 
+
+=== Other v3.2 Items ===
+
+* Email from: Robert Künnemann (shared by Darren Johnson)
+*** Outstanding action: Valerie to add the substantive changes to 3.3 work item list.
+
+== PKCS#11 v3.0 Errata ==
+* Pending Jira ticket/action. 
+
+== New Business ==
+*
+
+== Next Meeting ==
+* Tim moved to set next meeting for Oct 9, 2024. Seconded: Darren. No objections, abstentions, or comments. Meeting date set.
+
+== Call for Late Arrivals ==
+* None.
+
+==== Motion to Adjourn ====
+* Motion: That the meeting be adjourned.
+* Moved: Tim Seconded: Darren. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned 2:15 PM PT
