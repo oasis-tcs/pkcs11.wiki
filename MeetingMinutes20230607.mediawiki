@@ -1,0 +1,73 @@
+= June 07, 2023 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00PM PDT ==
+* Roll call (Bob) – quorum achieved.
+* Greg S taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (May 24, 2023)
+* PKCS#11 V3.1
+* PKCS#11 v3.2
+*** Work Items
+*** Action Items
+*** Work Items Deferred from 3.1
+*** Public Comments Items
+* New Business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Tim H moved, Dieter B seconded. No objections, abstentions or comments. Agenda approved.
+
+==== Motion to approve Minutes (May 24, 2023) ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes20230524  May 24, 2023]
+* Jonathan S moved, Hamish C seconded. No objections, abstentions or comments. Minutes approved.
+* Noted mail may not have been received by all recipients
+
+== PKCS#11 v3.1 ==
+* Ballot closed, now out for public review
+
+== PKCS#11 v3.2 ==
+* Items tracked in [https://wiki.oasis-open.org/pkcs11/3.2WorkItems  Wiki]
+
+=== 3.2 Work Items ===
+* Item #3 - No update.
+* Item #6 (Now in 4 parts below)
+* Item #6.1 KEM Algorithms - latest version of proposal is at [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/70994/pkcs11_kem_algs_draft2.pdf  Kem Algorithms Draft 2] Intention to vote on this at next meeting if acceptable.
+* Item #6.2 KEM API - latest version of proposal is at  [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/71059/pkcs11_kem_draft3.pdf  KEM API Draft 3] Intention to vote on this at next meeting if acceptable.
+* Item #6.3 Post Quantum Signatures - latest version of proposal is at [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/70985/pkcs11_pq_sig_algs_2.pdf  Post Quantum Signature V2] Intention to vote on this at next meeting if acceptable.
+* Item #6.4 Post Quantum Signatures Multipart Solution - Solution 2 is the preferred version and this has been updated to include full set of functions rather than just init  [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/70987/pkcs11_pq_sig_verify_multi_2.pdf  post Quantum Signatures Multipart Solution 2 Draft 2] Intention to vote on this at next meeting if acceptable.
+* Item #9 - No update.
+* Item #10 TLS 1.2 Extended Master Secret – latest Proposal at [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/71058/pkcs11-tls12-extended.pdf  TLS Extended Master Secret Draft 2]  Intention to vote on this at next meeting if acceptable.
+* Item #11 PKCS11 XMSS Support - latest proposal [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/70984/PKCS11_XMSS_SPEC.pdf  XMSS SPEC draft 2]  Intention to vote on this at next meeting if acceptable.
+
+=== 3.2 Action Items ===
+* Action #6 - No Update.
+* Action #7 - No Update.
+
+=== Work Items Deferred Items from 3.1 ===
+* No items outstanding.
+
+=== Public Comments Items ===
+* PC Item #1 GCM and CCM Wrapping - latest proposal at [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/71056/pkcs11-GCM-CCMWrapIVnonceupdate_wd3.pdf  GCM and CCM iv/nonce token generated for wrapping Draft v3]  Intention to vote on this at next meeting if acceptable.
+* PC Item #3 C_SetPIN - Current version of [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/70921/C_SetPINUser-C_InitPINUser-v2a.pdf  C_SetPINUser] Tim has had some feedback and as a result has looked at quorum based Authentication (MofN). This is a result of feedback and how it would effect current proposal - Tim to look at impacts of M of N Current action to hold off on this proposal until this is clear. Also needs to add in comments from Darren J.
+
+== New Business ==
+* None
+
+== Next Meeting ==
+* Motion: Next meeting will be Jun 21.
+* Greg S moved, Tim H seconded. No objections, abstentions, or comments. Motion passed.
+
+== Call for Late Arrivals ==
+* Gerry Stueve, Scott Marshall
+
+==== Motion to Adjourn ====
+* Tim H moved, Jonathan S seconded. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned at 1:21 PM PDT
