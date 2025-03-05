@@ -1,0 +1,68 @@
+= November 18, 2020 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PDT ==
+* Roll call (Tony) - quorum achieved.
+* Tony taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Agenda
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (October 28, 2020)
+* PKCS#11 V3.1
+** PKCS#11 Profiles - Review last update
+** Document merge review/update
+** Wiki Items Review (Closing off v3.1)
+** Meeting AIs (Closing off v3.1)
+* New Business
+** v3.0 Webinar
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Tim H moved, Daniel M & Hamish C seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve Minutes (October 28, 2020) ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes28102020  October 28, 2020] 
+* Greg S moved, Tim H seconded. No objections, comments or abstentions. Minutes approved.
+
+== PKCS#11 V3.1 ==
+=== PKCS#11 Profiles ===
+* No comments or questions raised. Ready to finalise and move to CSD
+
+==== Motion to progress PKCS#11 Profile v3.1 WD03 ====
+* Motion that the TC approve the PKCS#11 Profile v3.1 WD03 (https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/67900/pkcs11-profiles-v3.1-wd03.docx) and all associated artefacts packaged together in https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/67907/pkcs11-profiles-v3.1-wd03.zip as a Committee Specification Draft and designate the .docx version of the specification as authoritative.
+* Tim H Moves, Bob R seconds. No objections, comments or abstentions. Motion passes.
+
+=== Document merge review/update ===
+* Tony walked through update in base spec document (merged in common sections from current mechanisms).
+* Dieter described the changes being made so far to the current mechanisms, noting that the changes were limited to section 2 and visible in markup.
+* Both documents will be amended independently to capture the various wiki items with the full merge happening after that.
+* Tony C walked through a presentation illustrating the merge details. Suggested renaming the "Base Specification" to just "Specification" for v3.1
+* Tony questioned whether the TC needed to publish a V3.1 instance of the Historical mechanisms given that nothing has changed. Bob R agreed this was not needed
+* All agreed that if we skip a Historical Mechanisms v3.1, clear guidance should be given on the wiki page to note that the version was skipped. Item to be revisited for an explicit motion at a later meeting.
+
+=== Wiki & Action Items Review ===
+* TonyC walked through the wiki noting the changes being made as items were adopted in the specification.
+
+== New business ==
+=== v3.0 Webinar ===
+* Tony C has met with the OASIS folks (Dee & Jane) and December 9, 2020 (11am US-PST, 2pm US-EST) has been set for the webinar date.
+* Bob & Tony working through th presentation and the overview to be provided to OASIS to promote the event.
+* OASIS report that they have had very good responses to, and attendance at recent webinars for other TCs.
+* Bob & Tony will provide materials back to the TC prior to the date.
+
+== Next meeting ==
+* Next meeting will be December 2, 2020.
+
+== Call for late arrivals ==
+* 1 noted
+
+== Motion to Adjourn ==
+* Greg S moved. Jerry S & Hamish C seconded. No objections, comments or abstentions. Meeting adjourned.
+
+== Meeting Adjourned at 1:23 PM PDT ==
