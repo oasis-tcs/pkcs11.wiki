@@ -1,0 +1,71 @@
+= April 24, 2024 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PT ==
+* Roll call taken by Valerie, quorum achieved.
+* Valerie F taking minutes.
+
+=== Attendance ===
+* Attendance: Valerie Fenwick, Bob Relyea, Jonathan Schulze-Hewett, Daniel Duenas, Darren Johnson, Dieter Bong
+
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (April 10, 2024)
+* PKCS#11 v3.2
+** Work Items
+** Action Items
+** Public Comments Items
+* PKCS#11 V3.0 Errata
+* New Business
+* Next Meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Motion: That the agenda for this meeting be approved.
+* Moved: Darren. Seconded: Jonathan. No objections, abstentions or comments. Agenda approved.
+
+==== Motion to approve Minutes ====
+* Motion: That the minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes20240410  April 10, 2024] be approved.
+* Moved: Jonathan. Seconded: Darren. No objections, abstentions or comments. Minutes approved.
+
+== PKCS#11 v3.2 ==
+* Items tracked in [https://wiki.oasis-open.org/pkcs11/3.2WorkItems  Wiki]
+
+=== 3.2 Work Items ===
+* Item #6.1: Bob: no updates
+* Item #9 : No updates.
+* Item #15: No updates.  
+* Item #16: No updates. May get pushed to 3.3. Darren and Tim are aligned to move this to 3.3, discussed last meeting & agreement again this meeting.
+Dieter moves.  Darren seconds.  No objections, abstentions or comments. Move to 3.3
+* Item #17: New item (Valerie to add to workitems). SP800 for the KDF. Introduce CK_KEY_HANDLE.   Darren uploaded a proposal after last meeting (subject: Additional Input Key Handles for SP800-108 KDF uploaded). Darren and Dieter have been discussing, and Dieter has made a few suggestions (like making the type generic and not tied to SP800-108.  Darren walked group through the proposal (https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71804&wg_id=922ef643-1e10-4d65-a5ea-018dc7d3f0a4).
+*** TC looked at section 1.1.2 (Key Derivation Attribution Rules), regarding CKA_ALWAYS_SENSITIVE and CKA_SENSITIVE. Decision: Extractible & sensitive can be set to any attribute in the template, if they are omitted, then they are inherited. Darren will incorporate feedback and upload for our next meeting, hopefully for a quick vote.  Please include proposed header file changes as well. 
+* Bob will start working on header file updates for previously approved items.
+
+=== 3.2 Action Items ===
+* No Updates.
+
+=== Public Comments Items ===
+* PC Item #1. 
+*** Darren followed up directly with the commentor, but saw a notice that the comment alias had not migrated, yet.  Will try some test emails.
+
+
+== PKCS#11 v3.0 Errata ==
+* JIRA filed, no update from admin, yet.
+
+== New Business ==
+* none
+
+== Next Meeting ==
+* Motion: set next meeting for May 8, 2024
+* Dieter moved to set next meeting for May 8. Seconded: Jonathan. No objections, abstentions, or comments. Motion passed.
+*** Only comments: that is RSA week. Let folks know if you will be there!
+
+== Call for Late Arrivals ==
+* 
+
+==== Motion to Adjourn ====
+* Motion: That the meeting be adjourned.
+* Moved: Jonathan. Seconded Darren. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned at 1:41 PM PT
