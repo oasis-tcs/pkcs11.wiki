@@ -1,0 +1,72 @@
+= January 17, 2024 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:03 PM PDT ==
+* Roll call (Bob R) – quorum achieved.
+* Greg S taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (December 06, 2023)
+* PKCS#11 v3.2
+*** Work Items
+*** Action Items
+*** Work Items Deferred from 3.1
+*** Public Comments Items
+* PKCS#11 V3.0 Errata
+* New Business
+* Next Meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Motion: That the agenda for this meeting be approved.
+* Moved: Greg S. Seconded: Hamish C. No objections, abstentions or comments. Agenda approved.
+
+==== Motion to approve Minutes (December 06, 2023) ====
+* Motion: That the minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes20231206  December 06, 2023] be approved.
+* Moved: Greg S. Seconded: Hamish C. No objections, abstentions or comments. Minutes approved.
+
+== PKCS#11 v3.2 ==
+* Items tracked in [https://wiki.oasis-open.org/pkcs11/3.2WorkItems  Wiki]
+
+=== 3.2 Work Items ===
+* Item #3 Dieter has made updates to the proposal and is ready to be uploaded pending Kavi updates - to be uploaded for review by TC.
+* Item #6.1 KEM Draft. Bob has taken a look at all the suggestions and comments and has begun making changes - people have been suggesting taking a look at the authenticated key exchange and was wondering about having a single API for both authenticated and regular key exchange like OpenSSL.
+* Item #6.2 No update.
+* Item #6.3 No update.
+* Item #9 No update.
+* Item #13 No update.
+* Item #15 No update.
+* Item #16 Hardware Object. Need some way to be able to indicate the RNG is in HW. suggested Tim H as temp owner (responsible for helping to find a permanent owner)
+
+=== 3.2 Action Items ===
+* Action #7 - No update.
+
+=== Work Items Deferred Items from 3.1 ===
+* No items outstanding.
+
+=== Public Comments Items ===
+* PC Item #1 GCM and CCM Wrapping - Hamish C Hamish has released V7 with very minor changes as a result of Darren's comments which have now been adressed. Greg S to have a review with the previous versions to see if the changes have been applied and if so then we should be in a position to vote on this next week.
+* PC Item #3 C_SetPIN - No Update.
+
+== PKCS#11 v3.0 Errata ==
+* Discussed format of 3.0 Errata - Dieter has had a look at the Errata draft and noted that there is a minor change to correct the specification. Noted by Tony C that the format of the Errata should be in the format of the original format. Dieter to share the updated Errata Document he has updated.
+
+== New Business ==
+* Requested to add in the html link for this meeting in the meeting invite. (https://us02web.zoom.us/j/8760296399?pwd=WGZDTXU3ZVAwVXRoODJvbHRJM01Zdz09)
+
+== Next Meeting ==
+* Motion: Next meeting will be January 31.
+* Moved: Dieter B. Seconded: Valerie F. No objections, abstentions, or comments. Motion passed.
+
+== Call for Late Arrivals ==
+* None
+
+==== Motion to Adjourn ====
+* Motion: That the meeting be adjourned.
+* Moved: Dieter B. Seconded: Tony C & Valerie F. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned at 1:23 PM PDT
