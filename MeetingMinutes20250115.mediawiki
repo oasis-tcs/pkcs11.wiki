@@ -1,0 +1,77 @@
+= January 15, 2025 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PT ==
+* Roll call taken by Bob R, quorum achieved.
+* Mike took minutes.
+
+=== Attendance ===
+* Attendance:  Bob Relyea, Dieter Bong, Mike Markowitz, Simo Sorce, Tim Hudson, Darren Johnson, Scott Marshall
+
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (December 18, 2024)
+* PKCS#11 v3.2
+** Work Items
+** Action Items
+** Public Comments Items
+* PKCS#11 V3.0 Errata
+* New Business
+* Next Meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Motion: That the agenda for this meeting be approved.
+* Moved: Tim. Seconded: Darren. No objections, abstentions or comments. Agenda approved.
+
+==== Motion to approve Minutes ====
+* Motion: That the minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes20241218   December 18, 2024] be approved.
+* Moved: Darren. Seconded: Bob. No comments. No abstentions. No objections. Minutes approved.
+
+== PKCS#11 v3.2 ==
+* Items tracked in [https://wiki.oasis-open.org/pkcs11/3.2WorkItems  Wiki]
+
+
+=== 3.2 Work Items ===
+* Darren moved to make the suggested PQ algorithm changes, to rename identifiers with a “HASH” prefix and add a hedge parameter. Tim seconded. No objections, abstentions or comments. Motion approved.
+* Darren moved that CKA_SEED in ML-KEM, SLH-DSA, ML-DSA be changed to a Byte array from its current specification as a Big integer (following FIPS 203-205). Tim seconded.
+Dieter pointed out that this has already been done for ML-KEM and SLH-DSA, so motion was amended to apply only to ML-DSA. No objections, abstentions or further comments. Motion approved.
+* Tim moved that, absent NIST changing their spec and making SEED mandatory in ML-DSA private keys, we will not make it so simply to conform with current misguided IETF thinking. Bob seconded. No objections, abstentions or comments. Motion approved.
+* Bob moved that we accept the proposed CKA_SEED changes in ML-DSA/ML-KEM private keys modulo Darren’s correction regarding some editorial changes:
+*** #317 Table 281 (line 17090): change footnote references on CKA_SEED from 4,5,7 to 4,6,7 and change the Data Type from Big integer to Byte array.
+*** #319 add CKA_SEED provider attribute in ML-DSA key gen.
+* Tim moved to handle Simo’s objection to CKA_VALIDATION_FLAG (e.g., in Table 34) being too close to CKA_VALIDATION_FLAGS (e.g., in Table 26) by changing the former identifier to CKA_OBJECT_VALIDATION_FLAGS (in parallel with CK_SESSION_VALIDATION_FLAGS). Simo seconded. No objections, abstentions or comments. Motion approved.
+* Darren moved to remove prior restrictions and allow ML-DSA to be used with C_VerifyInit. Tim seconded. No objections, abstentions or comments. Motion approved.
+
+
+=== 3.2 Action Items ===
+
+
+=== Public Comments Items ===
+* 
+
+=== Other v3.2 Items ===
+
+* General: Bob urged members to review the 3.2 v8 draft before the next meeting. Bob also reported, in response to a question from Simo, that wor
+* Email from: Robert Künnemann (shared by Darren Johnson)
+*** Outstanding action: Valerie to add the substantive changes to 3.3 work item list.
+
+== PKCS#11 v3.0 Errata ==
+* no update, Valerie is out.
+
+== New Business ==
+
+
+== Next Meeting ==
+* Bob will not be available on Jan 29.
+* Tim moved to set next meeting for Jan 29, 2025, if Valerie is available, otherwise on Feb 12. Seconded: Darren. No objections, abstentions, or comments. Meeting date set.
+
+== Call for Late Arrivals ==
+*.
+
+==== Motion to Adjourn ====
+* Motion: That the meeting be adjourned.
+* Moved: Bob. Seconded:Dieter. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned 2:03 PM PT.
