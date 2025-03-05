@@ -38,19 +38,13 @@ __NOTOC__
 == v2.40  ==
 
 === Errata process update ===
-* Bob G provided an update on the Errata process. Tim has made updats to the header files. BobG hopes to omplete the last of his changes
- this week and get them to Tim for review. There will be three documents - the Errata, the revised specification and the header 
- file document. 
- Intent is to have the documents ready for review by the TC within the next 2 weeks.
-* Tim provided an update on the header file status. Also indicated the CK_DEFINE_FUNCTION should be removed from the spec
- as it has never been used in the header files and the specification usage of it is wrong.
- included in the header files to date.
+* Bob G provided an update on the Errata process. Tim has made updats to the header files. BobG hopes to omplete the last of his changes this week and get them to Tim for review. There will be three documents - the Errata, the revised specification and the header file document. Intent is to have the documents ready for review by the TC within the next 2 weeks.
+* Tim provided an update on the header file status. Also indicated the CK_DEFINE_FUNCTION should be removed from the spec as it has never been used in the header files and the specification usage of it is wrong. included in the header files to date.
 * Dina indicated her support for the work and approach Tim has taken.
 * Tim thanked Dina for her feedback.
 * Valerie requested another volunteer to review Tim's work.
 * No voluteers came forward.
-* Tim and Bob agreed that after the removal of the C_declared, the header files could be uploaded such that it is 
- avail;able for public review.
+* Tim and Bob agreed that after the removal of the C_declared, the header files could be uploaded such that it is avail;able for public review.
 
 == v2.41 ==
 
