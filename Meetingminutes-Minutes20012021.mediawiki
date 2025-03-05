@@ -1,0 +1,63 @@
+= January 20, 2021 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PST ==
+* Roll call (Tony) - quorum achieved.
+* Tony taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Agenda
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (December 2, 2020)
+* PKCS#11 V3.1
+** Wiki Items Review (Closing off v3.1)
+** Action Items Review (Closing off v3.1)
+* Email comments review
+** CKM_CE_Edwards_Key_Pair_Gen
+** CKA_WRAP_WITH_TRUSTED
+* New Business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Tim H moved, Hamish C seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve Minutes (December 16, 2020) ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes16122020  December 16, 2020] 
+* Tim H moved, Greg S seconded. No objections, comments or abstentions. Minutes approved.
+
+== PKCS#11 V3.1 ==
+=== Wiki & Action Items Review ===
+* Tony C requested TC members to review the proposals from the wiki page to ensure they have been incorprated into the document correctly. Members should also update the wiki (far right columns) to note that they have completed the review.
+* Bob R questioned the header file identifiers for HSS and will look into the various specs reporting back next meeting.
+
+== Email Comment Review ==
+=== CKM_CE_Edwards_Key_Pair_Gen ===
+* Fairly straight forward changes to spec to correct the edwards/mongomery reference error.
+* Philip to provide references for named curves and defer items that have not been specified by the CFRG/NIST for v3.2
+* Spec changes needed to limit reference to named curves only (not OIDs or custom curves).
+* Dieter & Tony to amend spec for review 
+* See: [[https://www.oasis-open.org/apps/org/workgroup/pkcs11/email/archives/202101/msg00002.html]] 
+
+=== CKA_WRAP_WITH_TRUSTED ===
+* Reviewed email sent to comment list - [[https://lists.oasis-open.org/archives/pkcs11-comment/202101/msg00000.html]]
+* Daniel noted there is a significant cleanup needed through this section to ensure consistency but this shoudl be a v3.2 item.
+* Daniel to draft a response to the email for review (Dieter & Tony to assist).
+
+== New business ==
+* None
+
+== Next meeting ==
+* Next meeting will be February 3, 2021.
+
+== Call for late arrivals ==
+* 0 noted
+
+==== Motion to Adjourn ====
+* Tim H moved. Daniel M seconded. No objections, comments or abstentions. Meeting adjourned.
+
+== Meeting Adjourned at 1:27 PM PDT ==
