@@ -82,7 +82,7 @@ __NOTOC__
 
 === Poly1305 - Chris Z ===
  * Deferred pending resolution of identifiers discussion
- 
+
 === ECDH Key Derivation - Christian ===
  * Deferred - proposal uploaded but insufficient reviews completed
 
