@@ -1,0 +1,86 @@
+= January 26, 2022 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:01 PM PDT ==
+* Roll call (Bob) - quorum achieved.
+* Greg S taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (Jan 12, 2021)
+* Co-chair
+** we need a replacement co-chair with Tony leaving.
+* PKCS#11 v3.1
+** WD Status
+** Profiles update
+** Wiki & Actions Items Review (Closing off v3.1)
+*** Line by line review
+* PKCS#11 v3.2
+** EC Mechanisms
+** Packing of data structures on non-x86 Windows platforms
+** FIPS indicators
+* v3.0 Errata
+* New Business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Greg S moved, Daniel H seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve Minutes (January 12, 2022) ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes01122022   January 12, 2022] 
+* Dieter B moved, Daniel M seconded. No objections, comments or abstentions. Minutes approved.
+
+==== Motion to Nominate Co-Chair ====
+* No nominations at this point. 
+
+==== Co-Editor ====
+* Noted that a co-editor is also required.
+
+== PKCS#11 V3.1 ==
+=== WD Status ===
+* WD 10 has been posted, no changes.
+
+=== Wiki & Actions Items Review (Closing off v3.1) ===
+* Items now closed out
+* Discussion of motion text, Greg S circulated motion text prior to meeting vased on TC admin template. This will require a package of the document (word) and any additional files such as header files etc to be up loaded to the document repository and the URL included in the motion text. TC Admin will produce the HTML & PDF versions from the word document.
+* Working Draft 10 has only had a single change to deprecation which was agreed the previous week
+* Manifest contents needs to be added to Page 420
+
+=== Profiles update ===
+* No outstanding changes to profiles, completed
+
+== PKCS#11 V3.2 ==
+=== ECDH Keywrap ===
+* Daniel M has uploaded a revised copy of proposal for ECDH AES KEY WRAP mechanism and this is available for review [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/69547/ecdh_aes_key_wrap_reworked_v3.docx    Rework of the ECDH AES KEY WRAP mechanism to remove format ambiguities and to make it FIPS compliant. v3 introduces new mechanism for Montgomery keys]
+* Please review for next meeting
+
+=== Motion to accept Packing of data structures on non-x86 Windows platforms ===
+* Daniel M has uploaded a revised copy of proposal for ECDH AES KEY WRAP mechanism and this is available for review [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/69505/structure-packing_v2.docx    Clarification of structure packing V2]
+* Motion to accept this proposal.
+* Hamish C moved, Dieter B seconded. No objections, comments or abstentions. Motion approved.
+
+=== FIPS indicator ===
+* No change to current status
+
+== v3.0 Errata ==
+* Deferred to next meeting  - Greg S to draft motion text
+
+== New business ==
+* None raised
+
+== Next meeting ==
+* Next meeting will be Feb 2, 2022
+ Moved Bob R, Seconded Greg S. No objections, comments or abstentions. Next Meeting Scheduled. 
+
+== Call for late arrivals ==
+* None
+
+==== Motion to Adjourn ====
+* Daniel M moved. Greg S seconded. No objections, comments or abstentions. Meeting adjourned.
+
+== Meeting Adjourned at 1:35 PM PDT ==
