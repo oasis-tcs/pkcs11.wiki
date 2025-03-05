@@ -1,33 +1,25 @@
 = February 10, 2016 Meeting Minutes =
 __NOTOC__
 == Meeting commenced 8:00PM GMT ==
- * Roll call (Valerie)
+* Roll call (Valerie)
 
 == Proposed agenda ==
 
- * V2.40
-  * Errata process update
-
- * V2.41
-  * Next Steps
-
- * V3.0
-  * any discussion
-
- * Face to face
-
- * Interop update
-
- * Topics for next call
-
- * New Business
-
- * Review Action Items
-
- * Adjourn
+* V2.40
+** Errata process update
+* V2.41
+** Next Steps
+* V3.0
+** any discussion
+* Face to face
+* Interop update
+* Topics for next call
+* New Business
+* Review Action Items
+* Adjourn
 
 === Motion to approve Agenda ===
- * Tim moves. Greg seconds. No objections. No abstentions. Minutes approved.
+* Tim moves. Greg seconds. No objections. No abstentions. Minutes approved.
 
 == Motion to approve meeting minutes ==
 * Jan 27: https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes27012016
@@ -36,55 +28,55 @@ __NOTOC__
 == v2.40  ==
 
 === Errata process update ===
- *  Valerie: Our docs out for 15 day public review. No comments so far. A good sign.
+*  Valerie: Our docs out for 15 day public review. No comments so far. A good sign.
 
 == v2.41 ==
 
 === Next Steps ===
- * Valerie concerns about v2.41 starter docs. Need to make sure that we have to include the errata changes.
- * Tim editors just have to make sure they enter the errata documents as the initial content
+* Valerie concerns about v2.41 starter docs. Need to make sure that we have to include the errata changes.
+* Tim editors just have to make sure they enter the errata documents as the initial content
 
 === HMAC general mechanism. Signature length of 0 is meaningless. We will need to clean this up. ===
- * Dina not on call. Deferred. 
+* Dina not on call. Deferred. 
 
 === Dina: TLS 1.X text improvements ===
- * Dina not on call. Deferred. 
+* Dina not on call. Deferred. 
 
 === New Algorithms:SHA3, ChaCha20, Poly1305 ===
- * BobR plans to have SHA3 docs before the face to face.
- * ChrisZ plans to have docs for ChaCha20 and Poly1305 for the face to face
- * BobR will look at including SHAKE. 
- * Tim raised via email that naming will be interesting given we don't have SHA2 as a prefix.
+* BobR plans to have SHA3 docs before the face to face.
+* ChrisZ plans to have docs for ChaCha20 and Poly1305 for the face to face
+* BobR will look at including SHAKE. 
+* Tim raised via email that naming will be interesting given we don't have SHA2 as a prefix.
 
 === AES GCM IV ===
- * Valerie - plans to have materials for the face to face after discussions with team.
- * Could members please ask their members for views on the approaches. 
- * Tim said he thought that BobR was planning on looking at this in terms of the mechanism parameters rather than the API change to handle this in v2.41. API changes are v3.0 topics.
+* Valerie - plans to have materials for the face to face after discussions with team.
+* Could members please ask their members for views on the approaches. 
+* Tim said he thought that BobR was planning on looking at this in terms of the mechanism parameters rather than the API change to handle this in v2.41. API changes are v3.0 topics.
 
 == V3.0 ==
- * Valerie - please provide topics for the face to face. At the moment Valerie only has the API updates from Wan-Teh's proposals.
+* Valerie - please provide topics for the face to face. At the moment Valerie only has the API updates from Wan-Teh's proposals.
 
 == NIST CMVP feedback, BobR ==
- * BobR traveled last week, will have update at face-to-face. Anyone who has additional feedback please provide to BobR.
+* BobR traveled last week, will have update at face-to-face. Anyone who has additional feedback please provide to BobR.
 
 == Face to Face - 26th Feb ==
- * BobR has RedHat approval to host meeting.
- * RedHat headquarters in Castro. Specific details will be emailed.
- * Dinner if Thu before - 25th. Ballot includes restaurant details - or drop an email to Valerie or BobR if you need the info.
- * No questions for BobR. 
- * BobR will email out specific details on location and how to find the right building.
+* BobR has RedHat approval to host meeting.
+* RedHat headquarters in Castro. Specific details will be emailed.
+* Dinner if Thu before - 25th. Ballot includes restaurant details - or drop an email to Valerie or BobR if you need the info.
+* No questions for BobR. 
+* BobR will email out specific details on location and how to find the right building.
 
 == Interop update ==
- * Valerie summary.
- * Tim - we have done substantially more than last two years but not as much as we were hoping to. So heading in the right direction.
- * Valerie - please do stop by the booth at the expo hall. Sharing space with KMIP so lots of cross-over.
+* Valerie summary.
+* Tim - we have done substantially more than last two years but not as much as we were hoping to. So heading in the right direction.
+* Valerie - please do stop by the booth at the expo hall. Sharing space with KMIP so lots of cross-over.
 
 == Next meeting date ==
- * 26 February 2016
- * Note: no 24 Feb meeting given the face to face on 26th.
+* 26 February 2016
+* Note: no 24 Feb meeting given the face to face on 26th.
 
 == New Topic ==
- * Nothing.
+* Nothing.
 
 === Action Items ===
 * Open action item. Tony to file to Jira.
@@ -92,9 +84,9 @@ __NOTOC__
 * We will review action items in the face to face meeting. A lot of those are older items for the co-chairs.
 
 == Call for late arrivals ==
- * Late arrivals noted. MarkJ, JimS, AnthonyB.
+* Late arrivals noted. MarkJ, JimS, AnthonyB.
 
 == Motion to Adjourn ==
- * Tim moves. Sue seconds. No objections. No abstentions. Meeting adjourned.
+* Tim moves. Sue seconds. No objections. No abstentions. Meeting adjourned.
 
 = Meeting Adjourned at 8:21PM GMT =
