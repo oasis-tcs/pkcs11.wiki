@@ -1,0 +1,70 @@
+= July 7, 2021 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PDT ==
+* Roll call (Tony) - quorum achieved.
+* Tony taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Agenda
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (June 23, 2021)
+* PKCS#11 V3.1
+** WD Status
+** Broken references
+** Long key pair generation
+** Wiki & Actions Items Review (Closing off v3.1)
+*** Line by line review
+* PKCS#11 v3.2
+** FIPS indicator
+* New Business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Daniel M moved, Tim H seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve Minutes (June 23, 2021) ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes23062021  June 23, 2021] 
+* Jonathan S moved, Daniel M & Greg S seconded. No objections, comments or abstentions. Minutes approved.
+
+== PKCS#11 V3.1 ==
+=== WD Status ===
+* Tony C noted that work was progressing on WD05 but Dieter and Tony holding it pending the outcome of today's discussion.
+
+==== Broken references ====
+* Daniel reviewed the email sent to the list earlier in the week noting some broken references.
+* No comments in the meeting - agreed to review on next call.
+
+==== Long key pair generation ====
+* Daniel reviewed the email to the list describing an error code (that is not really an error code) indicating the token is taking a long time
+* Bob R, Jonathan S & Tim discussed the level of specificity available in the current spec. The issue is providing paramaters in what is effectively an error code.
+* Bob R suggested we fix this in v3.2
+* All agreed that this is not an HSS-specific issue (long generation times)
+* All agreed that this is a larger issue that requires a more detailed set of behaviours - we will make this a focus for v3.2
+* Daniel M noted that the timeout error code needed to be removed from v3.1 - this was agreed
+
+=== Wiki & Actions Items Review (Closing off v3.1) ===
+* Tony C noted that now WD04 had been uploaded, the TC needed to review the content on the wiki. Requested members to perform review.
+
+== PKCS#11 V3.2 ==
+=== FIPS indicator ===
+* Bob still drafting content.
+
+== New business ==
+* None
+
+== Next meeting ==
+* Next meeting will be July 21, 2021.
+
+== Call for late arrivals ==
+* 0 noted
+
+==== Motion to Adjourn ====
+* Tim H moved. Daniel M seconded. No objections, comments or abstentions. Meeting adjourned.
+
+== Meeting Adjourned at 1:32 PM PDT ==
