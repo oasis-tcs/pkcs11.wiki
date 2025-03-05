@@ -1,0 +1,60 @@
+= February 17, 2021 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PST ==
+* Roll call (Tony) - quorum achieved.
+* Tony taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Agenda
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (February 3, 2021)
+* PKCS#11 V3.1
+** Wiki Items Review (Closing off v3.1)
+** Action Items Review (Closing off v3.1)
+* Email comments review
+** CKM_CE_Edwards_Key_Pair_Gen
+** CKA_WRAP_WITH_TRUSTED
+* New Business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Justin C moved, Jonathan S seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve Minutes (February 3, 2021) ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes03022021  February 3, 2020] 
+* Daniel M moved, Justin C seconded. No objections, comments or abstentions. Minutes approved.
+
+== PKCS#11 V3.1 ==
+=== Wiki & Action Items Review ===
+* Tony C requested TC members to review the proposals from the wiki page to ensure they have been incorprated into the document correctly. Members should also update the wiki (far right columns) to note that they have completed the review.
+* Michelle noted HSS all goodd - stil waiting header file ids for some items from Bob R
+* Tony noted that Jonathan had reviewed:
+** ECDH AES KEY WRAP - no changes made as this is moving to PKCS#11 v3.2 per wiki
+** C_Decrypt/C_DecryptFinal behavior - Jonathan noted this was good and recommended changes to associated note. Tony to include amended note for review on WD03 of the spec to be uploaded in the coming days.
+
+== Email Comment Review ==
+=== CKM_CE_Edwards_Key_Pair_Gen ===
+* Dieter has updated the next WD of the spec, Tony has reveiwed and after including the C_Encrypt/Decrypt note from above, will upload for review.
+
+=== CKA_WRAP_WITH_TRUSTED ===
+* Daniel has drafted a response to the email and will post to the list for review.
+
+== New business ==
+* None
+
+== Next meeting ==
+* Next meeting will be March 3, 2021.
+
+== Call for late arrivals ==
+* 0 noted
+
+==== Motion to Adjourn ====
+* Greg S moved. Hamish C seconded. No objections, comments or abstentions. Meeting adjourned.
+
+== Meeting Adjourned at 1:11 PM PDT ==
