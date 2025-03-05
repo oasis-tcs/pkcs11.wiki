@@ -1,0 +1,70 @@
+= Jun 23, 2021 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PDT ==
+* Roll call (Tony) - quorum achieved.
+* Tony taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Agenda
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (June 9, 2021)
+* PKCS#11 V3.1
+** WD04
+** IKE (extra text)
+** Wiki & Actions Items Review (Closing off v3.1)
+*** Line by line review
+* PKCS#11 v3.2
+** FIPS indicator
+* New Business
+
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Jonathan S moved, Greg S seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve Minutes (June 23, 2021) ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes09062021  June 9, 2021] 
+* Daniel M moved, Greg S seconded. No objections, comments or abstentions. Minutes approved.
+
+== PKCS#11 V3.1 ==
+=== WD04 ===
+* Tony C noted WD04 is still the current version - no comments received so far
+
+=== IKE (extra text) ===
+* Daniel reviewed the email sent to the list - All agreed changes as noted were appropriate - Dieter to update the spec to suit
+
+==== HSS ====
+* Daniel also noted in his email re IKE (above) that there were some issue with HSS.
+* Queried the result of the error noted  - is it a hard stop or does processing continue given that HSS key generation operations can take days
+* Bob R asked for input from folks with an implementation
+* Dieter described Utimaco's HSM behaviour (polls until complete)
+* Bob asked Dieter to come up with some prose
+
+=== Wiki & Actions Items Review (Closing off v3.1) ===
+* Tony C noted that now WD04 had been uploaded, the TC needed to review the content on the wiki. Requested members to perform review.
+* Hamish noted an item closed off
+
+== PKCS#11 V3.2 ==
+=== FIPS indicator ===
+* Bob asked for any new comments - none received
+* Bob to draft update to suit.
+
+== New business ==
+* None
+
+== Next meeting ==
+* Next meeting will be July 7, 2021.
+
+== Call for late arrivals ==
+* 0 noted
+
+==== Motion to Adjourn ====
+* Tim H moved. Dieter B & Greg S seconded. No objections, comments or abstentions. Meeting adjourned.
+
+== Meeting Adjourned at 1:27 PM PDT ==
