@@ -1,0 +1,85 @@
+= October 13, 2021 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PDT ==
+* Roll call (Tony) - quorum achieved.
+* Tony taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Agenda
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (September 29, 2021)
+* PKCS#11 V3.1
+** WD Status
+** Item #13 update
+** Profiles update
+** Wiki & Actions Items Review (Closing off v3.1)
+*** Line by line review
+* PKCS#11 v3.2
+** FIPS indicator
+* GitHub
+* v3.0 Errata
+* New Business
+** ECDH_AES_Key_WRAP update
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Daniel M moved, Jonathan S & Greg S seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve Minutes (September 29, 2021) ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes29092021   September 29, 2021] 
+* Hamish C moved, Greg S seconded. No objections, comments or abstentions. Minutes approved.
+
+== PKCS#11 V3.1 ==
+=== WD Status ===
+* Tony C noted that the updated WD was still under way awaiting resolution of item 13
+
+=== Item #13 update ===
+* Tony walked through the spec deltas based on the discussion from previous week and the relevant emails.
+* Bob noted he was happy with it. 
+===== Motion made to accept spec delta, include changes into the next PKCS#11 Specification v3.1 WD and post to the list =====
+* Bob R moves, Jonathan S seconded. No objections, comments or abstentions. Motion passed.
+
+=== Profiles update ===
+* Tim H not present so deferring item.
+* Hamish noted that the date on the latest post was 2020 (not 2021) but otherwise good.
+
+=== Wiki & Actions Items Review (Closing off v3.1) ===
+* Tony noted that there were only 3 items remaining which should be ready to close off once the profiles and spec updates have been posted.
+
+== PKCS#11 V3.2 ==
+=== FIPS indicator ===
+* No feedback posted so far. Item deferred to next meeting pending feedback.
+
+== Github updates ==
+* Np progress so far - will update next meeting.
+
+== v3.0 Errata ==
+* Tony walked through a presentation describing the Errata process and the proposed spec deltas for PKCS#11 Current mechanisms v3.0 based on what was approved for the PKCS#11 Specification v3.1
+* Jonathan asked Tony's opinion: Tony indicated that as this was a clarification, rather than a change of direction, it should qualify as a non-material change but that the decision must be made by the TC.
+* Tony C to post up the presentation for review & discussion on next call.
+
+== New business ==
+=== ECDH_AES_Key_WRAP update ===
+* Daniel spoke to his recent upload describing an update to ECDH_AES_Key_WRAP including using co-factor.
+* Whilst the existing method works with Montgomery curves, cofactor does not.
+* Proposal restricts existing method to Montgomery and added new cofactor wrapping for other encodings.
+* Daniel M suggested the change be included in v3.1 to mitigate the deprecation noted in recent updates 
+* Need to be careful in naming EC keys to differentiate traditional from Edwards/Montgomery keys.
+* Tony C Suggested that members review update prior to next meeting with a view to approving and a decision to include change in v3.1
+
+== Next meeting ==
+* Next meeting will be October 27, 2021.
+
+== Call for late arrivals ==
+* 0 noted
+
+==== Motion to Adjourn ====
+* Daniel M moved. Jonathan S seconded. No objections, comments or abstentions. Meeting adjourned.
+
+== Meeting Adjourned at 1:31 PM PDT ==
