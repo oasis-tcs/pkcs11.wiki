@@ -1,0 +1,84 @@
+= September 30, 2020 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PDT ==
+* Roll call (Tony) - quorum achieved.
+* Tony taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Agenda
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes September 16, 2020)
+* PKCS#11 V3.1
+** CKM_ECDH Key Wrap
+** PKCS#11 Profiles
+** Wiki Items Review
+** Meeting AIs
+* New Business
+** XMSS(MT)
+** New mechanism proposal (Jonathan)
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Jerry S moved,  Jonathan S seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve Minutes (September 16, 2020) ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes16092020  September 16, 2020] 
+* Greg S moved,  Hamish C seconded. No objections, comments or abstentions. Agenda approved.
+
+
+== PKCS#11 V3.1 ==
+==== CKM_ECDH Key Wrap ====
+* Noted inclusion RSA_KEM
+* Daniel noted a new attribute (CKA_Transport_Info) that has not been defined - a definition needs to be included.
+* Discussed new attribute that requires a new identifier - Jonathan to send details to Bob R
+* Jonathan noted that he was breaking up the mechanism into the wrap and derivation steps.
+* Daniel queried of this should replace AES-EC wrap mechanism (just split into two parts) - Jonathan agreed this was the intent.
+* Bob R noted that this was much clearer
+* Pending motion on next call.
+
+=== PKCS#11 Profiles ===
+* Tim H presented draft of xml representation. Next step is to include this into profiles document structure.
+* No issues or questions raised
+
+=== Wiki Items Review ===
+* Tony walked through the wiki items and noted that most were complete but with some still outstanding.
+
+=== F2F Meeting AIs ===
+* Tony C briefly reviewied the AIs - detailed walkthrough on net call.
+* All agreed cut off for PKCS#11 v3.1 AI & proposals (currently October 14, 2020) may be pushed back 2 weeks (to Oct 28, 202) ONLY if quorum is not reached at Sep 30 meeting. 
+
+== New business ==
+* XMSS(MT)
+** Described proposal as modelled of HSS
+** Philip noted the NIST SP wasn't finalised yet so that may cause some concerns
+** Bob suggested that we rely on the RFCs
+** Philip noted that there may be some inconsistencies
+** Bob suggested that we leave mechanisms not specified buy NIST and pick them up on the next version.
+** Bob noted that we can handle more restrictive NIST definitions with profiles and should be included in the v3.2.
+
+* GetMechanismInfo Proposal
+** Attempted to define whether OAEP implementations supported SHA-256
+** Redefined what the flags means for a range of mechnanisms for CKF_Extensions - the flags have been modified to be mechanism specific.
+** Bob Assumed we would be adding another mechanism. In the v3.2 timeframe we will need to make some changes to meet NIST requirements
+** Tim noted that the flags being redefined is promblematic - just need a new mechanism. Flag values need to be consistent across all mechanisms
+** Tim suggested that we include a NIST flag in 3.1 and push the broader work to v3.2
+** Bob indicated that NIST was a 3.2 work items.
+** Agreed poush work to v.3.2
+** Tony to capture this for v3.2 wiki.
+
+== Next meeting ==
+* Next meeting will be October 14, 2020 noting quorum ay affect AI completion deadline as above.
+
+== Call for late arrivals ==
+* 1 noted
+
+== Motion to Adjourn ==
+* Greg S moved. Jonathan S seconded. No objections, comments or abstentions. Meeting adjourned.
+
+== Meeting Adjourned at 1:42 PM PDT ==
