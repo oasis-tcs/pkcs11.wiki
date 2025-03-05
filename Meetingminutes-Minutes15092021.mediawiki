@@ -1,0 +1,82 @@
+= September 15, 2021 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PDT ==
+* Roll call (Tony) - quorum achieved.
+* Tony taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Agenda
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (September 1, 2021)
+* PKCS#11 V3.1
+** WD Status
+** ECDSA & Edwards keys
+** Wiki & Actions Items Review (Closing off v3.1)
+*** Line by line review
+* PKCS#11 v3.2
+** FIPS indicator
+* GitHub
+* ICMC Review
+* New Business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Daniel M moved, Hamish C seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve Minutes (September 1, 2021) ====
+* Minutes posted for [[https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes01092021]] 
+* Daniel M moved, Jonathan S seconded. No objections, comments or abstentions. Minutes approved.
+
+== PKCS#11 V3.1 ==
+=== WD Status ===
+* Tony C noted that the updated WD was still under way following some recent edits
+
+=== ECDSA & Edwards keys ===
+* Tony noted that this relates to Item 13 and the email from Danial M on August 24th
+* Daniel reviewed his email with the conclusion that further encoding (ASN.1) was not required
+* Some members noted that the email had not been received
+* Agreed it would be reviewed at the next meeting 
+* Link to email is [[https://www.oasis-open.org/apps/org/workgroup/pkcs11/email/archives/202108/msg00013.html]]
+* Bob noted that removal of the extra encoding would not cause an issue for the NSS implementation
+
+=== Wiki & Actions Items Review (Closing off v3.1) ===
+* Tony noted almost all items were resolved
+* Hamish noted that the profile item (item 1 at top) was still outstanding with Tim H
+* Tony noted that items 13 (noted above) and 19 were outstanding with 18 just needing a quick review.
+
+== PKCS#11 V3.2 ==
+=== FIPS indicator ===
+* Bob R noted that no comments had been received so far was hoping to discuss today. Bob is also looking for the meanings of some of the KMIP items
+* Bob reviewed hit latest draft focusing on the FIPS indicator attached to the current object rather than noting whether the operation that performed it was FIPS compliant.
+* Amended proposal changed to reflect guidance on FIPS flags such that it is not a global flag set where only a subset of objects/operations are FIPS compliant
+* Also includes the validation markers from the KMIP Spec as well as the ability to name the validations
+* Tim noted that the latest draft had not been posted with the email
+* Bob to post revised proposal to the list
+* Agreed to discuss next meeting
+* Daniel asked about a validation flag and if this was module defined - discussion to follow.
+
+== Github updates ==
+* no action so far - revisit next meeting
+
+== ICMC Review ==
+* Tony noted that both Bob's and Tony's presentations went well with no serious questions asked
+
+== New business ==
+* None 
+
+== Next meeting ==
+* Next meeting will be September 29, 2021.
+
+== Call for late arrivals ==
+* 0 noted
+
+==== Motion to Adjourn ====
+* Daniel M moved. Greg S seconded. No objections, comments or abstentions. Meeting adjourned.
+
+== Meeting Adjourned at 1:34 PM PDT ==
