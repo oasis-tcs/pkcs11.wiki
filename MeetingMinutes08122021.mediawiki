@@ -1,0 +1,85 @@
+= December 8, 2021 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:01 PM PDT ==
+* Roll call (Bob) - quorum achieved.
+* Greg S volunteered to take minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Agenda
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (November 10, 2021)
+* Co-Chair/Secretary
+** We need a replacement Secretary and Co-Chair with Tony leaving.
+* PKCS#11 V3.1
+** WD Status
+** Profiles update
+** Wiki & Actions Items Review (Closing off v3.1)
+*** Line by line review
+* PKCS#11 v3.2
+** FIPS indicator
+* v3.0 Errata
+* New Business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Daniel M moved, Gerry S seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve Minutes (November 10, 2021) ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes10112021   November 10, 2021] 
+* Jonathan S moved, Daniel M seconded. No objections, comments or abstentions. Minutes approved.
+
+==== Motion to Nominate Secretary ====
+* Nominated Greg Scott
+* Moved Mike M. Greg S requested time to think about it.
+* Decided to defer until next meeting
+
+==== Motion to Nominate Co-Chair ====
+* Tim H suggested to Dieter B that he would be a good candidate.
+* Dieter B to think about the role after looking up what it entails
+* Decided to defer until next meeting
+
+== PKCS#11 V3.1 ==
+=== WD Status ===
+* WD has been posted, no changes.
+
+=== Wiki & Actions Items Review (Closing off v3.1) ===
+* two main points outstanding re 3.1 work items from Wiki
+*** Bob noted that reviewers required for Item 13 "Clarify PKCS#11 spec content relating to CKA_EC Point" - After discussion Bob R to look at this point
+*** Noted that Item 18 Key wrap had been handled last time 
+
+=== Profiles update ===
+* Tim H - Not aware of any pending updates, Bob R may have had a minor review comment, Tim H to have another look at this before the next meeting. Hamish C believed that he had looked at the review comment and had updated the Wiki as it was minor. 
+
+=== Ballot to approve Spec ===
+* Need correct form for ballot be next Meeting
+* Greg S Agreed to research and prepare the text of the motion/ballot and forward to Bob R for the next meeting.
+* Noted by Dieter B that we need to have the exact version of the document that we intend to publish. Dieter B has uploaded Spec 3.1 Working Draft 7 Markup draft 3 - Greg S to check that the motion reflects the correct versions.
+
+== PKCS#11 V3.2 ==
+=== FIPS indicator ===
+* No change to current status
+
+== v3.0 Errata ==
+* Greg S to review tony's uploaded work and report on status
+* Greg S to review OASIS process and work out path to advance
+
+== New business ==
+* None
+
+== Next meeting ==
+* Next meeting will be Jan 12 2022
+ Moved Tim H, Seconded Gerry S. No objections, comments or abstentions. Next Meeting Scheduled. 
+
+== Call for late arrivals ==
+* 3 Noted
+
+==== Motion to Adjourn ====
+* Greg S moved. Johnathon S seconded. No objections, comments or abstentions. Meeting adjourned.
+
+== Meeting Adjourned at 1:28 PM PDT ==
