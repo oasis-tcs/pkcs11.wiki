@@ -1,0 +1,79 @@
+= May 13, 2020 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PST ==
+* Roll call (Tony) - quorum achieved.
+* Tony taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Agenda
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (Apr 29, 2020)
+* PKCS#11 V3.0 Status
+* PKCS#11 V3.1
+** Wiki Items Review
+** F2F Meeting AIs
+** Edwards ECC keys (list discussion)
+* New Business
+** C_Sign & C_Verify inputs
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Greg S moved, Jerry S seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve Minutes ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes29042020  Apr 29, 2020]
+* Greg S moved, Hamish seconded. No objections, comments or abstentions. Minutes approved.
+
+== PKCS#11 V3.0 Status ==
+* Tony noted that V3.0 documents were still out for public review until May 31, 2020.
+
+== PKCS#11 V3.1 ==
+=== Wiki Items Review ===
+==== Profile & Test Case XML ====
+* Tim H - no update
+==== IKE Proposal ====
+* Bob H - changes upload review and discuss for next week
+==== HSS Spec Proposal ====
+* Michelle - Update provided - review and discuss for next week
+==== C_Decrypt / C_DecryptFinal behavior ====
+* Bob R noted a further updates had been provided - review and discuss for next week
+==== CKM_ECDH Key Wrap ====
+* Dieter & Bob R - New identifiers allocated - final review needed prior to motion.
+==== HKDF Amendmments ====
+* Bob R & Tim H - Updates posted - review and discuss for next week
+==== Async Process ====
+* Jonathan - noted no movement so far - needs an offline discussion with some KMIP folks to replicate the approach.
+
+=== F2F Meeting AIs ===
+* Tony reviewed the AIs, updated status and recorded anticipated due date
+
+=== Edwards ECC keys ===
+* Michael: 2 items included: 
+** 1) Identified an issue WRT to using RFC8032 touching on the vaule of CKA_EC_POINT of CKK_EC_EDWARDS keys - should the EC_POINT be implementes as a raw bit string
+*** Michael noted that the original intent was that it be the same as the other EC curves as a der-encoded octet value wrapped inside a der-octet header. The comment relates to compatibility and use with other formats (other der structures) notably to make importing and exporting easier.
+*** It appears that consistency with the other EC-curve values included in PKCS#11 would be a logical choice but this could go either way.
+*** Bob R noted that we should look to usage for TLS and follow that as it the more common usage.
+*** Michael - We simply need to specifiy a methd based on the most common usage.
+*** AI for BobR to look at the TLS spec and the RedHat solutions and respond accordingly - Tony C to add AI.
+** 2) This was a note about compatibility - comment should be included directly
+
+== New business ==
+=== C_Sign & C_Verify inputs ===
+* Per list discussion - agreed error will be cleaned up in v3.1 - AI to be noted for cleanup in v3.1 docs
+
+== Next meeting ==
+* Next meeting will be May 27, 2020.
+
+== Call for late arrivals ==
+* 0 noted
+
+== Motion to Adjourn ==
+*Jerry S moved. Greg S seconded. No objections, comments or abstentions. Meeting adjourned.
+
+== Meeting Adjourned at 1:27 PM PST ==
