@@ -1,0 +1,73 @@
+= December 18, 2024 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:03 PM PT ==
+* Roll call taken by Bob R, quorum achieved.
+* Simo took minutes.
+
+=== Attendance ===
+* Attendance: Robert Relyea, Darren Johnson, Jonathan Schulze-Hewet, Tony Cox (dropped 1:20p),  Mike Markowitz (joined 1:09p), Valerie Fenwick (joined 1:24p)
+
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (December 4, 2024)
+* PKCS#11 v3.2
+** Work Items
+** Action Items
+** Public Comments Items
+* PKCS#11 V3.0 Errata
+* New Business
+* Next Meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Motion: That the agenda for this meeting be approved.
+* Moved: Darren. Seconded: Bob. No objections, abstentions or comments. Agenda approved.
+
+==== Motion to approve Minutes ====
+* Motion: That the minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes20241204   December 04, 2024] be approved.
+* Moved: Darren. Seconded: Simo. No comments. No abstentions. No objections. Minutes approved.
+
+== PKCS#11 v3.2 ==
+* Items tracked in [https://wiki.oasis-open.org/pkcs11/3.2WorkItems  Wiki]
+
+
+=== 3.2 Work Items ===
+* Reviews are making progress
+** Simo confirms his item (21) in wd07 is ok
+
+* Question on older LM-DSA and mu interface discussion from last November meeting
+
+
+=== 3.2 Action Items ===
+
+
+=== Public Comments Items ===
+* 
+
+=== Other v3.2 Items ===
+
+* Email from: Robert Künnemann (shared by Darren Johnson)
+*** Outstanding action: Valerie to add the substantive changes to 3.3 work item list.
+
+== PKCS#11 v3.0 Errata ==
+* Jira ticket filed
+*** 
+
+== New Business ==
+* CKM_AES_CTS discussion from the list
+*** Bob sent editorial changes for WD07 to the list, however Dieter is not here, and Tony dropped before this topic.
+*** Simo sent to list editorial changes to the list for wd07
+
+== Next Meeting ==
+* Bob moved to set next meeting for Jan 15, 2025. Seconded: Simo. No objections, abstentions, or comments. Meeting date set.
+
+== Call for Late Arrivals ==
+* Valerie.
+
+==== Motion to Adjourn ====
+* Motion: That the meeting be adjourned.
+* Moved: Simo. Seconded: Darren. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned 1:34 PM PT.
