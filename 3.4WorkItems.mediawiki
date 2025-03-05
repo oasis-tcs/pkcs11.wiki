@@ -1,0 +1,68 @@
+= PKCS11 3.4 Work Items =
+__NOTOC__
+Proposers should plan to review the relevant sections of the updated documents related to their proposed changes, to make sure all updates are made correctly.  If proposer is no longer active in TC, the chairs and secretary will ask someone else to cover the review.  The reviewer should verify the content, including any amendments made by voice vote, were included correctly in both the specification document and header files (if applicable). Change first cell to <u>GREEN</u> after '''ALL''' work is completed (approved by TC, added to specification and header file, changes reviewed).  '''Note: All Proposals(other than editorial items) not completed by <date> will be pushed into the next version'''
+{|
+!'''No''' !!'''Proposer(s) ''' !!'''Issue Summary''' !!'''Description/Status''' !!'''Link(s) to Proposal''' !!'''Date(s) Approved''' !!'''Links to Ballots and/or Minutes where approved''' !!'''Added to Which Document by Editor(s)''' !!'''Content reviewed by whom during committee review/Date''' !!'''Header File Reviewed By''' 
+|-
+|1 || - || || - || ||style="background-color:#ff0000;" |TBA ||TBA ||TBA ||TBA ||TBA 
+|-
+|2 || - || || - || ||style="background-color:#ff0000;" |TBA ||TBA ||TBA ||TBA ||TBA 
+|-
+|3 || - || || - || ||style="background-color:#ff0000;" |TBA ||TBA ||TBA ||TBA ||TBA 
+|}
+
+
+= PKCS11 v3.3 Action Items =
+Other action items. The results will contribute to the completion of PKCS#11 v3.4
+{|
+!'''No''' !!'''Owner''' !!'''Description''' !!'''Due''' !!'''Status''' !!'''Source''' !!'''Updated (Editor-Date)''' !!'''Reviewed in Updated Document (Meeting Date)''' 
+|-
+|1 || - || || - ||style="background-color:#ff0000;" |Open ||TBA ||TBA ||TBA 
+|-
+|2 || - || || - ||style="background-color:#ff0000;" |Open ||TBA ||TBA ||TBA 
+|-
+|3 || - || || - ||style="background-color:#ff0000;" |Open ||TBA ||TBA ||TBA 
+|}
+
+
+= Work Items deferred from PKCS11 3.3 =
+Items the team felt were interesting, but nobody was able to champion the idea or the champion ran out of time to put a proposal together for 3.2.
+{|
+!'''No''' !!'''Proposer(s) ''' !!'''Issue Summary''' !!'''Description''' !!'''Link(s) to Proposal''' !!'''Date''' !!'''Status''' !!'''Notes''' 
+|-
+|1 || - || TBD || TBD || - || ||style="background-color:#ff0000;" |Open || - 
+|}
+
+
+= Items from public comments not captured elsewhere that will probably end up in 3.Next if no one picks them up =
+{|
+!'''No''' !!'''Proposer(s) ''' !!'''Issue Summary''' !!'''Description''' !!'''Link(s) to Proposal''' !!'''Date(s) Approved''' !!'''Links to Ballots and/or Minutes where approved''' !!'''Added to Which Document by Editor(s)''' !!'''Content reviewed by whom during committee review/Date''' !!'''Header File Reviewed By''' 
+|-
+|1 || - || || - || ||style="background-color:#ff0000;" |TBA ||TBA ||TBA ||TBA ||TBA 
+|}
+
+
+= Dropped Items =
+{|
+!'''No''' !!'''Proposer(s) ''' !!'''Issue Summary''' !!'''Description''' !!'''Link(s) to Proposal''' !!'''Date(s) Approved''' !!'''Links to Ballots and/or Minutes where approved''' !!'''Added to Which Document by Editor(s)''' !!'''Content reviewed by whom during committee review/Date''' !!'''Header File Reviewed By''' 
+|-
+|1 || - || ||N/A ||N/A ||N/A ||N/A ||N/A ||N/A ||N/A 
+|}
+
+
+= PKCS11 v3.3 Document Update - Specification =
+Tracking record for Specification updates. This is a quick summary of progress on the specification document
+{|
+!'''Doc No''' !!'''Markup Link''' !!'''Date''' !!'''Editor''' !!'''Changes Made''' !!'''Reviewed''' !!'''Approved''' 
+|-
+|Doc Link ||Markup Link ||dd-mon-yyyy ||Editor ||Summary of changes ||TBA ||TBA 
+|}
+
+
+= PKCS11 v3.3 Document Update - Profiles =
+Tracking record for Profiles updates. This is a quick summary of progress on the profiles document
+{|
+!'''Doc No''' !!'''Markup Link''' !!'''Date''' !!'''Editor''' !!'''Changes Made''' !!'''Reviewed''' !!'''Approved''' 
+|-
+|Doc Link ||Markup Link ||dd-mon-yyyy ||Editor ||Summary of changes ||TBA ||TBA 
+|}
