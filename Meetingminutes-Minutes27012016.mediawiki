@@ -1,8 +1,9 @@
+
 = January 27, 2016 Meeting Minutes =
 __NOTOC__
 == Meeting commenced 8:00PM GMT ==
- * Roll call (Valerie)
- * 
+* Roll call (Valerie)
+* 
 == Proposed agenda ==
 
 * V2.40
@@ -90,7 +91,7 @@ __NOTOC__
 * Tim moves; Chris seconds.
 
 == New Topic ==
-  
+
 * Open action item. Tony to file to Jira.
 
 === Action Items ===
