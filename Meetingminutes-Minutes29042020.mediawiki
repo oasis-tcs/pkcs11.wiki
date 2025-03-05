@@ -1,0 +1,81 @@
+= Apr 29, 2020 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PST ==
+* Roll call (Tony) - quorum achieved.
+* Tony taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Agenda
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (Mar 18, 2020)
+* PKCS#11 V3.0 Status
+* PKCS#11 V3.1
+** Wiki Items Review
+** F2F Meeting AIs
+** Edwards ECC keys (list discussion)
+* New Businss
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Greg S moved, Jerry S seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve Minutes ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes18032020  Mar 18, 2020]
+* Greg S moved, Hamish seconded. No objections, comments or abstentions. Minutes approved.
+
+== PKCS#11 V3.0 Status ==
+* Tony noted that V3.0 documents were still out for public review until May 31, 2020.
+
+== PKCS#11 V3.1 ==
+=== Wiki Items Review ===
+==== Profile & Test Case XML ====
+* Tim H - no update
+==== IKE Proposal ====
+* Bob H - changes upload review and discuss for next week
+==== HSS Spec Proposal ====
+* Michelle - providing updates
+** Discussion about usage within a hierarchy of HSMs
+** Agreement that the spec notes that a hierarchy in use will lock an implementation to a specific vendor.
+** Michelle requested a discussion with Tim regarding test cases and profiles for HSS
+==== C_Decrypt / C_DecryptFinal behavior ====
+* Bob R noted a few items in relation to being able to modify the buffer in a session and the issues identified by implementers
+* Tim H suggested that the buffer size be "suggested" at the beginning of the flow and proceed as required
+* Agreement that spec should note the background on the way the behaviour is specified
+* Bob R - to amend spec changes and upload
+==== CKM_ECDH Key Wrap ====
+* Dieter - Deferred
+==== HKDF Amendmments ====
+* Bob R & Tim H - Still working on this item
+==== Async Process ====
+* Jonathan - noted no movement so far - needs an offline discussion with some KMIp folks to replicate the approach.
+
+=== F2F Meeting AIs ===
+* Tony reviewed the AIs and asked all members with AIs to review, provide a due date on next call and action if possible.
+
+=== Edwards ECC keys ===
+* Tony noted discussion was deferred from last meeting - Requested members to review list discussion and come prepared to discuss on next call.
+
+== New business ==
+=== FIPS140-3 Requirements ===
+* Bob R - Posted a suggestion on list regarding FIPS140-3 requirements that may need changes to the PKCS#11 Spec including a method to identify an algorithms FIPSA status
+** Tony C to create a wiki page to track FIPS140-3 items
+
+=== Suggestion of new algorithms ===
+* Jonathan would like to propose some new algorithms - agreed this is welcome - Jonathan to provide drafts for review.
+
+== Next meeting ==
+* Next meeting will be May 13, 2020.
+
+== Call for late arrivals ==
+* 1 noted
+
+== Motion to Adjourn ==
+* Greg S moved. Jonathan S seconded. No objections, comments or abstentions. Meeting adjourned.
+
+== Meeting Adjourned at 1:40 PM PST ==
