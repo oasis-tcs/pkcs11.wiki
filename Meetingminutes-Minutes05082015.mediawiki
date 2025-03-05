@@ -33,13 +33,13 @@ __NOTOC__
 * None
 
 == V2.40 ==
-*** Still working on the header files issue, hoping to bring forward a resolution in the 2-sep meeting
-*** We received a question on HMAC in v2.40 on the comment list from Brigit Haas. Bob will be working with the editors on getting an answer to Birgit.
+* Still working on the header files issue, hoping to bring forward a resolution in the 2-sep meeting
+* We received a question on HMAC in v2.40 on the comment list from Brigit Haas. Bob will be working with the editors on getting an answer to Birgit.
 
 == V2.41 ==
-*** no updates to outstanding proposal received for today’s meeting.
-*** Bob G. would like to close of v2.41 in September if possible
-*** we may want to have a face to face to resolve anything outsntading for 2.41
+* no updates to outstanding proposal received for today’s meeting.
+* Bob G. would like to close of v2.41 in September if possible
+* we may want to have a face to face to resolve anything outsntading for 2.41
 
 == v3.0 ==
 * None
