@@ -1,0 +1,61 @@
+= April 28, 2021 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PDT ==
+* Roll call (Tony) - quorum achieved.
+* Tony taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Agenda
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (April 14, 2021)
+* PKCS#11 V3.1
+** HSS discussion
+*** Strength Summary
+** Wiki & Actions Items Review (Closing off v3.1)
+*** Line by line review
+* New Business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Greg S moved, Jerry S seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve Minutes (April 14, 2021) ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes14042021  April 14, 2021] 
+* Greg S moved, Daniel M seconded. No objections, comments or abstentions. Minutes approved.
+
+== PKCS#11 V3.1 ==
+=== HSS Identifiers ===
+* Noted that Michelle B is leaving ISC in a few weeks - so the TC should attempt to resolve this ASAP
+* Michelle noted that Daniel's feedback was fairly comprehensive and gave her what she needed unless anyone had further comment.
+* TC to review Daniel's comments with a view to approving changes on the next call.
+* Greg suggested that the Co-Chairs prompt members via email. 
+
+=== Wiki & Actions Items Review (Closing off v3.1) ===
+* Hamish C noted he had completed the review of AI4 and noted some items in email
+* Daniel M noted that some of the items picked up were already corrected in WD04 and he had already noted other items for the header file in communications with BobR
+* BobR noted some changes had been made to the header file barring the items noted relating to AES key wrap pad
+* Hamish & Bob discussed AES key wrap pad in relation to the decision to defer any changes related to this in v3.2
+* Daniel noted that it was only the ECDH Key Wrap that was problematic
+===== Motion to update the header file to include CKM_AES_KEY_WRAP_PKCS7 and CKM_RSA_AES_KEY_WRAP for key wrap pad and CKM_ECDH_AES_KEY_WRAP marked as and "Deprecated" (noting in the spec that this will be updated in v3.2). No other updates to the spec are needed. =====
+* Bob R makes the motion, Hamish C seconds. No objections, comments or abstentions. Motion approved.
+
+== New business ==
+* None
+
+== Next meeting ==
+* Next meeting will be May 12, 2021.
+
+== Call for late arrivals ==
+* 0 noted
+
+==== Motion to Adjourn ====
+* Daniel M moved. Greg S seconded. No objections, comments or abstentions. Meeting adjourned.
+
+== Meeting Adjourned at 2:04 PM PDT ==
+
