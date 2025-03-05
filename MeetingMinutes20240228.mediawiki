@@ -1,0 +1,79 @@
+= February 28, 2024 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PDT ==
+* Roll call (Bob R) – quorum achieved.
+* Valerie F taking minutes.
+
+=== Attendance ===
+* Attendance:
+
+Tim (V), Bob Relyea, Valerie F, Hamish Cameron, Greg Scott, Jonathan Schulze-Hewett, Tony Cox, Mike Markowitz, Dieter Bong,
+Observers: Hugo Landau, Anton Apaprov, Tomas Mraz, Tomas Vavra, Mark Cox, Sasha Nedvedicky, Neil Horman
+
+Kavi was down. As a TC we decided to have an informational only meeting with no official votes.
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (January 31, 2024)
+* PKCS#11 v3.2
+*** Work Items
+*** Action Items
+*** Work Items Deferred from 3.1
+*** Public Comments Items
+* PKCS#11 V3.0 Errata
+* New Business
+* Next Meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Motion: That the agenda for this meeting be approved.
+* Moved: Tim. Seconded: Greg. No objections, abstentions or comments. Agenda approved.
+
+==== Motion to approve Minutes (January 17, 2024) ====
+* Motion: That the minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes20240131  January 31, 2024] be approved.
+* Postponed due to Kavi still being out.
+
+== PKCS#11 v3.2 ==
+* Items tracked in [https://wiki.oasis-open.org/pkcs11/3.2WorkItems  Wiki]
+
+=== 3.2 Work Items ===
+* Item #6.1 KEM Draft. Bob still working out some issues. Noted Java is going with encapsulate/decapsulate.  Discussion of function called Seal, instead of passing null.
+* Item #9 : No updates.
+* Item #13: Deferred to 3.3.
+* Item #15: Greg has started on the usage guide.  Greg will take over ownership. 
+* Item #16: this may drift into next release.  
+
+=== 3.2 Action Items ===
+* Action #7 - Greg started, but cannot access all of the data right now.
+
+* Question: how do we track closing the loop? Answer: We will have to create a comment disposition log.
+
+=== Work Items Deferred Items from 3.1 ===
+* No items outstanding.
+
+=== Public Comments Items ===
+* PC Item #1 GCM and CCM Wrapping - Hamish continuing to review. Debating depth needed.  A few more items to flesh out.
+
+
+== PKCS#11 v3.0 Errata ==
+* Dieter B. is ready, once we can review / approve the PDF version of the Jan 31 meeting, and Kavi is back up and running, we could move forward.
+
+== New Business ==
+* Dieter B: Valerie commented on last version of the errata, and Dieter found a few places where we can improve wording and make things more clear. Dieter believes it is all editorial, so should be able to include in 3.2.  There were also some missing OIDs
+* Bob R. will be out March 27.
+* ICMC will be in San Jose, CA this year. Early bird registration expires March 20.  Call for papers runs through April 3. Please consider submitting a talk!
+* Heads up, US is changing time on March 10.
+
+== Next Meeting ==
+* Motion: Next meeting will be March 13.
+* Moved: Tim. Seconded: Hamish. No objections, abstentions, or comments. Motion passed.
+
+== Call for Late Arrivals ==
+* None
+
+==== Motion to Adjourn ====
+* Motion: That the meeting be adjourned.
+* Moved: Tim. Seconded: Dieter. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned at 1:27PM PT
