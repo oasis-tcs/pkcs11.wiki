@@ -1,0 +1,74 @@
+= March 13, 2024 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PDT ==
+* Roll call (Bob R) – quorum achieved.
+* Valerie F taking minutes.
+
+=== Attendance ===
+* Attendance:
+
+Bob Relyea, Valerie F, Scott Marshall, Jonathan Schulze-Hewett, Mike Markowitz, Dieter Bong
+
+While there were website issues, we decided to move forward with business.
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (January 31, 2024 and Feb 28, 2024)
+* PKCS#11 v3.2
+*** Work Items
+*** Action Items
+*** Work Items Deferred from 3.1
+*** Public Comments Items
+* PKCS#11 V3.0 Errata
+* New Business
+* Next Meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Motion: That the agenda for this meeting be approved.
+* Moved: Darren. Seconded: Dieter. No objections, abstentions or comments. Agenda approved.
+
+==== Motion to approve Minutes ====
+* Motion: That the minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes20240131  January 31, 2024] and [https://wiki.oasis-open.org/pkcs11/MeetingMinutes20240228  February 28, 2024] be approved.
+* Moved: Dieter. Seconded: Darren. No objections, abstentions or comments. Agenda approved.
+
+== PKCS#11 v3.2 ==
+* Items tracked in [https://wiki.oasis-open.org/pkcs11/3.2WorkItems  Wiki]
+
+=== 3.2 Work Items ===
+* Item #6.1 KEM Draft. Bob still working out some issues. Hope to have an update soon.
+* Item #9 : No updates.
+* Item #15: No updates.
+* Item #16: No updates.  May move to next release.
+
+=== 3.2 Action Items ===
+* No Updates.
+
+=== Work Items Deferred Items from 3.1 ===
+* No items outstanding.
+
+=== Public Comments Items ===
+* PC Item #1 No Updates
+
+
+== PKCS#11 v3.0 Errata ==
+* Valerie to reach out to Greg regarding minutes approval.
+
+== New Business ==
+* None.
+
+== Next Meeting ==
+
+* Motion: Next meeting will be March 27
+*** Bob & Jonathan request leave of absense. Mike Markowitz moved to approve. Dieter seconded. No objections, abstentions, or comments. Motion passed.
+* Moved to set next meeting as March 27: Dieter. Seconded: Mike. No objections, abstentions, or comments. Motion passed.
+
+== Call for Late Arrivals ==
+* None
+
+==== Motion to Adjourn ====
+* Motion: That the meeting be adjourned.
+* Moved: Jonathan. Seconded: Michael. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned at 1:21PM PT
