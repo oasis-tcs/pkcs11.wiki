@@ -1,46 +1,46 @@
 = May 25, 2016 Meeting Minutes =
 __NOTOC__
 == Meeting commenced 8:00PM GMT ==
- * Roll call (Valerie) - quorum achieved
+* Roll call (Valerie) - quorum achieved
 
 == Proposed agenda ==
 
- * Review / approval of the agenda
- * Review of previous meeting minutes [[Meetingminutes/Minutes11052016|May 11, 2016]]
- * V2.40
-  * Errata Process update
- * Header files/GitHub
- * V3.0
-  * Conformance statement for 3.0
-  * When/where to set identifiers
-   * passdown of side conversation
-  * TLS 1.X text improvements - Dina
-  * DSA text improvements, new mechanism - Dina
-  * HMAC general mechanism. Signature length of 0 - Dina
-  * SHA3/Shake - Bob R
-  * ChaCha20 - Chris Z
-  * Poly1305 - Chris Z
-  * ECDH Key Derivation - Christian
-  * EncryptCancel, DigestCancel, etc - Valerie
-  * C_GenerateRandom - Christian/Dieter
-  * C_renameToken, ChangeLabel and/or ClearTOken - Oracle
-  * CKA_UUID - Oracle
-  * Associating Attributes to Wrapped Keys - Graham S.
-  * AEAD - Message Based Encryption Functions (BobR)
-  * AES GCM proposal (Bob R)
-  * Extending Function table (Bob R)
-  * Forking (remove fork behaviour from standard, add fork_safe flag) - BobR
-  * C_LoginUser (Hai-May)
-  * KMIP mappings - Tim
- * NIST CMVP Feedback - Bob R.
- * New Business
-  * Update (startin in June) dialin information
-   * Should we add webex?
- * Review Action Items
- * Adjourn
+* Review / approval of the agenda
+* Review of previous meeting minutes [[Meetingminutes/Minutes11052016|May 11, 2016]]
+* V2.40
+** Errata Process update
+* Header files/GitHub
+* V3.0
+** Conformance statement for 3.0
+** When/where to set identifiers
+*** passdown of side conversation
+** TLS 1.X text improvements - Dina
+** DSA text improvements, new mechanism - Dina
+** HMAC general mechanism. Signature length of 0 - Dina
+** SHA3/Shake - Bob R
+** ChaCha20 - Chris Z
+** Poly1305 - Chris Z
+** ECDH Key Derivation - Christian
+** EncryptCancel, DigestCancel, etc - Valerie
+** C_GenerateRandom - Christian/Dieter
+** C_renameToken, ChangeLabel and/or ClearTOken - Oracle
+** CKA_UUID - Oracle
+** Associating Attributes to Wrapped Keys - Graham S.
+** AEAD - Message Based Encryption Functions (BobR)
+** AES GCM proposal (Bob R)
+** Extending Function table (Bob R)
+** Forking (remove fork behaviour from standard, add fork_safe flag) - BobR
+** C_LoginUser (Hai-May)
+** KMIP mappings - Tim
+* NIST CMVP Feedback - Bob R.
+* New Business
+** Update (startin in June) dialin information
+*** Should we add webex?
+* Review Action Items
+* Adjourn
 
 ===== Motion to approve Agenda =====
- * Tim Moves, Jeff seconds, no comments, objections or abstentions. Agenda approved.
+* Tim Moves, Jeff seconds, no comments, objections or abstentions. Agenda approved.
 
 ==== Motion to approve meeting minutes ====
 * May 11: https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes11052016
@@ -48,100 +48,100 @@ __NOTOC__
 
 == v2.40  ==
 === Errata process update ===
- * Valerie - update is still in process
+* Valerie - update is still in process
 
 == Header Files ==
 === Use of GitHub ===
- * Valerie: no update from Chet yet on what other TCs are doing
+* Valerie: no update from Chet yet on what other TCs are doing
 
 == v3.0 ==
 
 === Conformance statement for 3.0 ===
- * Valerie: Approved - working  with Chris to insert this in the document.
+* Valerie: Approved - working  with Chris to insert this in the document.
 
 === When/where to set identifiers ===
- * No Progress - deferred
+* No Progress - deferred
 
 === DSA text improvements, new mechanism - Dina ===
- * Not ready yet - deferred
+* Not ready yet - deferred
 
 === TLS 1.X text improvements - Dina ===
- * Not ready yet - deferred
+* Not ready yet - deferred
 
 === HMAC general mechanism. Signature length of 0 - Dina ===
- * Not ready yet
+* Not ready yet
 
 === SHA3/Shake - Bob R ===
- * Not ready yet - deferred
+* Not ready yet - deferred
 
 === ChaCha20 - Chris Z ===
- * Deferred
+* Deferred
 
 === Poly1305 - Chris Z ===
- * Deferred
+* Deferred
 
 === ECDH Key Derivation - Christian/Deiter ===
- * It has been downloaded many times but no comments received yet
- * multiple requests for more time to review
- * Valerie to send out a reminder
+* It has been downloaded many times but no comments received yet
+* multiple requests for more time to review
+* Valerie to send out a reminder
 
 === EncryptCancel, DigestCancel, etc - Valerie ===
- * No Progress - deferred * Deferred
+* No Progress - deferred * Deferred
 
 === C_GenerateRandom - Deiter & Christian ===
- * Still working on a draft proposal - should be ready for the next meeting
+* Still working on a draft proposal - should be ready for the next meeting
 
 === C_renameToken, ChangeLabel and/or ClearToken - Oracle ===
- * No Progress - deferred
+* No Progress - deferred
 
 === CKA_UUID - Oracle ===
- * Not ready yet should be ready for next meeting - deferred 
+* Not ready yet should be ready for next meeting - deferred 
 
 === Associating Attributes to Wrapped Keys - Graham S. ===
- * Deferred
+* Deferred
 
 === AEAD - Message Based Encryption Functions (BobR) ===
- * Bob received comment from Dieter and uploaded corrections. Needs review
- * Valerie to push for review at next meeting
+* Bob received comment from Dieter and uploaded corrections. Needs review
+* Valerie to push for review at next meeting
 
 === AES GCM proposal (Bob R) ===
- * Deferred
- * Valerie to push for review by next meeting with a view to balloting at next meeting
+* Deferred
+* Valerie to push for review by next meeting with a view to balloting at next meeting
 
 === Extending Function table (Bob R) ===
- * Deferred
+* Deferred
 === Forking (remove fork behavior from standard, add fork_safe flag) - Bob R ===
- * Deferred
+* Deferred
 
 === C_LoginUser (Hai-May) ===
- * Deferred
+* Deferred
 
 === KMIP mappings (Tim H) ===
- * Deferred
+* Deferred
 
 == NIST CMVP Feedback ==
- * Deferred
+* Deferred
 
 == New Dialin ==
- * Valerie to provide detaiuls of new dialin
+* Valerie to provide detaiuls of new dialin
 
 == CMVP update ==
- * Valerie: New membership - change of pace
- * Tim reported an awareness that the PKCS11 TC was active and worth paying attention to
+* Valerie: New membership - change of pace
+* Tim reported an awareness that the PKCS11 TC was active and worth paying attention to
 
 == Next meeting date ==
- *  8th June, 2016
+*  8th June, 2016
 
 == New Topic ==
- * none
+* none
 
 === Action Items ===
 * See Jira - https://issues.oasis-open.org/browse/PKCS/?selectedTab=com.atlassian.jira.jira-projects-plugin:issues-panel
 
 == Call for late arrivals ==
- * None.
+* None.
 
 == Motion to Adjourn ==
- * Tim moves. Jeff seconds. No objections. No abstentions. Meeting adjourned.
+* Tim moves. Jeff seconds. No objections. No abstentions. Meeting adjourned.
 
 = Meeting Adjourned at 8:27PM GMT =
