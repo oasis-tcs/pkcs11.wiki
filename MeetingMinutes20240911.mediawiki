@@ -1,0 +1,82 @@
+= September 11, 2024 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:02 PM PT ==
+* Roll call taken by Valerie F, quorum achieved.
+* Valerie F took minutes, through 1:33.  Jonathan took the rest and Valerie integrated together.
+
+=== Attendance ===
+* Attendance: Valerie Fenwick, Bob Relyea, Simo Sorce, Jonathan Schulze-Hewett, Tony Cox, Tim Hudson, Scott Marshall, Dieter Bong, Darren Johnson
+
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (August 28, 2024)
+* PKCS#11 v3.2
+** Work Items
+** Action Items
+** Public Comments Items
+* PKCS#11 V3.0 Errata
+* New Business
+* Next Meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Motion: That the agenda for this meeting be approved.
+* Moved: Tim . Seconded: Jonathan. No objections, abstentions or comments. Agenda approved.
+
+==== Motion to approve Minutes ====
+* Motion: That the minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes20240828  August 28, 2024] be approved.
+* Moved: Jonathan . Seconded: Bob. Comments: 1 member does not feel comfortable approving, and will abstain, as they did not attend.  There was a half completed Tim sentence in the last meeting, but Tim was having connectivity issues. No objections. Minutes approved.
+
+== PKCS#11 v3.2 ==
+* Items tracked in [https://wiki.oasis-open.org/pkcs11/3.2WorkItems  Wiki]
+
+=== 3.2 Work Items ===
+* Item #9 : Tim moves to accept Updated Profiles document with updated XML formatting uploaded July 31, 2024. Dieter seconds. No objections, abstentions or comments. Motion Approved.
+*** URLs have some issues, though they will be fixed up by OASIS staff when publshed. 
+* Item #15: Valerie moves to approve the Usage guide Dieter uploaded PKCS #11 v 3.2 Usage Guide on 06-Aug-2024. Tim seconds. No objections, abstention, or comments. Usage guide is approved.
+* Item #20: Tim has some concerns regarding naming matching NIST names. There are also some copy/paste issues (or formatting that got mixed up in one of the documents)
+*** Do we need deterministic variants? Tim believes yes (or none of them)
+*** Tim expresses using the name Falcon, Bob is leaning towards FNDSA. Jonathan and Simo feel strongly that we shouldn't add the mech until NIST approves the spec.  General consensus that we should not add to specification until NIST approves. 
+*** Bob will make an update with the section on Falcon removed, and add deterministic for hash and pre-hash.
+*** Darren had questions on the table with single part and multi-part of ML-DSA.  
+*** Tim moves to approve the document with the removal of the Falcon section and the addition of deterministic mechanisms for the hash and pre-hash. Darren seconded. No objections, abstentions, or comments. Motion approved.
+
+
+
+=== 3.2 Action Items ===
+
+
+=== Public Comments Items ===
+* 
+
+=== Other v3.2 Items ===
+* Need to approve identifiers, approve changes in your section, approve headerfiles. 
+* Bob R allocated IDs for all the new items. He’s now using the lower numbers in the gaps left between items. Tim H expressed a concern that there were some values in those gaps that might cause issues due to some v2.3-v2.4 miscue. Tim H will dig to see if he can find which ones he’s concerned about as will Bob R. Bob R will redo the IDs avoiding the problem items and present them for approval at the next meeting.
+*** Bob R he’ll have the header files ready for next time
+
+* Email from: Robert Künnemann (shared by Darren Johnson)
+*** Outstanding action: Valerie to add the substantive changes to 3.3 work item list.
+
+== PKCS#11 v3.0 Errata ==
+* Pending Jira ticket/action. 
+
+== New Business ==
+* Simo's issues sent in email
+*** Please add Work Item 21 – Address Simo’s Issues with Section 6.0 TLS 1.2
+*** Bob R., Tim H., Simo, and Jonathan H. discussed Simo’s Dual Functions email. Conclusion is to add addressing this as Work Item 22.
+* Bob R. – Who will attend ICMC in person? Simo, Bob, Valerie, and Tony
+
+
+== Next Meeting ==
+* Tim moved to set next meeting for Sept 25, 2024. Seconded: Dieter. No objections, abstentions, or comments. Meeting date set.
+
+== Call for Late Arrivals ==
+* Darren J
+
+==== Motion to Adjourn ====
+* Motion: That the meeting be adjourned.
+* Moved: Tim Seconded: Darren. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned
