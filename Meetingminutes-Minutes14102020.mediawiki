@@ -1,0 +1,86 @@
+= October 14, 2020 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PDT ==
+* Roll call (Tony) - quorum achieved.
+* Tony taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Agenda
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes September 30, 2020)
+* PKCS#11 V3.1
+** CKM_ECDH Key Wrap (motion to approve)
+** PKCS#11 Profiles (Update - Tim H)
+** Wiki Items Review (Closing off v3.1)
+** Meeting AIs (Closing off v3.1)
+* New Business
+** XMSS(MT)
+** New mechanism proposal (Jonathan)
+** Semiblock (Hamish)
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Daniel M moved, Jerry S seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve Minutes (September 30, 2020) ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes30092020  September 30, 2020] 
+* Daniel M moved,  Dieter B seconded. No objections, comments or abstentions. Minutes approved.
+
+
+== PKCS#11 V3.1 ==
+==== CKM_ECDH Key Wrap ====
+* Daniel noted that there we some issues with what was proposed and stated that it needs further work - suggested that it be pushed to PKCS#11 v3.2
+* Bob R agreed with Daniel's comment
+* Jonathan queries whether we want to implement a protocol.
+* Moving item to v3.2 work. 
+
+=== PKCS#11 Profiles ===
+* Tim H presented the updated PKCS#11 v3.0 profiles
+* Tim H requested an identifier for the CKP_COMPLETE_PROVIDER profile
+* Tim also noted the corresponding required changes had been made to the specification "Conformance" section.
+* Daniel asked about the scope and number of test cases WRT to the conformance statements - Tim answered that this will be sequences from initialisation through to finalisation.
+* Agreed xml test cases will be handled in parallel with editorial work and published to the TC prior to being pulled into the Git repository
+* Michelle asked if she needed to provide XML test cases for HSS
+* Tim answered that there was no requirement as there is no HSS profile at this stage
+* Bob noted there was no TLS_KDF profile
+* Tim will merge and upload (editorial)
+
+==== Motion to include include spec changes and new WD02 Profiles ====
+* Tim H moved, Daniel M seconded. No objections, comments or abstentions. Motion approved.
+
+=== Wiki Items Review ===
+* Tony C walked through the wiki items and noted the editorial items that would now remain with all other open items being moved to a new PKCS #11 v3.2 wiki page.
+
+=== F2F Meeting AIs ===
+* Tony C walked through the list noting the items that will be moved to the v3.2 wiki page
+* Dieter B suggested moving the "Dropped Items" to a separate page for easy reference
+
+== New business ==
+=== XMSS(MT) ===
+** Noted there are pending changes from NIST due in December 2020. This should work into the v3.2 time frame. Further discussion required prior to adoption into v3.2 document set.
+** Tony C to note in AIs for v3.2
+
+=== Semiblock ===
+* Hamish walked through recent upload for blocksize & padding = semiblock
+* Tony C & Bob R agreed this was borderline editorial and as such should be included into v3.1 if the TC accepts.
+
+==== Motion to include changes into the PKCS#11 Spec/Mechanisms v3.1  ====
+* Tim H moves, Dieter B seconds. No objections, comments or abstentions. Motion approved.
+* Tony C to add action item for inclusion
+
+== Next meeting ==
+* Next meeting will be October 28, 2020.
+
+== Call for late arrivals ==
+* 0 noted
+
+== Motion to Adjourn ==
+* Greg S moved. Jonathan S seconded. No objections, comments or abstentions. Meeting adjourned.
+
+== Meeting Adjourned at 1:44 PM PDT ==
