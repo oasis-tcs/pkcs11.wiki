@@ -1,0 +1,58 @@
+= May 12, 2021 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PDT ==
+* Roll call (Tony) - quorum achieved.
+* Tony taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Agenda
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (April 28, 2021)
+* PKCS#11 V3.1
+** HSS discussion
+*** Strength Summary
+** Wiki & Actions Items Review (Closing off v3.1)
+*** Line by line review
+* New Business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Tim H moved, Dieter B seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve Minutes (April 28, 2021) ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes28042021  April 28, 2021] 
+* Daniel M moved, Greg S seconded. No objections, comments or abstentions. Minutes approved.
+
+== PKCS#11 V3.1 ==
+=== HSS Identifiers ===
+* Daniel expounded on his email focussing on attributes and in particular focussing on inserting the algorithm name (or an abbreviation thereof) within the attribute name/structure.
+* Bob noted that there are some exceptions (eg subprime, DES etc) that are used by multiple algorithms
+* Tim H sought clarification on public & private key (single vs array - "type" vs "types) - all good
+* Michelle to update proposal and repost and Bob R will implement identifiers to suit.
+* Daniel M walked through a few minor corrections - Michelle happy to amend the proposal to suit
+* General agreement that (pending last review) we were good to go.
+
+=== Wiki & Actions Items Review (Closing off v3.1) ===
+* Tony C noted that Dieter B had added WD03 references to the wiki table to complement existing WD01 & WD02 references. At this stage, there are no differences in reference numbering between WD03 and WD04 so the checking can be completed.
+* Tony C is taking a seconds pass through the reference numbers as a backup - TC members to review remaining items prior to closing off v3.1
+* Hamish asked about status of WD04 & header files based on motion made at last meeting (April 28). Bob confirmed these would be added in along with the HSS identifiers.
+
+== New business ==
+* None
+
+== Next meeting ==
+* Next meeting will be May 26, 2021.
+
+== Call for late arrivals ==
+* 1 noted
+
+==== Motion to Adjourn ====
+* Tim H moved. Jerry S seconded. No objections, comments or abstentions. Meeting adjourned.
+
+== Meeting Adjourned at 1:22 PM PDT ==
