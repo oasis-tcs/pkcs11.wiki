@@ -1,0 +1,79 @@
+= January 31, 2024 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PDT ==
+* Roll call (Bob R) – quorum achieved.
+* Greg S taking minutes.  Amended by Valerie F on March 27, 2024 to update the new URL for Errata document.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (January 17, 2024)
+* PKCS#11 v3.2
+*** Work Items
+*** Action Items
+*** Work Items Deferred from 3.1
+*** Public Comments Items
+* PKCS#11 V3.0 Errata
+* New Business
+* Next Meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Motion: That the agenda for this meeting be approved.
+* Moved: Valerie F. Seconded: Greg S. No objections, abstentions or comments. Agenda approved.
+
+==== Motion to approve Minutes (January 17, 2023) ====
+* Motion: That the minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes20240117  January 17, 2023] be approved.
+* Moved: Hamish C. Seconded: Dieter B. No objections, abstentions or comments. Minutes approved.
+
+== PKCS#11 v3.2 ==
+* Items tracked in [https://wiki.oasis-open.org/pkcs11/3.2WorkItems  Wiki]
+
+=== 3.2 Work Items ===
+* Item #3 RNG Flag - Motion: To accept Dieter's proposal [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/71639/What%20does%20RNG%20flag%20mean_V2.docx  What does the RNG Flag mean_V2] and replacing the words "It is not specified in Cryptoki that all mechanisms supported by the token are implemented in hardware in the token, or which mechanisms are implemented in hardware and which in firmware/software in the token, when CKF_HW_SLOT is true" with the words "Implementations should not imply an interpretation about the security properties based on the CKF_HW_SLOT. The flag is intended purely as an indicator that the slot is a physical realisation. How the implementation that offers the physical slot implements mechanisms (software/firmware/hardware) is unrelated to this flag"
+*** Moved: Tim H. Seconded: Dieter B. No objections, abstentions, or comments. Motion passed. 
+* Item #6.1 KEM Draft. Bob not updated the document yet but has obtained the information he needs to proceed with the updates.
+* Item #6.2 No update.
+* Item #6.3 No update.
+* Item #9 No update.
+* Item #13 Cross Version Compatibility - Motion: To push this work item to PKCS11 V3.3
+*** Moved: Tim H. Seconded: Hamish C. No objections, abstentions, or comments. Motion passed.
+* Item #15 No update.
+* Item #16 No update.
+
+=== 3.2 Action Items ===
+* Action #7 - No update.
+
+=== Work Items Deferred Items from 3.1 ===
+* No items outstanding.
+
+=== Public Comments Items ===
+* PC Item #1 GCM and CCM Wrapping - Hamish to prepare V8 following involved discussion.
+* PC Item #3 C_SetPIN - Motion: To push this work item to PKCS11 V3.3
+*** Moved: Tim H. Seconded: Darren J. No objections, abstentions, or comments. Motion passed.
+
+== PKCS#11 v3.0 Errata ==
+* Dieter B. has uploaded WD03 of the errata text reviewed and seems to be complete.
+*** Motion: That the TC approves Working draft 03 of the Errata for PKCS#11 Current Mechanisms Specification V3.0. at https://groups.oasis-open.org/higherlogic/ws/groups/922ef643-1e10-4d65-a5ea-018dc7d3f0a4/download/71629/pkcs11-curr-v3.0-E01-WD03.docx as an Errata Draft to PKCS #11 Cryptographic Token Interface Current Mechanisms Specification Version 3.0 approved on 15 June 2020 and confirm that the errata corrections do not constitute Substantive Changes to the Standard, further that the TC approves submitting this Errata Draft for 15 day public review.
+*** Moved: Greg S. Seconded: Tim H.  No objections, abstentions, or comments. Motion passed.
+
+== New Business ==
+* Co-Chair - Greg S resigning as Co-chair for health reasons and other TC workload.
+*** Motion: Nomination of Valerie Fenwick as new Co-Chair.
+*** Moved: Tim H. Seconded: Bob R. Valerie accepted the nomination. No objections, abstentions, or comments. Motion passed.
+
+== Next Meeting ==
+* Motion: Next meeting will be February 28.
+* Moved: Greg S. Seconded: Valerie F. No objections, abstentions, or comments. Motion passed.
+
+== Call for Late Arrivals ==
+* None
+
+==== Motion to Adjourn ====
+* Motion: That the meeting be adjourned.
+* Moved: Tim H. Seconded: Valerie F. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned at 2:04 PM PDT
