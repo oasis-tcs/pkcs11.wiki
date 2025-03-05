@@ -1,0 +1,79 @@
+= June 05, 2024 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PT ==
+* Roll call taken by Valerie F, quorum achieved.
+* Valerie F taking minutes.
+
+=== Attendance ===
+* Attendance: Valerie Fenwick,  Tony Cox, Jonathan Schulze-Hewett, Darren Johnson, Dieter Bong, Bob Relyea
+*
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (May 22, 2024)
+* PKCS#11 v3.2
+** Work Items
+** Action Items
+** Public Comments Items
+* PKCS#11 V3.0 Errata
+* New Business
+* Next Meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Motion: That the agenda for this meeting be approved.
+* Moved: Dieter. Seconded: Tony. No objections, abstentions or comments. Agenda approved.
+
+==== Motion to approve Minutes ====
+* Motion: That the minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes20240522  May 22, 2024] be approved.
+* Moved: Jonathan. Seconded: Valerie. No objections, abstentions or comments. Minutes approved.
+
+== PKCS#11 v3.2 ==
+* Items tracked in [https://wiki.oasis-open.org/pkcs11/3.2WorkItems  Wiki]
+
+=== 3.2 Work Items ===
+* Item #6.1: Bob: 
+*** Bob has incorporated feedback from Darren. Darren asked about standards for ephemeral keys. Do we need to list them?
+***** Tony asked: does specifying versions impact interoperability? Unlikely, sounds like it could be an editorial choice to list or not.
+*** Current spec drops the KDF, Bob is proposing dropping and return the link native to the parameter set.
+*** Add a note regarding CKA_KEY_TYPE is supplied by the mechanism as CKO_SECRET_KEY.
+*** Saved as draft 6.
+* Item #6.2: Bob:
+*** See above.
+* Item #9 : No updates.
+* Item #15: No updates.
+
+
+=== 3.2 Action Items ===
+* No Updates.
+
+=== Public Comments Items ===
+* PC Item #1. 
+
+=== Other v3.2 Items ===
+* Dieter: For Work Item #1, there was an updated version of the document (versions 4 & 5) uploaded, but that we had not discussed as a full TC.
+*** Request that Dieter share his findings with full TC, then we can approve the latest drafts in next meeting.
+* Dieter & Bob cannot edit the wiki. Will share their desired edits to Valerie to incorporate.
+
+== PKCS#11 v3.0 Errata ==
+* Paul sent out draft for 30 day review on May 24, 2024.
+
+== New Business ==
+* none
+
+== Next Meeting ==
+* June 19 is US holiday. Valerie will not be here.
+* Jonathan will be on vacation July 3.
+* Bob moved to set next meeting for July 3. Seconded: Dieter. No objections, abstentions, or comments. Motion passed.
+*** Valerie moved to allow leave of absence for Jonathan July 3. Dieter seconds. No objections, abstentions, or comments. Motion passed.
+
+
+== Call for Late Arrivals ==
+* 
+
+==== Motion to Adjourn ====
+* Motion: That the meeting be adjourned.
+* Moved: Dieter. Seconded Jonathan . No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned at 1:34 PM
