@@ -52,7 +52,7 @@ __NOTOC__
 === Summer meeting schedule for PKCS 11 TC ===
 
 == V2.40 ==
-*** I'll be reviewing status of V2.40 header files with Chet and will report back
+* I'll be reviewing status of V2.40 header files with Chet and will report back
 
 == V2.41 ==
 === AES GCM & CCM: CKA_VALUE_LEN and C_UnwrapKey ===
