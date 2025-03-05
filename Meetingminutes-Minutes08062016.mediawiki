@@ -1,24 +1,25 @@
 = June 8, 2016 Meeting Minutes =
 __NOTOC__
+__NOTOC__
 == Meeting commenced 8:00PM GMT ==
- * Roll call (Valerie) - quorum achieved
+* Roll call (Valerie) - quorum achieved
 
 === Quorum details ===
- * Minimum members needed for quorum = 15
- * Members attended (13/15 - 87%) :
-   * Bong, Dieter
-   * Chao, Hai-May
-   * Cox, Tony
-   * Fenwick, Valerie
-   * Gleeson, Susan
-   * Hudson, Tim
-   * Joseph, Mark
-   * Leiseboer, John
-   * Powers, Mark
-   * Puri, Ajai
-   * Relyea, Robert
-   * Rich, Bruce
-   * Zimman, Chris
+* Minimum members needed for quorum = 15
+* Members attended (13/15 - 87%) :
+*** Bong, Dieter
+*** Chao, Hai-May
+*** Cox, Tony
+*** Fenwick, Valerie
+*** Gleeson, Susan
+*** Hudson, Tim
+*** Joseph, Mark
+*** Leiseboer, John
+*** Powers, Mark
+*** Puri, Ajai
+*** Relyea, Robert
+*** Rich, Bruce
+*** Zimman, Chris
 
 == Proposed agenda ==
 * Review / approval of the agenda
@@ -54,7 +55,7 @@ __NOTOC__
 * Adjourn
 
 ===== Motion to approve Agenda =====
- * Tim Moves, Sue seconds, no comments, objections or abstentions. Agenda approved.
+* Tim Moves, Sue seconds, no comments, objections or abstentions. Agenda approved.
 
 ==== Motion to approve meeting minutes ====
 * May 25: https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes25052016
@@ -62,106 +63,108 @@ __NOTOC__
 
 == v2.40  ==
 === Errata process update ===
- * Valerie - update is still in process with Chet
+* Valerie - update is still in process with Chet
 
 == Header Files ==
 === Use of GitHub ===
- * Valerie: Chet & TC admin have reviewed the repository that Chris Z has set up.
- * nothing populated yet.
- * Reminder: this is not an official TC work product/area. It is simply a collaboration tool for ongoing development.
+* Valerie: Chet & TC admin have reviewed the repository that Chris Z has set up.
+* nothing populated yet.
+* Reminder: this is not an official TC work product/area. It is simply a collaboration tool for ongoing development.
 
 == v3.0 ==
 === When/where to set identifiers ===
- * Standing rule designed to cover this
- * General discussion on standing rule concerning allocation of identifiers
- * Valerie to work with TC admin to take this forward
+* Standing rule designed to cover this
+* General discussion on standing rule concerning allocation of identifiers
+* Valerie to work with TC admin to take this forward
 
 ==== Motion to approve standing rule ====
 * Motion to approve the TC standing rule posted by Valerie (https://www.oasis-open.org/apps/org/workgroup/pkcs11/email/archives/201606/msg00005.html)
 * Chris Z Moves, Tim seconds, no comments, objections or abstentions. Motion carried
 
 === DSA text improvements, new mechanism - Dina ===
- * Deferred
+* Deferred
 
 === TLS 1.X text improvements - Dina ===
- * Deferred
+* Deferred
 
 === HMAC general mechanism. Signature length of 0 - Dina ===
- * Deferred
+* Deferred
 
 === SHA3/Shake - Bob R ===
- * Deferred
+* Deferred
 
 === ChaCha20 - Chris Z ===
- * Deferred
+* Deferred
 
 === Poly1305 - Chris Z ===
- * Deferred
+* Deferred
 
 === ECDH Key Derivation - Christian/Deiter ===
- * Dieter: posted a cortretion - no further comments received.
- * Bob R: Noted that some identifiers had been used
+* Dieter: posted a cortretion - no further comments received.
+* Bob R: Noted that some identifiers had been used
 
 ==== Motion ballot approve ECDH Key Derivation ====
- * Motion to approve take ECDH Key Drivation proposal to ballot once identifiers have been allocated
- * Tim Moves, Dieter seconds, no comments, objections or abstentions. Motion carried
+* Motion to approve take ECDH Key Drivation proposal to ballot once identifiers have been allocated
+* Tim Moves, Dieter seconds, no comments, objections or abstentions. Motion carried
 
 === EncryptCancel, DigestCancel, etc - Valerie ===
- * Deferred
+* Deferred
 
 === C_GenerateRandom - Deiter & Christian ===
- * Dieter provided a brief overview of two proposed extensions to retrieve random
- * Intent to align with the KMIP 1.3 functionality
- * Tim voluteerd to take to the KMIP TC
+* Dieter provided a brief overview of two proposed extensions to retrieve random
+* Intent to align with the KMIP 1.3 functionality
+* Tim voluteerd to take to the KMIP TC
 
 === C_renameToken, ChangeLabel and/or ClearToken - Oracle ===
- * Deferred
+* Deferred
 
 === CKA_UUID - Oracle ===
- * Deferred
+* Deferred
 
 === Associating Attributes to Wrapped Keys - Graham S. ===
- * Graham sent out his proposal
- * Valerie to check status with Graham for next call
- * Tim is workign on more detailed feedback
+* Graham sent out his proposal
+* Valerie to check status with Graham for next call
+* Tim is workign on more detailed feedback
 
 === AEAD - Message Based Encryption Functions (BobR) ===
- * Deferred
+* Deferred
 
 === AES GCM proposal (Bob R) ===
- * Deferred
+* Deferred
 
 === Extending Function table (Bob R) ===
- * Deferred
+* Deferred
 
 === Forking (remove fork behavior from standard, add fork_safe flag) - Bob R ===
- * Deferred
+* Deferred
 
 === C_LoginUser (Hai-May) ===
- * Deferred
+* Deferred
 
 === KMIP mappings (Tim H) ===
- * Deferred
+* Deferred
 
 == NIST CMVP Feedback ==
- * Tim sent out draft to chairs for quick feedback prior to upload
+* Tim sent out draft to chairs for quick feedback prior to upload
 
 == Valerie away ==
- * Valerie will be away until the end of June - Bob R will be available to run the next meeting.
+* Valerie will be away until the end of June - Bob R will be available to run the next meeting.
 
 == Next meeting date ==
- * 22nd June, 2016
+* 22nd June, 2016
 
 == New Topic ==
- * none
+* none
 
 === Action Items ===
 * See Jira - https://issues.oasis-open.org/browse/PKCS/?selectedTab=com.atlassian.jira.jira-projects-plugin:issues-panel
 
 == Call for late arrivals ==
- * 2 members noted
+* 2 members noted
 
 == Motion to Adjourn ==
- * Tim moves. Sue seconds. No objections. No abstentions. Meeting adjourned.
+* Tim moves. Sue seconds. No objections. No abstentions. Meeting adjourned.
 
 = Meeting Adjourned at 8:50PM GMT =
+
+
