@@ -1,0 +1,79 @@
+= September 29, 2021 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PDT ==
+* Roll call (Tony) - quorum achieved.
+* Tony taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Agenda
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (September 15, 2021)
+* PKCS#11 V3.1
+** WD Status
+** ECDSA & Edwards keys
+** Wiki & Actions Items Review (Closing off v3.1)
+*** Line by line review
+* PKCS#11 v3.2
+** FIPS indicator
+* GitHub
+* New Business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Hamish C moved, Daniel M seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve Minutes (September 1, 2021) ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes15092021   September 15, 2021] 
+* Jonathan S moved, Hamish C seconded. No objections, comments or abstentions. Minutes approved.
+
+== PKCS#11 V3.1 ==
+=== WD Status ===
+* Tony C noted that the updated WD was still under way awaiting resolution of item 13
+
+=== ECDSA & Edwards keys ===
+* Tony noted that this relates to Item 13 and the email from Danial M on August 24th - [[https://www.oasis-open.org/apps/org/workgroup/pkcs11/email/archives/202108/msg00013.html]] as well as further emails from Jonathan S and Daniel M.
+* All agreed that the RFCs referenced in the Spec did not specify an encoding to match and therefore the spec should simply reference the relevant RFCs
+* Dieter and Tony to produce a spec delta for review.
+* Dieter noted that the incorrect statement was added in v3.0 (when adding Edwards curve)
+* Tim C suggested that an Errata for v3.0 might be worth considering. Tony noted previous decisions to avoid a v3.0 errata and instead focus on v3.1 as it obsoletes the previous version.
+* Jonathan agreed with Tim's reasoning
+* Tony to come back to the TC with the process for doing an errata so a decision can be made.
+
+=== Wiki & Actions Items Review (Closing off v3.1) ===
+* Tony noted almost all items were resolved
+* Tony noted that items 13 (noted above) with 18 just needing a quick review in addition to small editorial item in the profiles (item #1)
+* Tim C asked if we were close to finished.
+* Tony C stated that once the items noted above were resolved, we could begin the move towards OASIS Specification (PR, SoUs, etc)
+
+== PKCS#11 V3.2 ==
+=== FIPS indicator ===
+* Bob R posted an update following the last meeting - [[https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/68961/PKCS11_FIPS_Indicator_proposal_draft2.pdf]]
+* Tim C indicated there were a few items remaining that needed changes but overall positive toward the approach taken.
+* Tim C  to provide written feedback
+* TC to review following assimilation of feedback.
+
+== Github updates ==
+* No action so far - revisit next meeting
+* Tim noted that a folder structure with a master for the working items was appropriate
+* Bob noted that labels were attached to folders and could be used.
+* Tony to present plan to TC at future meeting
+
+== New business ==
+* None 
+
+== Next meeting ==
+* Next meeting will be October 13, 2021.
+
+== Call for late arrivals ==
+* 0 noted
+
+==== Motion to Adjourn ====
+* Tim C moved. Daniel M seconded. No objections, comments or abstentions. Meeting adjourned.
+
+== Meeting Adjourned at 1:22 PM PDT ==
