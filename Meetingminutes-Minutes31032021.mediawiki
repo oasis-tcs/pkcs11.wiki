@@ -1,0 +1,70 @@
+= March 31, 2021 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PDT ==
+* Roll call (Tony) - quorum achieved.
+* Tony taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Agenda
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (March 17, 2021)
+* PKCS#11 V3.1
+** Wiki & Actions Items Review (Closing off v3.1)
+*** Line by line review
+** HSS discussion
+*** Strength Summary
+* New Business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Hamish C moved, Greg S seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve Minutes (March 17, 2021) ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes17032021  March 17, 2020] 
+* Daniel M moved, Tim H seconded. No objections, comments or abstentions. Minutes approved.
+
+== PKCS#11 V3.1 ==
+=== Wiki & Actions Items Review (Closing off v3.1) ===
+* Bob R to review WI 2
+* Bob R to review Wt6 & 7 (spec), Hamish to review header file
+* Tony C to review AI1
+* BobR to review profile for AI6
+* Daniel noted that (for AI12) the error code was missing from the header files. Daniel to send an email to Bob R regarding missing identifiers referencing his earlier email.
+* Bob R to check header file for identifier for AI16
+* WD04 will be the next version containing a range of updates 
+
+=== HSS Identifiers ===
+* Michelle noted email from Phillip L noting the hash could be used to determine strength
+* Tim H & Bob R noted that this did not appear to contain the required information without parsing the material to determine sufficient specifics to work it out
+* Michelle to update HSS proposal to add digest strenght used to generate top level keys
+* Tim H suggested that this still may be insufficient
+* Further discussion on how one determines how many keys used & remaining
+* Agreed new attribute required to identify keys remaining (attached as an ayttribute of the private key)
+* Bob R suggested that we do not need to know the signature strength as we can use the digest strength
+* Tim H queried if this was sufficient
+* Bob R suggested that we just use a smaller list of params referencing the IETF spec rather that specifying everything. The downside is that an application would need to parse information. The other approach is that we need to specify all attributes in pkcs#11 but if we do that, we need to maintain a mapping to outside specifications.
+* Bob expressed concern about referencing moving definitions (references/identifiers) in a header file
+* Discussion is summarised by the need for the TC to make a choice to either reference other specifications that define the blob or specify all of the parameters in the PCKS#11
+* Tim provided a link to LMS numbers [[https://www.iana.org/assignments/leighton-micali-signatures/leighton-micali-signatures.xhtml]]
+* Tim H to provide a write up to complete the minutes - see email thread [[https://www.oasis-open.org/apps/org/workgroup/pkcs11/email/archives/202103/msg00013.html]]
+
+
+== New business ==
+* None
+
+== Next meeting ==
+* Next meeting will be April 14, 2021.
+
+== Call for late arrivals ==
+* 1 noted
+
+==== Motion to Adjourn ====
+* Greg S moved. Jonathan S seconded. No objections, comments or abstentions. Meeting adjourned.
+
+== Meeting Adjourned at 2:54 PM PDT ==
