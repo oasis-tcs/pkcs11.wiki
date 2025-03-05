@@ -1,0 +1,83 @@
+= April 12, 2023 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:06PM PDT ==
+* Roll call (Bob) – quorum achieved.
+* Greg S taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (March 29, 2023)
+* PKCS#11 V3.1
+* PKCS#11 v3.2
+*** Work Items
+*** Action Items
+*** Work Items Deferred from 3.1
+*** Public Comments Items
+* New Business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Greg S moved, Hamish C seconded. No objections, abstentions or comments. Agenda approved.
+
+==== Motion to approve Minutes (March 29, 2023) ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes20230329  March 29, 2023]
+* Jonathan S moved, Greg S seconded. No objections, abstentions or comments. Minutes approved.
+
+== PKCS#11 v3.1 ==
+* Ballot now available at https://www.oasis-open.org/apps/org/workgroup/pkcs11/ballot.php?id=3770 This ballot closes 18-Apr-2023 at 11:59pm UTC
+
+== PKCS#11 v3.2 ==
+=== 3.2 Work Items ===
+* Item #1 - Completed.
+* Item #2 - Completed.
+* Item #3 - No update.
+* Item #4 - Completed.
+* Item #5 - Completed.
+* Item #6 - No update.
+* Item #7 - Completed.
+* Item #8 - Completed.
+* Item #9 - No update.
+* Item #10 – No update.
+* Item #11 - No update.
+
+=== 3.2 Action Items ===
+* Action #1 - Closed.
+* Action #2 - Closed.
+* Action #3 - Closed.
+* Action #4 - Closed.
+* Action #5 - Closed.
+* Action #6 - No Update.
+* Action #7 - No Update.
+* Action #8 - Closed.
+* Action #9 - Closed.
+
+=== Work Items Deferred Items from 3.1 ===
+* Item #1 - Closed.
+* Item #2 - Closed.
+
+=== Public Comments Items ===
+* PC Item #1 - Hamish will update the proposal.
+* PC Item #2 - Closed.
+* PC Item #3 - Tim has loaded an updated proposal at [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/70921/C_SetPINUser-C_InitPINUser-v2a.pdf  C_SetPINUser-C_InitPINUser-v2a] for review.
+* PC Item #4 - Reviewed by TC, considered editorial, Update by Dieter B at [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/70915/Small%20issues%20in%20PKCS11.pdf  Small issues in PKCS11]
+* PC Item # 5 - Reviewed by TC, considered editorial, Update by Dieter B at [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/70916/HMAC%20mechanisms.pdf  HMAC Mechanisms]
+
+== New Business ==
+* None
+
+== Next Meeting ==
+* Motion: Next meeting will be April 26.
+* Tim H moved, Gerry S seconded. No objections, abstentions, or comments. Motion passed.
+
+== Call for Late Arrivals ==
+* None.
+
+==== Motion to Adjourn ====
+* Tim H moved. Dieter B seconded. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned at 1:20 PM PDT
