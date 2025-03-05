@@ -1,6 +1,5 @@
-{{{
-## page was copied from FrontPage
-}}}
+__NOTOC__
+{{{ ## page was copied from FrontPage }}}
 Minutes for PKCS 11 TC weekly concall 22-January-2014 - Approved 28 February 2014
 <pre>
 
@@ -76,7 +75,7 @@ Minutes for PKCS 11 TC weekly concall 22-January-2014 - Approved 28 February 201
 	Valerie: how do people participating get registered? Tim: Jane will
 	register you and your nominated participants to special access passes
 	for the expo. 
-	
+
     AEAD discussion - Wan-Teh Chang
 	See the slides Wan-Teh send to the reflector. Worked on the slides with
 	Bob R. from Red Hat. Both using NSS.
@@ -95,7 +94,7 @@ Minutes for PKCS 11 TC weekly concall 22-January-2014 - Approved 28 February 201
 	Slide 5) now you can see we are calling C_EncryptInit more than we did
 	in the old days. It is useful to find a way to minimize these calls.
 
-   
+
    	slide 6) the IV or nonce must not be repeated.  In current API, the IV
 	is provided by the caller. it is important to verify that they are
 	really distinct.  Could we have the crypto module generate the IV? then

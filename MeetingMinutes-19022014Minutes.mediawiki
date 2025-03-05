@@ -1,71 +1,48 @@
 = PKCS 11 TC bi-weekly concall - 19 February 2014 =
+__NOTOC__
 * Approved 28 February 2014
 
-1 Opening remarks (co-chairs)
-
-2 Roll call (Bob)
-  Two members short of quorum (one after John Green added), so this meeting will be informational only.
-
-3 Review / approval of the agenda
-
-3 Review of previous meeting minutes
-
-    * 22-January-2014
-    * 05-February-2014
-     * Could not vote to approve, as we did not have quorum.
-
-4 Old Business
-
-    * Update on F2F
-      no updates on logistics.  Chris has gotten good feedback and should have the right food for everyone.
-
-    * Update on interop at RSA Conference
-       no updates
-
-    * Status of V2.40 edits
-       Chris will be putting up a draft to show progress. Some of the document changes are more involved than others. Chris wants to have it complete at the face to face.
-       Bob wants to have the documents as well as the comment resolution document.  Bob really hopes that we have quorum so that we can start the next review.<<BR>><<BR>>
-
-       Chris: question for Val and Bob, some of the things that Patrick pointed out, some of the words seemed like it may have been done with a tool (should vs could, etc) - not sure how to reply to them. There were also some non-editorial changes that came in. How should I proceed?  Bob: sounds like you're making the right changes, let Bob know about specific feedback.  It would be a tremendous amount of work to get our verbiage consistent through the entire document, given the history. We can say that the more complicated things are differed for this release.<<BR>><<BR>>
-
-
-       Chris will send the color coded response document to Valerie and Bob for guidance.<<BR>><<BR>>
-
-       
-       No other questions or comments.<<BR>><<BR>>
-
-
-    * Update on V3.0 topics
-       Some suggestions still have not turned into proposals.  Bob will ping people this week or over the weekend to see which things are coming forward, like a fork.  Let's try to get a handle on what's still on the table vs what will need to be deferred. Sven will help lead the discussion on the function table, that should be the afternoon.
-
-    * When should we meet again?
-     * 12 days after face to face was proposed for next time
-     * Giving ourselves the two weeks after face-to-face, will give us time for ballots, and to digest the face-to-face.  Any objections? None heard. Bob will update the calendar then.
-
-    * Minutes
-      Tim set up a basic wiki page, Valerie has filled it out.  Minutes going forward will be on the wiki. Valerie will not go back and link to all of the old minutes, but if someone else is so inspired, please feel free to do so (it is a wiki afterall).  Valerie has updated the main PKCS11 page to make the wiki link live.
-
-    * Anything else?
-      Wan-Teh: I'm interested in adding some new flags for password based key derivation (PKCS#5). It doesn't need to go into the current version of 2.40. What is the status of doing new proposals?<<BR>>
-      Bob: It would make sense to put together a brief write up and bring it forward at the face-to-face. <<BR>>
-      Wan-Teh: it's just one page, around SHA mechanisms<<BR>>
-      Bob R: We might need new mechanisms, we need to start thinking about how we're going to do this.<<BR>>
-      Bob G: we should start discussing where we stand with 3.0 and a second discussion about how do we update mechanisms more quickly. Bob will add that to the list of topics for the face2face.<<BR>>
-      Wan-Teh: would like this considered in the context of 2.40.<<BR>>
-      Bob: we need to discuss that. Doing that will make the review process more cumbersome.<<BR>>
-      Bob R.: Will do a presentation on initialization and parameter passing.<<BR>>
-      If there is anything else for the face-to-face, please send the topics to Bob.  Bob will set up a webex and that will create a new passcode for the phone.<<BR>>
-
-    * Topics for next call
-
-
-
-5 New Business
-
-6 Review Action Items
-   * Editor updates ofV2.40 docs
-
-7 Adjourn
-   not officially adjourned, but call ended at 1:25PM PT.
+# Opening remarks (co-chairs)
+# Roll call (Bob)
+#* Two members short of quorum (one after John Green added), so this meeting will be informational only.
+# Review / approval of the agenda
+#* Review of previous meeting minutes
+#** 22-January-2014
+#** 05-February-2014
+#*** Could not vote to approve, as we did not have quorum.
+# Old Business
+#* Update on F2F
+#** no updates on logistics.  Chris has gotten good feedback and should have the right food for everyone.
+#* Update on interop at RSA Conference
+#**no updates
+#* Status of V2.40 edits
+#** Chris will be putting up a draft to show progress. Some of the document changes are more involved than others. Chris wants to have it complete at the face to face.
+#** Bob wants to have the documents as well as the comment resolution document.  Bob really hopes that we have quorum so that we can start the next review.<BR><BR>
+#** Chris: question for Val and Bob, some of the things that Patrick pointed out, some of the words seemed like it may have been done with a tool (should vs could, etc) - not sure how to reply to them. There were also some non-editorial changes that came in. How should I proceed?  Bob: sounds like you're making the right changes, let Bob know about specific feedback.  It would be a tremendous amount of work to get our verbiage consistent through the entire document, given the history. We can say that the more complicated things are differed for this release.<BR><BR>
+#*** Chris will send the color coded response document to Valerie and Bob for guidance.<BR><BR>
+#*** No other questions or comments.<BR><BR>
+#* Update on V3.0 topics
+#** Some suggestions still have not turned into proposals.  Bob will ping people this week or over the weekend to see which things are coming forward, like a fork.  Let's try to get a handle on what's still on the table vs what will need to be deferred. Sven will help lead the discussion on the function table, that should be the afternoon.
+#* When should we meet again?
+#** 12 days after face to face was proposed for next time
+#** Giving ourselves the two weeks after face-to-face, will give us time for ballots, and to digest the face-to-face.  Any objections? None heard. Bob will update the calendar then.
+#* Minutes
+#** Tim set up a basic wiki page, Valerie has filled it out.  Minutes going forward will be on the wiki. Valerie will not go back and link to all of the old minutes, but if someone else is so inspired, please feel free to do so (it is a wiki afterall).  Valerie has updated the main PKCS11 page to make the wiki link live.
+#* Anything else?
+#** Wan-Teh: I'm interested in adding some new flags for password based key derivation (PKCS#5). It doesn't need to go into the current version of 2.40. What is the status of doing new proposals?<BR>
+#*** Bob: It would make sense to put together a brief write up and bring it forward at the face-to-face. <BR>
+#*** Wan-Teh: it's just one page, around SHA mechanisms<BR>
+#*** Bob R: We might need new mechanisms, we need to start thinking about how we're going to do this.<BR>
+#*** Bob G: we should start discussing where we stand with 3.0 and a second discussion about how do we update mechanisms more quickly. Bob will add that to the list of topics for the face2face.<BR>
+#*** Wan-Teh: would like this considered in the context of 2.40.<BR>
+#*** Bob: we need to discuss that. Doing that will make the review process more cumbersome.<BR>
+#*** Bob R.: Will do a presentation on initialization and parameter passing.<BR>
+#** If there is anything else for the face-to-face, please send the topics to Bob.  Bob will set up a webex and that will create a new passcode for the phone.<BR>
+#* Topics for next call
+# New Business
+# Review Action Items
+#* Editor updates ofV2.40 docs
+# Adjourn
+#* not officially adjourned, but call ended at 1:25PM PT.
 
 = Action Items =
