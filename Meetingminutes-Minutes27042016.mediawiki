@@ -1,47 +1,47 @@
 = April 27, 2016 Meeting Minutes =
 __NOTOC__
 == Meeting commenced 8:00PM GMT ==
- * Roll call (Valerie) - quorum achieved
+* Roll call (Valerie) - quorum achieved
 
 == Proposed agenda ==
 
- * Review / approval of the agenda
- * Review of previous meeting minutes (March 30 and April 13, 2016)
- * V2.40
-  * Errata Process update
- * Header files
-  * Should we use github? or something to track edits? wiki?
- * V3.0
-  * Conformance statement for 3.0
-  * When/where to set identifiers
-  * passdown of side conversation
-  * Motion to select starting point for 3.0 documents
-  * When/where to set identifiers 
-  * Dina: TLS 1.X text improvements
-  * Dina: DSA text improvements, new mechanism
-  * HMAC general mechanism. Signature length of 0. Issue closed
-  * SHA3/Shake - Bob R
-  * ChaCha20 - Chris Z
-  * Poly1305 - Chris Z
-  * ECDH Key Derivation - Christian
-  * EncryptCancel, DigestCancel, etc - Valerie
-  * C_GenerateRandom - needs owner
-  * C_renameToken, ChangeLabel and/or ClearTOken - Oracle
-  * CKA_UUID - Oracle
-  * Associating Attributes to Wrapped Keys - Graham S.
-  * AEAD - Message Based Encryption Functions (BobR)
-  * AES GCM proposal (Bob R)
-  * Extending Function table (Bob R)
-  * Forking (remove fork behaviour from standard, add fork_safe flag) - needs owner
-  * C_LoginUser (Hai-May)
-  * KMIP mappings - needs owner
- * NIST CMVP Feedback - Bob R.
- * New Business
- * Review Action Items
- * Adjourn
+* Review / approval of the agenda
+* Review of previous meeting minutes (March 30 and April 13, 2016)
+* V2.40
+** Errata Process update
+* Header files
+** Should we use github? or something to track edits? wiki?
+* V3.0
+** Conformance statement for 3.0
+** When/where to set identifiers
+** passdown of side conversation
+** Motion to select starting point for 3.0 documents
+** When/where to set identifiers 
+** Dina: TLS 1.X text improvements
+** Dina: DSA text improvements, new mechanism
+** HMAC general mechanism. Signature length of 0. Issue closed
+** SHA3/Shake - Bob R
+** ChaCha20 - Chris Z
+** Poly1305 - Chris Z
+** ECDH Key Derivation - Christian
+** EncryptCancel, DigestCancel, etc - Valerie
+** C_GenerateRandom - needs owner
+** C_renameToken, ChangeLabel and/or ClearTOken - Oracle
+** CKA_UUID - Oracle
+** Associating Attributes to Wrapped Keys - Graham S.
+** AEAD - Message Based Encryption Functions (BobR)
+** AES GCM proposal (Bob R)
+** Extending Function table (Bob R)
+** Forking (remove fork behaviour from standard, add fork_safe flag) - needs owner
+** C_LoginUser (Hai-May)
+** KMIP mappings - needs owner
+* NIST CMVP Feedback - Bob R.
+* New Business
+* Review Action Items
+* Adjourn
 
 ===== Motion to approve Agenda =====
- * Tim H Moves,  Jeff B seconds, no comments, objections or abstentions. Agenda approved.
+* Tim H Moves,  Jeff B seconds, no comments, objections or abstentions. Agenda approved.
 
 ==== Motion to approve meeting minutes ====
 * March 30: https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes16032016
@@ -50,106 +50,106 @@ __NOTOC__
 
 == v2.40  ==
 === Errata process update ===
- * Valerie has reviewed the comments spreadsheet prepared by Tim and concur with actions noted
- * In most cases there are no specific corrective actions required beyond the corrections that will be made as we move forward with newer versions (document inconsistencies etc)
+* Valerie has reviewed the comments spreadsheet prepared by Tim and concur with actions noted
+* In most cases there are no specific corrective actions required beyond the corrections that will be made as we move forward with newer versions (document inconsistencies etc)
 
 ==== Motion to go to ballot to approve v2.40 Errata document  ====
- * Motion go to send Tim's spreadsheet with TC's reply to comments to OASIS admin and ballot to move the document to Approved Errata. 
- * Greg moves. Hai May seconds. No objections. No abstentions. Motion approved.
+* Motion go to send Tim's spreadsheet with TC's reply to comments to OASIS admin and ballot to move the document to Approved Errata. 
+* Greg moves. Hai May seconds. No objections. No abstentions. Motion approved.
 
 == Header Files ==
 === Use of GitHub ===
- * Discussion with OASIS staff has been deferred
- * Review next week.
+* Discussion with OASIS staff has been deferred
+* Review next week.
 
 == v3.0 ==
 
 === Conformance statement for 3.0 ===
- * Conformance statement has been drafted for v3.0 noting that backwards compatibility will not be broken.
+* Conformance statement has been drafted for v3.0 noting that backwards compatibility will not be broken.
 
 ==== Motion to go to ballot to approve v3.0 Conformance statement  ====
- * Motion go to ballot to approve the v3.0 conformance statement as "The PKCS Technical Committee has decided to retain compatibility between major version 2 and major version 3.  We may not continue to do so when the specification goes to major version 4."
- * Tim moves. Hai May seconds. No objections. No abstentions. Motion approved.
+* Motion go to ballot to approve the v3.0 conformance statement as "The PKCS Technical Committee has decided to retain compatibility between major version 2 and major version 3.  We may not continue to do so when the specification goes to major version 4."
+* Tim moves. Hai May seconds. No objections. No abstentions. Motion approved.
 
 === When/where to set identifiers ===
- * Deferred
+* Deferred
 
 === Passdown of side conversation ===
- * Deferred
+* Deferred
 
 === When/where to set identifiers ===
-  * Deferred to next meeting
+** Deferred to next meeting
 
 === Dina: TLS 1.X text improvements ===
- * Deferred
+* Deferred
 
 === Dina: DSA text improvements, new mechanism ===
- * Deferred
+* Deferred
 
 === HMAC general mechanism. Signature length of 0 ===
- * Deferred pending updated proposal from Dina, should arrive today.
+* Deferred pending updated proposal from Dina, should arrive today.
 
 === SHA3/Shake - Bob R ===
- * Deferred pending resolution of identifiers discussion
+* Deferred pending resolution of identifiers discussion
 
 === ChaCha20 - Chris Z ===
- * Deferred pending resolution of identifiers discussion
+* Deferred pending resolution of identifiers discussion
 
 === Poly1305 - Chris Z ===
- * Deferred pending resolution of identifiers discussion
+* Deferred pending resolution of identifiers discussion
 
 === ECDH Key Derivation - Christian ===
- * Deferred
+* Deferred
 
 === EncryptCancel, DigestCancel, etc - Valerie ===
- * Deferred
+* Deferred
 
 === C_GenerateRandom - Dieter & Christian ===
- * Deferred
+* Deferred
 
 === C_renameToken, ChangeLabel and/or ClearToken - Oracle ===
- * Deferred
+* Deferred
 
 === CKA_UUID - Oracle ===
- * Deferred
+* Deferred
 
 === Associating Attributes to Wrapped Keys - Graham S. ===
- * Graham should have an updated proposal before our next meeting, and hopes to attend our next meeting to discuss.
+* Graham should have an updated proposal before our next meeting, and hopes to attend our next meeting to discuss.
 
 === AEAD - Message Based Encryption Functions (BobR) ===
- * Deferred - proposal uploaded so please review
+* Deferred - proposal uploaded so please review
 
 === AES GCM proposal (Bob R) ===
- * Deferred - proposal uploaded so please review
+* Deferred - proposal uploaded so please review
 
 === Extending Function table (Bob R) ===
- * Deferred - proposal uploaded so please review
+* Deferred - proposal uploaded so please review
 
 === Forking (remove fork behavior from standard, add fork_safe flag) - Bob R ===
- * Deferred
+* Deferred
 
 === C_LoginUser (Hai-May) ===
- * Deferred
+* Deferred
 
 === KMIP mappings (Tim H) ===
- * Deferred
+* Deferred
 
 == NIST CMVP Feedback ==
- * Ballot open.
+* Ballot open.
 
 == Next meeting date ==
- *  12th May, 2016
+*  12th May, 2016
 
 == New Topic ==
- * Valerie to bring forward some items for the next call
+* Valerie to bring forward some items for the next call
 
 === Action Items ===
 * See Jira - https://issues.oasis-open.org/browse/PKCS/?selectedTab=com.atlassian.jira.jira-projects-plugin:issues-panel
 
 == Call for late arrivals ==
- * None.
+* None.
 
 == Motion to Adjourn ==
- * Tim moves. Jeff seconds. No objections. No abstentions. Meeting adjourned.
+* Tim moves. Jeff seconds. No objections. No abstentions. Meeting adjourned.
 
 = Meeting Adjourned at 8:26PM GMT =
