@@ -1,4 +1,4 @@
-<pre># page was copied from MeetingMinutes/Jan082014</pre>
+{{{# page was copied from MeetingMinutes/Jan082014}}}
 __NOTOC__
 = February 28, 2014 Meeting Minutes =
 * Minutes approved in 12 March 2014 meeting
