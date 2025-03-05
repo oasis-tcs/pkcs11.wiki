@@ -1,0 +1,66 @@
+= June 10, 2020 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PST ==
+* Roll call (Tony) - quorum achieved.
+* Tony taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Agenda
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (May 27, 2020)
+* PKCS#11 V3.0 Status
+* PKCS#11 V3.1
+** Wiki Items Review
+*** CKM_ECDH Key Wrap (Dieter B & Bob R)
+*** TLS IV Generation (Bob R)
+*** CKA ec point discussion (Bob R)
+** F2F Meeting AIs
+* New Business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Hamish C moved, Jerry S seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve Minutes ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes27052020  May 27, 2020]
+* Bruce R moved, Jonathan S seconded. No objections, comments or abstentions. Minutes approved.
+
+== PKCS#11 V3.0 Status ==
+* Tony noted that V3.0 documents subject to call for consent ballot - closing June 15, 2020
+
+== PKCS#11 V3.1 ==
+=== Wiki Items Review ===
+==== CKM_ECDH Key Wrap ====
+* Dieter & Bob R - Needs further text to review
+
+==== TLS IV Generation ====
+* Bob R noted content posted to list and provided description
+* Some edits needed for clarification
+* Aim to make a motion on this next meeting.
+
+==== CKA ec point discussion ====
+* Bob R - Defer to next week - needing further investigation of
+
+=== F2F Meeting AIs ===
+* Tony C noted that we would further review AI's on next call
+
+== New business ==
+* comment received - 0-padding attribute values of Big integer data type
+* Tony C to post question to main list for dicsussion on the next call.
+
+== Next meeting ==
+* Next meeting will be June 24, 2020.
+
+== Call for late arrivals ==
+* 0 noted
+
+== Motion to Adjourn ==
+* Jerry S moved. Bruce R seconded. No objections, comments or abstentions. Meeting adjourned.
+
+== Meeting Adjourned at 1:21 PM PST ==
