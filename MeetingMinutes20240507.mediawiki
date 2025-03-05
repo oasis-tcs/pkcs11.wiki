@@ -1,0 +1,78 @@
+= May 08, 2024 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PT ==
+* Roll call taken by, quorum achieved.
+* Valerie F taking minutes.
+
+=== Attendance ===
+* Attendance: Valerie Fenwick, Bob Relyea, Tony Cox, Greg Scott, Darren Johnson, Dieter Bong, TIm Hudson
+
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (April 24, 2024)
+* PKCS#11 v3.2
+** Work Items
+** Action Items
+** Public Comments Items
+* PKCS#11 V3.0 Errata
+* New Business
+* Next Meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Motion: That the agenda for this meeting be approved.
+* Moved: Tim. Seconded: Darren. No objections, abstentions or comments. Agenda approved.
+
+==== Motion to approve Minutes ====
+* Motion: That the minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes20240424  April 24, 2024] be approved.
+* Moved: Darren. Seconded: Dieter. No objections, abstentions or comments. Minutes approved.
+
+== PKCS#11 v3.2 ==
+* Items tracked in [https://wiki.oasis-open.org/pkcs11/3.2WorkItems  Wiki]
+
+=== 3.2 Work Items ===
+* Item #6.1: Bob: 
+*** RSA SVE - NIST defines a generic one. The Spec currently says if you use x.509, it will use RSA SVE.  Some commenters requested that it should be a separate mechanism, instead of repurposing. Darren had raised that and he is okay with either
+*** Kyber team gave some feedback to Bob.  Don't think Kyber CPAPKE should be needed, any concerns with dropping? Expectation is it should not be used for encrypting data, it's used internally. No concerns with dropping it.
+* Item #6.2: Bob:
+*** Marked as done, but Bob received some more feedback he wants to incorporate. will change status back to orange. Tim noted it doesn't address authenticated KEMs. Authenticated KEMs were not included, and Bob would like to address Authenticated KEMs in a future release.
+* Item #9 : No updates.
+* Item #15: No updates.  Greg hopes to resume soon.
+* Item #17: Darren:
+*** Incorporated the latest comments, the proposal is ready to review.   Let's plan on a motion next meeting, unless any concerns are raised.
+
+=== 3.2 Action Items ===
+* No Updates.
+
+=== Public Comments Items ===
+* PC Item #1. 
+***
+
+=== 3.2 Timeline ===
+* Bob would like to see us get to committee draft by this summer, if at all possible
+* Dieter has uploaded an update to the working draft.  It has many of the proposals incorporated, though it is missing the post quantum items. Dieter would like to add all PQ items at one time.
+* Many TC members are having issues with editing the wiki. Recommendation is to reach out to OASIS admin to get your password sorted.
+
+== PKCS#11 v3.0 Errata ==
+* JIRA filed. Answered questions regarding authorship/co-chairs, hopefully will see something soon.  Will list Valerie/Bob as co-chairs, Dieter & Tony as editors.
+
+== New Business ==
+* none
+
+== Next Meeting ==
+* Motion: set next meeting for May 22, 2024
+* Tim moved to set next meeting for May . Seconded: Tony. No objections, abstentions, or comments. Motion passed.
+*** Dieter will be on vacation and has requested leave
+***** Tim moved. Darren seconded.
+
+
+== Call for Late Arrivals ==
+* 
+
+==== Motion to Adjourn ====
+* Motion: That the meeting be adjourned.
+* Moved: Tim. Seconded Greg. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned at 1:26 PM
