@@ -1,0 +1,76 @@
+= April 27, 2022 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:05 PM PDT ==
+* Roll call (Bob) - quorum achieved.
+* Greg S taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (Mar 30, 2022)
+* PKCS#11 v3.1
+* PKCS#11 v3.2
+** FIPS indicators
+* v3.0 Errata
+* New Business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Tim H moved, Jerry S seconded. No objections, abstentions or comments. Agenda approved.
+
+==== Motion to approve Minutes (March 30, 2022) ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes20220330  March 30, 2022] 
+* Greg S moved, Hamish C & Jonathan S seconded. No objections, abstentions or comments. Minutes approved.
+
+== PKCS#11 V3.1 ==
+* Greg to follow up with Paul Knight as comment period is complete.
+
+== PKCS#11 V3.2 ==
+=== FIPS indicator ===
+* FIPS Indicators  - Bob R Updated document with regards to the states and types of flags. Also added details from KMIP Document uploaded to register for review with a view to update any changes and vote on it for next meeting.  [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/69858/PKCS11_FIPS_Indicator_proposal_draft3.pdf  Validation Indicators Draft 3]
+
+=== 3.2 Work Items ===
+* Item #1 - Async Process for Keygen - Original proposal presented by Jonathan S however Tim H as KMIP Liason to point Jonathan to the details
+* Item #2 - Dieter B CKM_ECDH_AES_Key_Wrap is completed the current action is to Add into the next draft.
+* Item #3 - Dieter B spoke to his development group - believes that the flag referred to in this comment merely indicates that the token supports some type of RNG.
+* Item #4 - Bob R - Document updated 
+
+=== 3.2 Action Items ===
+* Action #1 - Tim H indicated that he would work with Jonathan S on Proposal 1 so this item could be closed.
+* Action #2 - No Updates at this point
+* Action #3 - No Updates at this point
+* Action #4 Dieter B not able to find the original reference other than the meeting minutes referenced in the Wiki. The minutes referenced indicated that CKM_ECDH Key Wrap from PCKCS#11 V3.1 had a new attribute (CKA_Transport_Info) that had not been defined - Full text search of kavi gives the following reference: [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/67730/KEM.docx  CKA_Transport_Info in KEM.docx]
+* Action #5 is closed.
+
+=== Work Items Deferred Items from 3.1 ===
+* Spec addition for CKA_??? from PR Comment review v2.40 - Oscar S not available
+* GetMechanismInfo related to SHA2 OAEP (as per Action #3 above)
+* NIST - waiting for NIST - expecting that an announcement is due on Post-Quantum. To be added to the work items when the Fips Indicators are added 
+
+=== Public Comments Items ===
+* PC Item #1 Hamish C to go back to Entrust implementation to see how they have dealt with this.
+* PC Item #2 Details provided to Bob R - Item to be closed.
+* PC Item #3 C_SetPIN is not currently owned.
+
+== v3.0 Errata ==
+* No update at this time, Greg S to follow up and provide update next meeting.
+
+== New business ==
+* None
+
+== Next meeting ==
+* Next meeting will be May 11, 2022
+* Bob R moved, Greg S seconded. No objections, abstentions or comments. Next Meeting Scheduled.
+
+== Call for late arrivals ==
+* None
+
+==== Motion to Adjourn ====
+* Tim H moved, Hamish C seconded. No objections, abstentions or comments. Meeting adjourned.
+
+== Meeting Adjourned at 1:34 PM PDT ==
