@@ -1,0 +1,58 @@
+= December 2, 2020 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PST ==
+* Roll call (Tony) - quorum achieved.
+* Tony taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Agenda
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (November 18, 2020)
+* PKCS#11 V3.1
+** Document merge review/update
+** Wiki Items Review (Closing off v3.1)
+** Meeting AIs (Closing off v3.1)
+* v3.0 Webinar
+* New Business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Greg S moved, Dieter B seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve Minutes (November 18, 2020) ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes18112020  November 18, 2020] 
+* Daniel M moved, Jonathan S seconded. No objections, comments or abstentions. Minutes approved.
+
+== PKCS#11 V3.1 ==
+=== Document merge review/update ===
+* Tony walked through new PKCS#11 Specification v3.1 WD01.
+** Requested TC members to review the proposals from the wiki page to ensure they have been incorprated into the document correctly. Members should also update the wiki (far right columns) to note that they have completed the review.
+** Some items have already been noted so  WD02 is underway already
+** Markup on the items in the previous Curr Mech doc can be noted in the last Curr Mech Draft (as they may not be visible in the new Spec document, post merge.
+* Dieter B noted that members should not wait for WD02 if anything is spotted, just drop a note to the list (or to Tony & Dieter directly).
+
+=== Wiki & Action Items Review ===
+* Tony C noted that almost all items had been actioned however al most everything needed to be checked per comment in Document Merge discussio
+
+== v3.0 Webinar ==
+* Tony C noted the webinar was happening Dec 9th at 11am PST/14:00 EST and requested TC members to promote the event with relevant contacts & requested any feedback on the webinar
+
+== New business ==
+* None
+
+== Next meeting ==
+* Next meeting will be December 16, 2020 with regular meeting slot to be reset in the new year.
+
+== Call for late arrivals ==
+* 1 noted
+
+==== Motion to Adjourn ====
+* Justin C moved. Hamish C seconded. No objections, comments or abstentions. Meeting adjourned.
+
+== Meeting Adjourned at 1:23 PM PDT ==
