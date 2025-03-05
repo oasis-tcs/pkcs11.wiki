@@ -1,0 +1,83 @@
+= November 10, 2021 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PDT ==
+* Roll call (Tony) - quorum achieved.
+* Tony taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Agenda
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (October 13, 2021)
+* PKCS#11 V3.1
+** WD Status
+** Profiles update
+** ECDH_AES_Key_WRAP update
+** Wiki & Actions Items Review (Closing off v3.1)
+*** Line by line review
+* PKCS#11 v3.2
+** FIPS indicator
+* GitHub update
+* v3.0 Errata
+* New Business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Jonathan S moved, Dieter B seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve Minutes (October 13, 2021) ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes13102021   October 13, 2021] 
+* Daniel M moved, Greg S seconded. No objections, comments or abstentions. Minutes approved.
+
+== PKCS#11 V3.1 ==
+=== WD Status ===
+* WD has been posted, no changes.
+
+=== Profiles update ===
+* Tim H - No update on profiles
+
+=== ECDH_AES_Key_WRAP update ===
+* Discussed the email exchange on the list
+* Agreed that the changes will be made based on emails but new mechanism will be held for v3.2
+* For clarity - we'll limit the deprecation (see lines 8 & 9 from Daniel's V2 proposal)
+
+=== Wiki & Actions Items Review (Closing off v3.1) ===
+* Tony noted that we would review following updates on next WD.
+
+== PKCS#11 V3.2 ==
+=== FIPS indicator ===
+* Discussed the content of the email exchange (last sent 28/29 Nov 2021)
+* Agreed that FIPS status shall only reflect the last state (it gets updated as the work progresses)
+* Validation flag to be retained and must be a ulong (specified reference) but human readable strings would be added as an additional attribute
+* Further mapping of validations to be listed and shared with the KMIP TC
+* Agreed that multiple validation statuses need to reflected
+* Generally agreed - Bob to produce new version of proposal
+
+== Github updates ==
+* Tony & Bob have been working to update the GitHub repository - not done yet by getting closer
+
+== v3.0 Errata ==
+* Tony walked through the presentation regarding Errata
+* General agreement that what was proposed would not constitute a material change and the we should proceed with a PKCS#11 Current Mechanisms V3.0 Errata
+==== Motion to find proposed amendments to PKCS#11 Current Mechanisms V3.0 do not constitute a material change and for the Co-Chairs to commence work on Errata 1 based on the presentation and included changes ====
+* Tim H moved, Jonathan S seconded. No objections, comments or abstentions. Motion approved.
+* Tony C to commence work on Curr V3.0 E01
+
+== New business ==
+* None
+
+== Next meeting ==
+* Next meeting will be December 8, 2021.
+
+== Call for late arrivals ==
+* 0 noted
+
+==== Motion to Adjourn ====
+* Tim H moved. Greg S seconded. No objections, comments or abstentions. Meeting adjourned.
+
+== Meeting Adjourned at 1:56 PM PDT ==
