@@ -1,0 +1,92 @@
+= June 21, 2023 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00PM PDT ==
+* Roll call (Greg) – quorum achieved.
+* Greg S taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (June 07, 2023)
+* PKCS#11 V3.1
+* PKCS#11 v3.2
+*** Work Items
+*** Action Items
+*** Work Items Deferred from 3.1
+*** Public Comments Items
+* New Business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Tim H moved, Bob R seconded. No objections, abstentions or comments. Agenda approved.
+
+==== Motion to approve Minutes (June 07, 2023) ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes20230607  June 07, 2023]
+* Tim H moved, Dieter B seconded. No objections, abstentions or comments. Minutes approved.
+
+== PKCS#11 v3.1 ==
+* Comments period closed, Waiting for response from TC Admin to proceed with the next steps.
+
+== PKCS#11 v3.2 ==
+* Items tracked in [https://wiki.oasis-open.org/pkcs11/3.2WorkItems  Wiki]
+
+=== 3.2 Work Items ===
+* Item #3 - No update
+* Item #6.1 KEM Algorithms
+*** Motion: That the TC Accept the proposal [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/70994/pkcs11_kem_algs_draft2.pdf  Kem Algorithms Draft 2]
+*** Moved: Bob R. Seconded: Dieter B. Comments: Hamish noted that NIST Post-Quantum is still in progress; Bob R  - Defined the experimental Algorithms and noted this. Will have to be reviewed when NIST finalizes their work, but this gives us a framework for when the final algorithms are settled.
+*** Result: Motion is accepted
+* Item #6.2 KEM API
+*** Motion: That the TC Accept the proposal [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/71059/pkcs11_kem_draft3.pdf  Add KEM APIs to PKCS #11 draft 3]
+*** Moved: Bob R. Seconded: Dieter B. Comments: Two minor typos to be corrected during the editing phase
+*** Result: Motion is accepted
+* Item #6.3 Post Quantum Signatures
+*** Discussion regarding the proposal from 4-May-2023 with committee members wanting to review this proposal again before the next meeting, agreed to proceed with that review
+* Item #6.4 Post Quantum Signatures Multipart Solution
+*** Motion: That the TC Accept the proposal [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/71060/pkcs11_pq_sig_verify_multi_2.pdf  Post Quantum Signatures Multipart solution 2 draft2]
+*** Moved: Bob R. Seconded: Tim H. Comments: None 
+*** Result: Motion is accepted
+* Item #9 - No update.
+* Item #10 TLS 1.2 Extended Master Secret
+*** Motion: That the TC Accept the proposal [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/70995/pkcs11-tls12-extended.pdf  TLS Extended Master Secret Draft proposal]
+*** Moved: Bob R. Seconded: Greg S. Comments: None
+*** Result: Motion accepted
+* Item #11 PKCS11 XMSS Support
+*** Motion: That the TC Accept the proposal [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/70984/PKCS11_XMSS_SPEC.pdf  XMSS SPEC draft 2]
+*** Moved: Bob R. Seconded: Hamish C. Comments: None
+*** Result: Motion is accepted
+
+=== 3.2 Action Items ===
+* Action #6 - No Update.
+* Action #7 - No Update.
+
+=== Work Items Deferred Items from 3.1 ===
+* No items outstanding.
+
+=== Public Comments Items ===
+* PC Item #1 GCM and CCM Wrapping
+*** Motion: That the TC Accept the proposal [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/71056/pkcs11-GCM-CCMWrapIVnonceupdate_wd3.pdf  GCM and CCM iv/nonce token generated for wrapping Draft v3]
+*** Moved: Hamish C. Seconded: Bob R. Comments: Email raised by Darren with comments prior to the meeting which does not appear to have been passed on by the reflector. [https://www.oasis-open.org/apps/org/workgroup/pkcs11/email/archives/202306/msg00006.html  email from Darren Johnson] Hamish C offered to review comments.
+*** Result: Motion on hold pending review of comments
+* PC Item #3 C_SetPIN - No updates based on the expansion of scope - more work to be done
+
+== New Business ==
+* Bob R is going to be away for the month of July - Discussed Meeting Schedule.
+* Motion: That Hamish C be granted a Leave of Absence for the first 3 weeks of August, 2023. Moved: Bob R. Seconded: Tim H.  No objections, abstentions, or comments. Motion is accepted.
+* Dieter B - Sabbatical for 6 months - Intending to attend TC Meetings.
+
+== Next Meeting ==
+* Motion: Next meeting will be Aug 2.
+* Moved: Greg S. Seconded: Tim H. No objections, abstentions, or comments. Motion is accepted.
+
+== Call for Late Arrivals ==
+* Tony Cox, Valerie Fenwick
+
+==== Motion to Adjourn ====
+* Tim H moved, Dieter B seconded. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned at 1:29 PM PDT
