@@ -1,0 +1,74 @@
+= August 19, 2020 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:00 PM PDT ==
+* Roll call (Tony) - quorum achieved.
+* Tony taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Agenda
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (July 22, 2020)
+* PKCS#11 V3.0 Status (Complete) 
+* PKCS#11 V3.1
+** Wiki Items Review
+**** CKM_ECDH Key Wrap (Dieter B & Bob R)
+** F2F Meeting AIs
+* New Business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Greg S moved,  Hamish C seconded. No objections, comments or abstentions. Agenda approved.
+
+==== Motion to approve Minutes ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/Meetingminutes/Minutes22072020  July 22, 2020] 
+* Daniel noted an incomplete sentance in the PKCS#11 status section
+* Tony to update minutes
+* Move approval to next meeting.
+
+== PKCS#11 V3.0 Status ==
+* Tony noted that PKCS#11 v3.0 is now complete as 4 published OS docs
+
+== PKCS#11 V3.1 ==
+=== Wiki Items Review ===
+* Tony walked through th wiki items and noted that most were complete but editors needed to go through and note which documents require an update.
+
+==== CKM_ECDH Key Wrap ====
+* Tony to discuss what the clarity mught look like with Dieter with a view to prpopossing text for the TC to consider
+* Bob R requested that if anyone has any protocol level documentation that can be used as an exampkle to review in this context.
+
+=== F2F Meeting AIs ===
+* Tony C reviewied the Ais and noted a new item to be added <see email>
+* Jonathan queried his item to ask if there was interest in a "session" functionality to determine variables (including support for SHA-2 for OAEP/PSS)
+** Agreed a session was the wrong place to do this - it is really about a mechanism. Options:
+***1- Extend the MECHANISM_INFO structure
+***2- Add new functions for an extended structure - i.e. a MECHANISM_INFO_EXTENDED structure
+***3- add profiles to indicate particular combinations
+*** Option 1 is probably the right approach.
+** Agreed a profile would be useful in this context. Using a TLS 1.3 profile would be a good start
+** Jonathan to propose something other than a session based approach.
+
+== New business ==
+* Darren Johnson noted Key Wrapping clarification email sent to list
+** Tony read out email to the list
+** Bob R noted that the spec needs to be clear about the items using padding.
+** Need additional clarity in this section.
+** Tony C to add AI to PKCS#11 v3.1
+* Hamish C: Question raised regarding block size nomenclature  - do we want to adopt NIST SP series (block = cipher block [16 bytes], semi-block = [8 bytes])
+** Hamiish to contact Dieter and then provide spec changes (markup pdf) to the list.
+
+== Next meeting ==
+* Next meeting will be September 3, 2020.
+
+== Call for late arrivals ==
+* 0 noted
+
+== Motion to Adjourn ==
+* Daniel  moved. Greg Johnathan C seconded. No objections, comments or abstentions. Meeting adjourned.
+
+== Meeting Adjourned at 1:23 PM PDT ==
