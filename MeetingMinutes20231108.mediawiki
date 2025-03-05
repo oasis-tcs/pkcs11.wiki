@@ -1,0 +1,75 @@
+= November 08, 2023 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:03 PM PDT ==
+* Roll call (Bob R) – quorum achieved.
+* Greg S taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (October 25, 2023)
+* PKCS#11 v3.2
+*** Work Items
+*** Action Items
+*** Work Items Deferred from 3.1
+*** Public Comments Items
+* New Business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Motion: That the agenda for this meeting be approved.
+* Moved: Greg S. Seconded: Hamish C. No objections, abstentions or comments. Agenda approved.
+
+==== Motion to approve Minutes (October 25, 2023) ====
+* Motion: That the minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes20231025  October 25, 2023] be approved.
+* Moved: Greg S. Seconded: Jonathan S. No objections, abstentions or comments. Minutes approved.
+
+== PKCS#11 v3.2 ==
+* Items tracked in [https://wiki.oasis-open.org/pkcs11/3.2WorkItems  Wiki]
+
+=== 3.2 Work Items ===
+* Item #3 - Dieter has forwarded a [https://www.oasis-open.org/apps/org/workgroup/pkcs11/email/archives/202311/msg00001.html  Proposal on what the RNG Flag means] to the mailing list but notes that he has not seen this coming through the reflector. Also noted by other attendees that they have not seen this message coming through. Please review document for vote at next meeting.
+* Item #6.1 No update.
+* Item #6.2 No update
+* Item #6.3 No Update.
+* Item #9 No update.
+* Item #13 No update.
+* Item #15 No update.
+
+=== 3.2 Action Items ===
+* Action #7 - No update.
+
+=== Work Items Deferred Items from 3.1 ===
+* No items outstanding.
+
+=== Public Comments Items ===
+* PC Item #1 GCM and CCM Wrapping - Hamish C is working through Darren's comments on working draft 5 and is working on a further draft.
+* PC Item #3 C_SetPIN - No Update.
+* PC Item #6 - Dieter has posted a message regarding an issue in the specification with Edwards Key Pairs.
+*** [https://www.oasis-open.org/apps/org/workgroup/pkcs11/email/archives/202310/msg00020.html  Describing the issue of an incompatibility with Edwards Key Pairs] - Raised by Dieter B
+*** [https://www.oasis-open.org/apps/org/workgroup/pkcs11/email/archives/202310/msg00021.html  Confirmation of the issue] - Confirmed by Darren J
+*** [https://www.oasis-open.org/apps/org/workgroup/pkcs11/email/archives/202311/msg00000.html  Elaboration of the issue and suggestion a reversion to the 3.0 handling and issuing an errata for 3.1] - Suggested by Valerie F
+*** Noted by everyone that the process of getting an errata out is not a quick process
+*** The issue to hand is that there are versions of the Specification (V3.0 and V3.1) that have differences for handling DER encoding between the versions of the specification, that there will be people running into this in their implementations and that we need to make a recommendation as to what should be done. Noted by Bob R that we deliberately made the correction in 3.1 and that this was not an accident and that we should issue an errata for 3.0.
+***  An errata for 3.0 was started but was not completed. Current version of the errata is at [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/69606/pkcs11-curr-v3.0-E01-WD02.docx  pkcs11-curr-v3.0-E01-WD02]
+*** Greg S to add this back onto the Meeting Agenda
+
+== New Business ==
+* None.
+
+== Next Meeting ==
+* Motion: Next meeting will be December 06.
+* Moved: Greg S. Seconded: Jonathan S. No objections, abstentions, or comments. Motion passed.
+
+== Call for Late Arrivals ==
+* Valerie F, Dieter B.
+
+==== Motion to Adjourn ====
+* Motion: That the meeting be adjourned.
+* Moved: Jonathan S. Seconded: Hamish C. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned at 1:33PM PDT
