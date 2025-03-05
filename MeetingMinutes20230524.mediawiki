@@ -1,0 +1,72 @@
+= May 24, 2023 Meeting Minutes =
+__NOTOC__
+== Meeting commenced 1:01PM PDT ==
+* Roll call (Bob) – quorum achieved.
+* Greg S taking minutes.
+
+=== Attendance ===
+* Attendance noted in KAVI
+
+== Proposed agenda ==
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (April 26, 2023)
+* PKCS#11 V3.1
+* PKCS#11 v3.2
+*** Work Items
+*** Action Items
+*** Work Items Deferred from 3.1
+*** Public Comments Items
+* New Business
+* Next meeting
+* Call for late arrivals
+* Adjourn
+
+==== Motion to approve Agenda ====
+* Jonathan S moved, Dieter B seconded. No objections, abstentions or comments. Agenda approved.
+
+==== Motion to approve Minutes (April 26, 2023) ====
+* Minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes20230426  April 26, 2023]
+* Hamish C moved, Greg S seconded. No objections, abstentions or comments. Minutes approved.
+
+== PKCS#11 v3.1 ==
+* Ballot closed, now out for public review
+
+== PKCS#11 v3.2 ==
+* Items tracked in [https://wiki.oasis-open.org/pkcs11/3.2WorkItems  Wiki]
+
+=== 3.2 Work Items ===
+* Item #3 - No update.
+* Item #6 - New papers released
+* 6.1 Bob has lodged [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/70994/pkcs11_kem_algs_draft2.pdf  Kem Algorithms Draft 2] After discussion some minor changes to be applied and moved to vote if acceptable at next meeting.
+* 6.2 [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/70993/pkcs11_kem_draft2.pdf  KEM API Draft 2] discussed changes new version to be uploaded.
+* 6.3 [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/70985/pkcs11_pq_sig_algs_2.pdf  Post Quantum Signature Draft 2] - Ballot next meeting
+* 6.4 [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/70986/pkcs11_pq_sig_verify_multi_1.pdf  Post Quantum Signatures Multipart Solution 1] and [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/70987/pkcs11_pq_sig_verify_multi_2.pdf  Solution 2] discussed - Bob to update Multipart set docs
+* Item #9 - No update.
+* Item #10 – Draft Proposal (link) some discussions and points to Update - appreciate comments.
+* Item #11 - Updated proposal [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/70984/PKCS11_XMSS_SPEC.pdf  XMSS SPEC draft 2] on 4-May-2023, Review for comments and moved to vote if acceptable at next meeting.
+
+=== 3.2 Action Items ===
+* Action #6 - No Update.
+* Action #7 - No Update.
+
+=== Work Items Deferred Items from 3.1 ===
+* No items outstanding.
+
+=== Public Comments Items ===
+* PC Item #1 - Some progress and feedback - Hamish has now uploaded [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/71056/pkcs11-GCM-CCMWrapIVnonceupdate_wd3.pdf  GCM and CCM iv/nonce token generated for wrapping Draft v3].
+* PC Item #3 - Current version of [https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/70921/C_SetPINUser-C_InitPINUser-v2a.pdf  C_SetPINUser] Tim has had some feedback and as a result has looked at quorum based Authentication (MofN). This is a result of feedback and how it would effect current proposal - Tim to look at impacts of M of N Current action to hold off on this proposal until this is clear. Also needs to add in comments from Darren J.
+
+== New Business ==
+* None
+
+== Next Meeting ==
+* Motion: Next meeting will be Jun 07.
+* Greg S moved, Hamish C seconded. No objections, abstentions, or comments. Motion passed.
+
+== Call for Late Arrivals ==
+* None
+
+==== Motion to Adjourn ====
+* Tim H moved, Greg S seconded. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned at 2:05 PM PDT
