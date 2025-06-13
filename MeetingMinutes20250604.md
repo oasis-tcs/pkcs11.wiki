@@ -27,7 +27,7 @@ __NOTOC__
 * Moved: Simo. Seconded: Dieter. No comments. No abstentions. No objections. Minutes approved.
 
 ## PKCS#11 v3.2
-* Items tracked in [https://wiki.oasis-open.org/pkcs11/3.2WorkItems  Wiki]
+* Items tracked in [3.2 Work Items](https://github.com/oasis-tcs/pkcs11/wiki/3.2WorkItems)
 * Pending JIRA ticket (delayed due to Wiki Issues)
 
 ## PKCS#11 v3.3
@@ -41,15 +41,19 @@ __NOTOC__
 *** Maybe not, may need to send people to the same process.   The wiki should be more locked down. Valerie proposed something like “anyone who regularly attends PKCS#11 meetings and known to co-chairs” - seems amenable.
 ** **Action**: send your GitHub users ids to Valerie & Bob, so we can get you access to the wiki.
 
+* Bob noted we need to get the project setup, maybe a meeting with Robin / Tim / Simo or maybe Robin would grant admin for the project level? 
+
+* Add disclaimer that only TC members should raise PRs and issues. 
 
 
-== Next Meeting ==
-* Tim moved to set next meeting for February 26, 2025. Seconded: Dieter. No objections, abstentions, or comments. Meeting date set.
+
+## Next Meeting
+* Dieter moved to set next meeting for June 18, 2025. Seconded: Bob. No objections, abstentions, or comments. Meeting date set.
 
 == Call for Late Arrivals ==
 * None.
 
 ==== Motion to Adjourn ====
 * Motion: That the meeting be adjourned.
-* Moved: Tim. Seconded: Michael. No objections, abstentions, or comments. Meeting adjourned.
-* Meeting Adjourned 1:31 PM PT.
+* Moved: Dieter. Seconded: Bob. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned.
