@@ -23,7 +23,7 @@ __NOTOC__
 * Moved: Dieter. Seconded: Simo. No objections, abstentions or comments. Agenda approved.
 
 ### Motion to approve Minutes
-* Motion: That the minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes20250521   May 21, 2025] be approved.
+* Motion: That the minutes posted for [May 21, 2025](https://wiki.oasis-open.org/pkcs11/MeetingMinutes20250521) be approved.
 * Moved: Simo. Seconded: Dieter. No comments. No abstentions. No objections. Minutes approved.
 
 ## PKCS#11 v3.2
