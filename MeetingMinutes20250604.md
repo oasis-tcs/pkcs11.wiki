@@ -50,10 +50,10 @@ __NOTOC__
 ## Next Meeting
 * Dieter moved to set next meeting for June 18, 2025. Seconded: Bob. No objections, abstentions, or comments. Meeting date set.
 
-== Call for Late Arrivals ==
+## Call for Late Arrivals
 * None.
 
-==== Motion to Adjourn ====
+## Motion to Adjourn
 * Motion: That the meeting be adjourned.
 * Moved: Dieter. Seconded: Bob. No objections, abstentions, or comments. Meeting adjourned.
 * Meeting Adjourned.
