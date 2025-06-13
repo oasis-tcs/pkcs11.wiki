@@ -1,5 +1,5 @@
 # June 04, 2025 Meeting Minutes
-__NOTOC__
+
 ##  Meeting commenced 1:05 PM PT
 * Roll call taken by Valerie F, quorum achieved.
 * Valerie F took minutes.
