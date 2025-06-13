@@ -27,6 +27,9 @@
  * [[NIST FIPS140-3 Requirements]] Repository for items to be considered in relation to compatibility to developing FIPS140-3 requirements.
  * [[Future Works Items|FutureWorkItems]] (Items that may be considered for future releases, rough notes from committee members.
 
+# Meeting Minutes
+ * [[MeetingMinutes|TC Meeting Minutes]]
+
 ## Work items by Version
  * [[3.4 Work Items|3.4WorkItems]]
  * [[3.3 Work Items|3.3WorkItems]]
@@ -54,8 +57,6 @@
  * [[LongerTermItems]]: Catch-all for things that don't fit into the above categories
  * [[InteropEvents]]: PKCS11 Interop Events
 
-# Meeting Minutes
- * [[MeetingMinutes|TC Meeting Minutes]]
 
 # Known Implementations
  * [[KnownPKCS11Implementations|Known PKCS11 Implementations]]
