@@ -5,18 +5,15 @@ __NOTOC__
 * Valerie F took minutes.
 
 === Attendance ===
-* Attendance: Bob Relyea, Valerie Fenwick, Dieter Bong, Tim Hudson, Mike Markowitz, Scott Marshall, Simo Sorce
+* Attendance: Bob Relyea, Valerie Fenwick, Dieter Bong, Tony Cox, Scott Marshall, Simo Sorce
 
 
 == Proposed agenda ==
 * Roll call
 * Review / approval of the agenda
-* Approve Minutes (January 15, 2025, January 29, 2025)
+* Approve Minutes (May 21, 2025)
 * PKCS#11 v3.2
-** Work Items
-** Action Items
-** Public Comments Items
-* PKCS#11 V3.0 Errata
+* PKCS#11 v3.3
 * New Business
 * Next Meeting
 * Call for late arrivals
@@ -24,12 +21,11 @@ __NOTOC__
 
 ==== Motion to approve Agenda ====
 * Motion: That the agenda for this meeting be approved.
-* Moved: Tim. Seconded: Dieter. No objections, abstentions or comments. Agenda approved.
+* Moved: Dieter. Seconded: Simo. No objections, abstentions or comments. Agenda approved.
 
 ==== Motion to approve Minutes ====
-* January 15 minutes are still pending creation/review.
-* Motion: That the minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes20250129   January 29, 2025] be approved.
-* Moved: Dieter. Seconded: Tim. No comments. No abstentions. No objections. Minutes approved.
+* Motion: That the minutes posted for [https://wiki.oasis-open.org/pkcs11/MeetingMinutes20250521   May 21, 2025] be approved.
+* Moved: Simo. Seconded: Dieter. No comments. No abstentions. No objections. Minutes approved.
 
 == PKCS#11 v3.2 ==
 * Items tracked in [https://wiki.oasis-open.org/pkcs11/3.2WorkItems  Wiki]
