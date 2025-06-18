@@ -32,8 +32,9 @@
 * JIRA tickets filed
 
 ## GitHub Updates
-* Kelly will be our new contact for GH management, Robin no longer works for OASIS. She has gone through and updated files to be sure they are up to date with OASIS.  OASIS already has:
-`**Contributions**
+* Kelly will be our new contact for GH management, Robin no longer works for OASIS. Kelly has gone through and updated files to be sure they are up to date with OASIS.  OASIS already has:
+`Contributions
+As stated in this repository's [CONTRIBUTING file](https://github.com/oasis-tcs/pkcs11/blob/master/CONTRIBUTING.md), contributors to this repository are expected to be Members of the OASIS PKCS 11 TC, for any substantive change requests. Anyone wishing to contribute to this GitHub project and [participate](https://www.oasis-open.org/join/participation-instructions) in the TC's technical activity is invited to join as an OASIS TC Member. Public feedback is also accepted, subject to the terms of the [OASIS Feedback License](https://www.oasis-open.org/policies-guidelines/ipr#appendixa).
 As stated in this repository's [CONTRIBUTING file](https://github.com/oasis-tcs/pkcs11/blob/master/CONTRIBUTING.md), contributors to this repository are expected to be Members of the OASIS PKCS 11 TC, for any substantive change requests. Anyone wishing to contribute to this GitHub project and [participate](https://www.oasis-open.org/join/participation-instructions) in the TC's technical activity is invited to join as an OASIS TC Member. Public feedback is also accepted, subject to the terms of the [OASIS Feedback License](https://www.oasis-open.org/policies-guidelines/ipr#appendixa).`
 
 ## PKCS#11 v3.3
