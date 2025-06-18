@@ -32,6 +32,7 @@
 
 ## PKCS#11 v3.3
 * OASIS released new templates, also markdown templates. Very different than what we have been doing. How much do we need to stick to their templates? 
+* 
 ** Bob feels like we could maybe make our own, how close do we need to be? Implicit vs explicit numbering. The new markdown from OASIS has explicit numbering - a challenge for this large document. Some of them are MUST and others are just examples. Simo will take a deeper look. Unclear how OASIS wants to use markdown. Our plan is to create a PDF and HTML
 * What about mu? Maybe we could do as a committee note, to speed up adoption
 
