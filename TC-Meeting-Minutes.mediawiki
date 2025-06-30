@@ -16,7 +16,7 @@ __NOTOC__
 [[|FrontPage]]: Return to PKCS11 Wiki Home
 
 == June 2025 ==
-* [[TC-MeetingMinutes20250618|June 18, 2025]]
+* [[TC-Meeting-Minutes20250618|June 18, 2025]]
 * [[MeetingMinutes20250604|June 4, 2025]]
 
 == Feb 2025 ==
