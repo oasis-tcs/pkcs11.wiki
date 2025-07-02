@@ -35,19 +35,25 @@
 `A few minor comments.
 
 1. Support for external-mu ML-DSA (according to [datatracker.ietf.org/doc/...](https://datatracker.ietf.org/doc/draft-ietf-lamps-dilithium-certificates/)). I'm sure you have gotten comments about this already. My tests show that issuing and signing CRLs with a few real HSMs severely limits the usability of "pure" ML-DSA for use cases when Hash-ML-DSA can not be used. External-mu ML-DSA has been picked up by AWS in [docs.aws.amazon.com/kms/latest/developerguide/...](https://docs.aws.amazon.com/kms/latest/developerguide/mldsa.html)
-* This will be for 3.3.
+* This will be addressed in v3.3.
 2. For ML-KEM the key type has no recommendations. Historically it looks similar to C_DeriveKey, which has been very hard to use due to different implementations in different HSMs. For C_DeriveKey there is no least common functionality that a client can implement, but need to have HSM specific code depending on which HSM is used, this is not acceptable in a products supporting multiple HSMs. If possible it would be good to avoid this with ML-KEM by specifying a minimum set of functionality that need to be supported, for example like the example in section 5.18.8. I think that would make interoperability between real world implementations easier.
-
+* This will be addressed in v3.3. 
+  * We could improve the example, and maybe this should move some description to the usage guide.
 3. Maybe more a comment, also comparing with the old C_DeriveKey. "the CKA_EXTRACTABLE set to the value of the input template with a default of CK_TRUE if not provided", is good imho. It may be noted that with C_DeriveKey FIPS supposedly does not allow CKA_EXTRACTABLE=true, if it's noted that certification schemes may put requirements on this field it makes it clear for implementors. I assume this will not be the case with the fields have defined values, i.e. CKA_ALWAYS_SENSITIVE, CKA_NEVER_EXTRACTABLE, CKA_LOCAL` 
-* 
+* We do not plan to address this. We cannot address other standards or tokens having a more restrictive setting or configuration.
 
 ## GitHub Updates
+* When we imported pages, we used a format that was common in between (WikiMedia) - a single error can throw off the rendering.  Simo is proposing to move it to Markdown. 
+* Tim should have permissions to create projects now, will take a look.  Others should have access to the wiki. 
+
 
 
 ## PKCS#11 v3.3
-* 
-
-* 
+* Mu support
+  * Hamish is working on Issue #19.  Where do we put drafts? Ideally a PR against the markdown, but we can take them via PDF to reflector in interim. 
+  * Dieter has a proposal that may change the numbering, probably want to get that in earlier.
+  * Simo noted that in the Markdown, every section is a separate file.   Every "pound" ("hash") is an indentation. He can show you how to use . 
+* Simo is happy to run a tutorial to walk through . Send Simo an email and he will set something up.
 
 ## New Business
 
