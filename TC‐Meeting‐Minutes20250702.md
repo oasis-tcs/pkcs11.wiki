@@ -52,8 +52,12 @@
 * Mu support
   * Hamish is working on Issue #19.  Where do we put drafts? Ideally a PR against the markdown, but we can take them via PDF to reflector in interim. 
   * Dieter has a proposal that may change the numbering, probably want to get that in earlier.
-  * Simo noted that in the Markdown, every section is a separate file.   Every "pound" ("hash") is an indentation. He can show you how to use . 
-* Simo is happy to run a tutorial to walk through . Send Simo an email and he will set something up.
+  * Simo noted that in the Markdown, every section is a separate file.   Every "pound" ("hash") is an indentation. He can show you how to use . https://github.com/oasis-tcs/pkcs11/tree/master/working/doc/spec
+* Simo is happy to run a tutorial to walk through markdown, pandoc, etc. Send Simo an email and he will set something up.
+* Dieter has a [proposal](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72890&wg_id=922ef643-1e10-4d65-a5ea-018dc7d3f0a4) that would update the flow of the document. Focus on 10-12 SHA sections, which are basically identical, except for the length and maybe the backing standard.
+  * What about SHAKE, etc? Maybe, if they are ready. SHA2 and SHA3 are fairly distinct, but if we split them then we are back to what we currently have.  
+  * General consensus is a good direction & improvement.  Dieter will rework for one section on HASH and one on HMAC.  there is already a section for HMAC with only 2 sentences, but not really any information.  
+  * What about key generation, derivation?  Dieter would put key generation in HMAC. Derivation will go in the hash section.
 
 ## New Business
 
