@@ -5,7 +5,9 @@
 * Valerie F took minutes.
 
 ## Attendance
-* Attendance: Valerie Fenwick, Dieter Bong, Hamish Cameron, Tony Cox, Scott Marshall, Bob Relyea, Tim Hudson
+* Attendance: Valerie Fenwick, Bob Relyea , Scott Marshall, Jonahtan, Tim, Simo, Hamish, Dieter, 
+
+Dieter Bong, Hamish Cameron, Tony Cox, Scott Marshall, Bob Relyea, Tim Hudson
  Darren Johnson, 
 
 ## Proposed agenda
@@ -57,19 +59,19 @@
 * Dieter has a [proposal](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72890&wg_id=922ef643-1e10-4d65-a5ea-018dc7d3f0a4) that would update the flow of the document. Focus on 10-12 SHA sections, which are basically identical, except for the length and maybe the backing standard.
   * What about SHAKE, etc? Maybe, if they are ready. SHA2 and SHA3 are fairly distinct, but if we split them then we are back to what we currently have.  
   * General consensus is a good direction & improvement.  Dieter will rework for one section on HASH and one on HMAC.  there is already a section for HMAC with only 2 sentences, but not really any information.  
-  * What about key generation, derivation?  Dieter would put key generation in HMAC. Derivation will go in the hash section.
+  * What about key generation, derivation?  Dieter would put key generation in HMAC. Derivation will go in the hash section.  Will try to get it done by the next meeting, or the one thereafter
 
 ## New Business
 
 
 
 ## Next Meeting
-* moved to set next meeting for July , 2025. Seconded:. No objections, abstentions, or comments. Meeting date set.
+* Simo moved to set next meeting for July 16, 2025. Seconded: Jonathan. No objections, abstentions, or comments. Meeting date set.
 
 ## Call for Late Arrivals
 * None.
 
 ## Motion to Adjourn
 * Motion: That the meeting be adjourned.
-* Moved:. Seconded:. No objections, abstentions, or comments. Meeting adjourned.
-* Meeting Adjourned.
+* Moved: Dieter. Seconded: Hamish. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned 1:58PM PT.
