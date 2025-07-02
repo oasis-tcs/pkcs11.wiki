@@ -25,7 +25,7 @@ Valerie Fenwick, Dieter Bong, Hamish Cameron, Tony Cox, Darren Johnson, Scott Ma
 * Moved:. Seconded:. No objections, abstentions or comments. Agenda approved.
 
 ### Motion to approve Minutes
-* Motion: That the minutes posted for [June 18, 2025](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes20250618) be approved.
+* Motion: That the minutes posted for [June 18, 2025](https://github.com/oasis-tcs/pkcs11/wiki/TC%E2%80%90Meeting%E2%80%90Minutes20250618/) be approved.
 * Moved:. Seconded:. No comments. No abstentions. No objections. Minutes approved.
 
 ## PKCS#11 v3.2
