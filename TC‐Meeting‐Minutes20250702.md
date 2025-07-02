@@ -1,12 +1,12 @@
 # July 02, 2025 Meeting Minutes
 
-##  Meeting commenced 1:05 PM PT
+##  Meeting commenced 1:02 PM PT
 * Roll call taken by Valerie F, quorum achieved.
 * Valerie F took minutes.
 
 ## Attendance
-* Attendance: 
-Valerie Fenwick, Dieter Bong, Hamish Cameron, Tony Cox, Darren Johnson, Scott Marshall, Bob Relyea, 
+* Attendance: Valerie Fenwick, Dieter Bong, Hamish Cameron, Tony Cox, Scott Marshall, Bob Relyea, Tim Hudson
+ Darren Johnson, 
 
 ## Proposed agenda
 * Roll call
@@ -22,15 +22,20 @@ Valerie Fenwick, Dieter Bong, Hamish Cameron, Tony Cox, Darren Johnson, Scott Ma
 
 ### Motion to approve Agenda
 * Motion: That the agenda for this meeting be approved.
-* Moved:. Seconded:. No objections, abstentions or comments. Agenda approved.
+* Moved: Hamish. Seconded: Simo. No objections, abstentions or comments. Agenda approved.
 
 ### Motion to approve Minutes
 * Motion: That the minutes posted for [June 18, 2025](https://github.com/oasis-tcs/pkcs11/wiki/TC%E2%80%90Meeting%E2%80%90Minutes20250618/) be approved.
-* Moved:. Seconded:. No comments. No abstentions. No objections. Minutes approved.
+* Moved: Hamish. Seconded: Bob. No comments. No abstentions. No objections. Minutes approved.
 
 ## PKCS#11 v3.2
 * Items tracked in [3.2 Work Items](https://github.com/oasis-tcs/pkcs11/wiki/3.2WorkItems)
-* 
+* [Tomas Gustavsson] (https://groups.oasis-open.org/discussion/comment-on-pkcs-11-v32-draft-specifications#bme3bce6c0-1d0f-4790-9dbf-843bcd7dcbf2)
+`A few minor comments.
+
+Support for external-mu ML-DSA (according to [datatracker.ietf.org/doc/...](https://datatracker.ietf.org/doc/draft-ietf-lamps-dilithium-certificates/)). I'm sure you have gotten comments about this already. My tests show that issuing and signing CRLs with a few real HSMs severely limits the usability of "pure" ML-DSA for use cases when Hash-ML-DSA can not be used. External-mu ML-DSA has been picked up by AWS in [docs.aws.amazon.com/kms/latest/developerguide/...](https://docs.aws.amazon.com/kms/latest/developerguide/mldsa.html)
+For ML-KEM the key type has no recommendations. Historically it looks similar to C_DeriveKey, which has been very hard to use due to different implementations in different HSMs. For C_DeriveKey there is no least common functionality that a client can implement, but need to have HSM specific code depending on which HSM is used, this is not acceptable in a products supporting multiple HSMs. If possible it would be good to avoid this with ML-KEM by specifying a minimum set of functionality that need to be supported, for example like the example in section 5.18.8. I think that would make interoperability between real world implementations easier.
+Maybe more a comment, also comparing with the old C_DeriveKey. "the CKA_EXTRACTABLE set to the value of the input template with a default of CK_TRUE if not provided", is good imho. It may be noted that with C_DeriveKey FIPS supposedly does not allow CKA_EXTRACTABLE=true, if it's noted that certification schemes may put requirements on this field it makes it clear for implementors. I assume this will not be the case with the fields have defined values, i.e. CKA_ALWAYS_SENSITIVE, CKA_NEVER_EXTRACTABLE, CKA_LOCAL` 
 * 
 
 ## GitHub Updates
