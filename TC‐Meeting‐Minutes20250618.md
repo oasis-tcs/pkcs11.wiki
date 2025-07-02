@@ -21,7 +21,7 @@
 
 ### Motion to approve Agenda
 * Motion: That the agenda for this meeting be approved.
-* Moved: Dieter. Seconded: Seconded. No objections, abstentions or comments. Agenda approved.
+* Moved: Dieter. Seconded: Bob. No objections, abstentions or comments. Agenda approved.
 
 ### Motion to approve Minutes
 * Motion: That the minutes posted for [June 04, 2025](https://github.com/oasis-tcs/pkcs11/wiki/MeetingMinutes20250604) be approved.
