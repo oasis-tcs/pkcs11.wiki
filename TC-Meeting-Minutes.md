@@ -510,8 +510,8 @@
 * [[MeetingMinutes/19022014Minutes|February 19, 2014]]
 * [[MeetingMinutes/28022014|February 28, 2014]]
 
-== January 2014 Meeting Minutes ==
-* [[MeetingMinutes/Jan082014|January 8, 2014]]
-* [[22012014Minutes|January 22, 2014]]
+## January 2014 Meeting Minutes
+* [January 8, 2014](MeetingMinutes/Jan082014)
+* [January 22, 2014](22012014Minutes)
 
-== Prior minutes are available as documents attached to the relevant calendar appt ==
+## Prior minutes are available as documents attached to the relevant calendar appt
