@@ -1,141 +1,134 @@
-{{{
-##master-page:HomepageReadWritePageTemplate
-##master-date:Unknown-Date
-#format wiki
-#language en
-## Mandatory OASIS header, do not move or remove next three lines:
-}}}
-__NOTOC__
-{|
-|NOTE: This wiki is provided by the [http://www.oasis-open.org/ OASIS] standards consortium as a collaborative tool for members of the [http://www.oasis-open.org/committees/pkcs11/ OASIS PKCS11 Technical Committee], who are permitted to post to these pages. As this is an official workspace of the TC, the [http://www.oasis-open.org/who/intellectualproperty.php OASIS IPR Policy] and [http://www.oasis-open.org/who/policies_procedures.php other OASIS rules] apply to its use.  To learn more about the work of the TC, send a comment, or join this effort, visit the [http://www.oasis-open.org/committees/pkcs11/ OASIS PKCS11 TC] homepage. || Wiki pages are transient documents, so intermediate edits may not be saved.  TC members should move all permanent work and stable artifacts to the TC's [http://www.oasis-open.org/committees/documents.php?wg_abbrev=kmip document repository], where the archival work product of the TC also can be viewed by the public.
-|}
+Mandatory OASIS header, do not move or remove next three lines:
+|                                                  |                                                     |
+|--------------------------------------------------|-----------------------------------------------------|
+| NOTE: This wiki is provided by the [http://www.oasis-open.org/ OASIS] standards consortium as a collaborative tool for members of the [http://www.oasis-open.org/committees/pkcs11/ OASIS PKCS11 Technical Committee], who are permitted to post to these pages. As this is an official workspace of the TC, the [http://www.oasis-open.org/who/intellectualproperty.php OASIS IPR Policy] and [http://www.oasis-open.org/who/policies_procedures.php other OASIS rules] apply to its use.  To learn more about the work of the TC, send a comment, or join this effort, visit the [http://www.oasis-open.org/committees/pkcs11/ OASIS PKCS11 TC] homepage. | Wiki pages are transient documents, so intermediate edits may not be saved.  TC members should move all permanent work and stable artifacts to the TC's [http://www.oasis-open.org/committees/documents.php?wg_abbrev=kmip document repository], where the archival work product of the TC also can be viewed by the public. |
 
 
-= PKCS11 TC Wiki - Meeting Minutes =
-=== Quick Links ===
-[[|FrontPage]]: Return to PKCS11 Wiki Home
+# PKCS11 TC Wiki - Meeting Minutes
+## Quick Links
+[Front page](..): Return to PKCS11 Wiki Home
 
-== June 2025 ==
-* [[TC‐Meeting‐Minutes20250618|June 18, 2025]]
-* [[MeetingMinutes20250604|June 4, 2025]]
+## June 2025
+* [June 18, 2025](TC‐Meeting‐Minutes20250618)
+* [June 4, 2025](MeetingMinutes20250604)
 
-== Feb 2025 ==
-* [[MeetingMinutes20250212|February 12, 2025]]
-* [[MeetingMinutes20250226|February 26, 2025]]
+## Feb 2025
+* [February 12, 2025](MeetingMinutes20250212)
+* [February 26, 2025](MeetingMinutes20250226)
 
-== Jan 2025 ==
-* [[MeetingMinutes20250129|January 29, 2025]]
-* [[MeetingMinutes20250115|January 15, 2025]]
+## Jan 2025
+* [January 29, 2025](MeetingMinutes20250129)
+* [January 15, 2025](MeetingMinutes20250115)
 
-== Dec 2024 ==
-* [[MeetingMinutes20241218|December 18, 2024]]
-* [[MeetingMinutes20241204|December 04, 2024]]
+## Dec 2024
+* [December 18, 2024](MeetingMinutes20241218)
+* [December 04, 2024](MeetingMinutes20241204)
 
-== Nov 2024 ==
-* [[MeetingMinutes20241120|November 20, 2024]]
-* [[MeetingMinutes20241106|November 06, 2024]]
+## Nov 2024
+* [November 20, 2024](MeetingMinutes20241120)
+* [November 06, 2024](MeetingMinutes20241106)
 
-== Oct 2024 ==
-* [[MeetingMinutes20241023|October 23, 2024]]
-* [[MeetingMinutes20241009|October 9, 2024]]
+## Oct 2024
+* [October 23, 2024](MeetingMinutes20241023)
+* [October 9, 2024](MeetingMinutes20241009)
 
-== Sept 2024 ==
-* [[MeetingMinutes20240925|September 25, 2024]]
-* [[MeetingMinutes20240911|September 11, 2024]]
+## Sept 2024
+* [September 25, 2024](MeetingMinutes20240925)
+* [September 11, 2024](MeetingMinutes20240911)
 
-== August 2024 ==
-* [[MeetingMinutes20240828|August 28, 2024]]
-* [[MeetingMinutes20240814|August 14, 2024]]
+## August 2024
+* [August 28, 2024](MeetingMinutes20240828)
+* [August 14, 2024](MeetingMinutes20240814)
 
-== July 2024 ==
-* [[MeetingMinutes20240731|July 31, 2024]]
-* [[MeetingMinutes20240717|July 17, 2024]]
-* [[MeetingMinutes20240703|July 3, 2024]]
+## July 2024
+* [July 31, 2024](MeetingMinutes20240731)
+* [July 17, 2024](MeetingMinutes20240717)
+* [July 3, 2024](MeetingMinutes20240703)
 
-== June 2024 ==
-* [[MeetingMinutes20240605|June 5, 2024]]
+## June 2024
+* [June 5, 2024](MeetingMinutes20240605)
 
-== May 2024 ==
-* [[MeetingMinutes20240522|May 22, 2024]]
-* [[MeetingMinutes20240507|May 8, 2024]]
+## May 2024
+* [May 22, 2024](MeetingMinutes20240522)
+* [May 8, 2024](MeetingMinutes20240507)
 
-== April 2024 ==
-* [[MeetingMinutes20240424|April 24, 2024]]
-* [[MeetingMinutes20240410|April 10, 2024]]
+## April 2024
+* [April 24, 2024](MeetingMinutes20240424)
+* [April 10, 2024](MeetingMinutes20240410)
 
-== March 2024 ==
-* [[MeetingMinutes20240327|March 27, 2024]]
-* [[MeetingMinutes20240313|March 13, 2024]]
+## March 2024
+* [March 27, 2024](MeetingMinutes20240327)
+* [March 13, 2024](MeetingMinutes20240313)
 
-== February 2024 ==
-* [[MeetingMinutes20240228|February 28, 2024]]
+## February 2024
+* [February 28, 2024](MeetingMinutes20240228)
 
-== January 2024 ==
-* [[MeetingMinutes20240131|January 31, 2024]]
-* [[MeetingMinutes20240117|January 17, 2024]]
+## January 2024
+* [January 31, 2024](MeetingMinutes20240131)
+* [January 17, 2024](MeetingMinutes20240117)
 
-== December 2023 ==
-* [[MeetingMinutes20231206|December 06, 2023]]
+## December 2023
+* [December 06, 2023](MeetingMinutes20231206)
 
-== November 2023 ==
-* [[MeetingMinutes20231108|November 08, 2023]]
+## November 2023
+* [November 08, 2023](MeetingMinutes20231108)
 
-== October 2023 ==
-* [[MeetingMinutes20231025|October 25, 2023]]
-* [[MeetingMinutes20231011|October 11, 2023]]
+## October 2023
+* [October 25, 2023](MeetingMinutes20231025)
+* [October 11, 2023](MeetingMinutes20231011)
 
-== September 2023 ==
-* [[MeetingMinutes20230926|September 26, 2023]]
-* [[MeetingMinutes20230913|September 13, 2023]]
+## September 2023
+* [September 26, 2023](MeetingMinutes20230926)
+* [September 13, 2023](MeetingMinutes20230913)
 
-== August 2023 ==
-* [[MeetingMinutes20230830|August 30, 2023]]
-* [[MeetingMinutes20230802|August 02, 2023]]
+## August 2023
+* [August 30, 2023](MeetingMinutes20230830)
+* [August 02, 2023](MeetingMinutes20230802)
 
-== June 2023 ==
-* [[MeetingMinutes20230621|June 21, 2023]]
-* [[MeetingMinutes20230607|June 07, 2023]]
+## June 2023
+* [June 21, 2023](MeetingMinutes20230621)
+* [June 07, 2023](MeetingMinutes20230607)
 
-== May 2023 ==
-* [[MeetingMinutes20230524|May 24, 2023]]
+## May 2023
+* [May 24, 2023](MeetingMinutes20230524)
 
-== April 2023 ==
-* [[MeetingMinutes20230426|April 26, 2023]]
-* [[MeetingMinutes20230412|April 12, 2023]]
+## April 2023
+* [April 26, 2023](MeetingMinutes20230426)
+* [April 12, 2023](MeetingMinutes20230412)
 
-== March 2023 ==
-* [[MeetingMinutes20230329|March 29, 2023]]
-* [[MeetingMinutes20230315|March 15, 2023]]
-* [[MeetingMinutes20230301|March 01, 2023]]
+## March 2023
+* [March 29, 2023](MeetingMinutes20230329)
+* [March 15, 2023](MeetingMinutes20230315)
+* [March 01, 2023](MeetingMinutes20230301)
 
-== February 2023 ==
-* [[MeetingMinutes20230215|February 15, 2023]]
-* [[MeetingMinutes20230201|February 01, 2023]]
+## February 2023
+* [February 15, 2023](MeetingMinutes20230215)
+* [February 01, 2023](MeetingMinutes20230201)
 
-== January 2023 ==
-* [[MeetingMinutes20230118|January 18, 2023]]
-* [[MeetingMinutes20230104|January 4, 2023]]
+## January 2023
+* [January 18, 2023](MeetingMinutes20230118)
+* [January 4, 2023](MeetingMinutes20230104)
 
-== December 2022 ==
-* [[MeetingMinutes20221207|December 7, 2022]]
+## December 2022
+* [December 7, 2022](MeetingMinutes20221207)
 
-== November 2022 ==
-* [[MeetingMinutes20221109|November 9, 2022]]
+## November 2022
+* [November 9, 2022](MeetingMinutes20221109)
 
-== October 2022 ==
-* [[MeetingMinutes20221012|October 12, 2022]]
+## October 2022
+* [October 12, 2022](MeetingMinutes20221012)
 
-== September 2022 ==
-* [[MeetingMinutes20220928|September 28, 2022]]
-* [[MeetingMinutes20220907|September 7, 2022]]
+## September 2022
+* [September 28, 2022](MeetingMinutes20220928)
+* [September 7, 2022](MeetingMinutes20220907)
 
-== August 2022 ==
-* [[MeetingMinutes20220817|August 17, 2022]]
-* [[MeetingMinutes20220803|August 3, 2022]]
+## August 2022
+* [August 17, 2022](MeetingMinutes20220817)
+* [August 3, 2022](MeetingMinutes20220803)
 
-== July 2022 ==
-* [[MeetingMinutes20220720|July 20, 2022]]
-* [[MeetingMinutes20220706|July 6, 2022]]
+## July 2022
+* [July 20, 2022](MeetingMinutes20220720)
+* [July 6, 2022](MeetingMinutes20220706)
 
 == June 2022 ==
 * [[MeetingMinutes20220622|June 22, 2022]]
