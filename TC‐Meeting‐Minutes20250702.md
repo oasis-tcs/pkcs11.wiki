@@ -5,10 +5,7 @@
 * Valerie F took minutes.
 
 ## Attendance
-* Attendance: Valerie Fenwick, Bob Relyea , Scott Marshall, Jonahtan, Tim, Simo, Hamish, Dieter, 
-
-Dieter Bong, Hamish Cameron, Tony Cox, Scott Marshall, Bob Relyea, Tim Hudson
- Darren Johnson, 
+* Attendance: Valerie Fenwick, Dieter Bong, Hamish Cameron, Tony Cox, Tim Hudson, Bob Relyea , Scott Marshall, Jonathan Schulze-Hewett, Simo Sorce
 
 ## Proposed agenda
 * Roll call
