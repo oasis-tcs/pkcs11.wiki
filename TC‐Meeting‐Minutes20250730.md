@@ -45,10 +45,10 @@
      * That is correct, does not require.  But this may an inconsistency that we can fix as an editorial. No concerns with fixing this as editorial.
   * [Jonathan Schulze-Hewett](https://groups.oasis-open.org/profile?UserKey=43a69da8-35dc-44cb-9b2a-018dca6e16d4) (to member list)
      > The "footnotes" are 4,6,7 for CKA_SEED and 1,4,6,7 for CKA_VALUE which means that CKA_SEED is optional in C_CreateObject, and CKA_VALUE is required. The text below the table says that only one of them must be specified "on C_CreateObject".
-     * The prose are correct. Removing the footnote could be an editorial change, since it is incorrect. in 3.3 we can add a corrected footnote to the table.
+     * The prose are correct. Removing the footnote could be an editorial change, since it is incorrect. in 3.3 we can add a corrected footnote to the table.  let's include this comment in the log as well.
 
 * Volunteer to create the comment log before our next meeting?  
-
+  * upload comment log to the document repository.  Can mention it in our next motion that we also approve the comment log.
 
 ## PKCS#11 v3.3
 * External mu support
