@@ -5,7 +5,7 @@
 * Valerie F took minutes.
 
 ## Attendance
-* Attendance: 
+* Attendance: Valerie Fenwick, Bob Relyea, Tim Hudson, Tony Cox, Simo Sorce, Hamish Cameron, Tony Cox, Darren Johnson, Scott Marshall, Michael Markowitz, Jonathan Schulze-Hewett.
 
 ## Proposed agenda
 * Roll call
@@ -49,27 +49,34 @@
 
 * Volunteer to create the comment log before our next meeting?  
   * upload comment log to the document repository.  Can mention it in our next motion that we also approve the comment log.
+  * Tony Cox volunteered to create the comment log. Valerie will send the links to Tony.
+
+## GitHub Updates
+* Project setup update
+  * Bob had not reached out to Tim, yet, but we do believe we have all of the correct permissions to set things up. Bob seems to have permissions to create projects. 
+  * Tim can set up a basic project, similar to OpenSSL.  Avoid labels, group issues in pipelines, give us visibility to the outstanding issues.  We can adjust to suit PKCS#11. Can also add prioritization and milestones.  A version release could be a milestone, for example. 
+    * Project board location? General preference for oasis-tcs / pkcs11
+
 
 ## PKCS#11 v3.3
-* External mu support
+* External mu support (Hamish)
+  * Posted a draft, comments are welcome.  Hamish is still working on the second half (digest)
+  * [https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72916&wg_id=922ef643-1e10-4d65-a5ea-018dc7d3f0a4](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72916&wg_id=922ef643-1e10-4d65-a5ea-018dc7d3f0a4)
  
-* HASH restructuring 
-
-* Enabling projects to track 3.3 work
+* HASH restructuring (Dieter)
+  * Pending incorporating feedback from prior meeting. Dieter is out this week.
 
 ## New Business
 *
 
-
 ## Next Meeting
-* moved to set next meeting for August 13, 2025. Seconded:. No objections, abstentions, or comments. Meeting date set.
-  * 
-  *
+* Hamish moved to set next meeting for August 13, 2025. Seconded: Jonathan. No objections, abstentions, or comments. Meeting date set.
+  * Hamish will be missing next meeting, but only for that meeting.
 
 ## Call for Late Arrivals
-* None.
+* Michael Markowitz
 
 ## Motion to Adjourn
 * Motion: That the meeting be adjourned.
-* Moved:. Seconded:. No objections, abstentions, or comments. Meeting adjourned.
-* Meeting Adjourned 1:PM PT.
+* Moved: Jonathan. Seconded: Michael. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned 1:38 PM PT.
