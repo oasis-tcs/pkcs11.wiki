@@ -23,15 +23,30 @@
 
 ### Motion to approve Agenda
 * Motion: That the agenda for this meeting be approved.
-* Moved:. Seconded:. No objections, abstentions or comments. Agenda approved.
+* Moved: Hamish. Seconded: Jonathan. No objections, abstentions or comments. Agenda approved.
 
 ### Motion to approve Minutes
 * Motion: That the minutes posted for [July 16, 2025](TC‐Meeting‐Minutes20250716) be approved.
-* Moved:. Seconded:. No comments. No abstentions. No objections. Minutes approved.
+* Moved: Tony. Seconded: Hamish. No comments. No abstentions. No objections. Minutes approved.
 
 ## PKCS#11 v3.2
 * Items tracked in [3.2 Work Items](https://github.com/oasis-tcs/pkcs11/wiki/3.2WorkItems)
 * Public Comments (Open through July 29)
+  * Falko Strenzke on July 22
+>  I have the following comment on PKCS #11 v3.2 Committee Specification Draft 01:
+
+> In line 16633 it says about ML-DSA:
+
+> "Verification is only for single part verifications or multipart verifications when the C_VerifySignatureInit interface is used"
+
+> This requires to set the signature before the message is provided. This seems like an unnecessary restriction since ML-DSA signature verification doesn't require any element of the signature before consuming the message, if I am not mistaken. 
+
+> Streaming the message is thus not possible for protocols that send the signature after the message.
+     * That is correct, does not require.  But this may an inconsistency that we can fix as an editorial. No concerns with fixing this as editorial.
+  * [Jonathan Schulze-Hewett](https://groups.oasis-open.org/profile?UserKey=43a69da8-35dc-44cb-9b2a-018dca6e16d4) (to member list)
+     > The "footnotes" are 4,6,7 for CKA_SEED and 1,4,6,7 for CKA_VALUE which means that CKA_SEED is optional in C_CreateObject, and CKA_VALUE is required. The text below the table says that only one of them must be specified "on C_CreateObject".
+     * The prose are correct. Removing the footnote could be an editorial change, since it is incorrect. in 3.3 we can add a corrected footnote to the table.
+
 * Volunteer to create the comment log before our next meeting?  
 
 
