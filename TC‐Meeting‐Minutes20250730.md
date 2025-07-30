@@ -13,7 +13,7 @@
 * Approve Minutes (July 16, 2025)
 * PKCS#11 v3.2 - Committee Specification Draft review out through July 29, 2025
   * Any new comments since last meeting? 
-  * Volunteer to create the comment log: https://docs.oasis-open.org/TChandbook/Reference/PublicReviews.html
+  * Volunteer to create the comment log: https://www.oasis-open.org/policies-guidelines/tc-process-2017-05-26/#publicReview
 * GitHub Project update
 * PKCS#11 v3.3
 * New Business
