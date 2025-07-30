@@ -5,7 +5,7 @@
 * Valerie F took minutes.
 
 ## Attendance
-* Attendance: Valerie Fenwick, Robert Relyea, Tony Cox, Mike Markowitz, Jonathan Schulze-Hewett, Dieter Bon, Hamish Cameron, Simo Sorce, Darren Johnson
+* Attendance: Valerie Fenwick, Robert Relyea, Tony Cox, Mike Markowitz, Jonathan Schulze-Hewett, Dieter Bong, Hamish Cameron, Simo Sorce, Darren Johnson
 
 
 ## Proposed agenda
