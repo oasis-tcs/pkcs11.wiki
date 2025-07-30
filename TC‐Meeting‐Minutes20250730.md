@@ -14,6 +14,7 @@
 * PKCS#11 v3.2 - Committee Specification Draft review out through July 29, 2025
   * Any new comments since last meeting? 
   * Volunteer to create the comment log: https://docs.oasis-open.org/TChandbook/Reference/PublicReviews.html
+* GitHub Project update
 * PKCS#11 v3.3
 * New Business
 * Next Meeting
