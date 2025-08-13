@@ -12,7 +12,6 @@
 * Review / approval of the agenda
 * Approve Minutes (July 30, 2025)
 * PKCS#11 v3.2 - Comment Log update
-  *
 * GitHub Project update
 * PKCS#11 v3.3
 * New Business
@@ -22,7 +21,7 @@
 
 ### Motion to approve Agenda
 * Motion: That the agenda for this meeting be approved.
-* Moved: Dieter . Seconded: Jonathan. No objections, abstentions. Comment: Allow new member to introduce. Agenda approved.
+* Moved: Dieter . Seconded: Jonathan. No objections, abstentions. Comment: Allow new member to introduce himself before we dig in. Agenda approved.
 
 ### Motion to approve Minutes
 * Motion: That the minutes posted for [July 30, 2025](TC‐Meeting‐Minutes20250730) be approved.
@@ -49,7 +48,10 @@
   * Hamish ish out this week, deferred. 
  
 * HASH restructuring (Dieter)
-  * New [version](https://groups.oasis-open.org/higherlogic/ws/groups/922ef643-1e10-4d65-a5ea-018dc7d3f0a4/documents/working_drafts/document?document_id=72956) uploaded today. Renamed the header column, consistency between old & new notation. Fixed table in section 6.21, fixed mech vs function from digest to derive (bug fix) .  Forgot to add Key Derivation to table 142, which is fixed.  In table in section 6.22 removed SKHA256_KEY_DERIVATION) (table 143) - it should not have been there. 
+  * New [version](https://groups.oasis-open.org/higherlogic/ws/groups/922ef643-1e10-4d65-a5ea-018dc7d3f0a4/documents/working_drafts/document?document_id=72956) uploaded today. Renamed the header column, consistency between old & new notation. Fixed table in section 6.21, fixed mech vs function from digest to derive (bug fix) .  Forgot to add Key Derivation to table 142, which is fixed.  In table in section 6.22 removed SKHA256_KEY_DERIVATION) (table 143) - it should not have been there.   Today, section 6.9 is called HMAC mechanisms, but it has a definition that fits better in 6.22 - just some movement of existing text. Will rename to something like General Block Cipher, to better describe remaining content in section.
+    * Next steps - how to do this using pull requests, and will do a pull request.
+    * Valerie: have we asked for starting documents? no, we have not. Valerie will ask for starter documents in markdown. 
+    * TC can review the pull request, take a vote and (if approved) Bob/Valerie can approve the PR. 
 
 ## New Business
 *
