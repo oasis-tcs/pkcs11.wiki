@@ -52,12 +52,15 @@
     * Next steps - how to do this using pull requests, and will do a pull request.
     * Valerie: have we asked for starting documents? no, we have not. Valerie will ask for starter documents in markdown. 
     * TC can review the pull request, take a vote and (if approved) Bob/Valerie can approve the PR. 
+* Other 3.3 issues are still tagged against 3.2 milestone, as they were comments. Once we disposition our comments, we can update their milestones to 3.3 and start assigning owners.
+* Question on timing of 3.3, will solidify more once we get 3.2 out the door. We do plan a committee note for external-mu
 
 ## New Business
 *
 
 ## Next Meeting
-*  moved to set next meeting for August, 2025. Seconded:. No objections, abstentions, or comments. Meeting date set.
+* Dieter moved to set next meeting for August 27, 2025. Seconded: Jonathan. No objections, abstentions, or comments. Meeting date set.
+  * heads up, Bob will be traveling in September.
   
 
 ## Call for Late Arrivals
@@ -65,8 +68,8 @@
 
 ## Motion to Adjourn
 * Motion: That the meeting be adjourned.
-* Moved:. Seconded:. No objections, abstentions, or comments. Meeting adjourned.
-* Meeting Adjourned 1: PM PT.
+* Moved: Jonathan. Seconded: Dieter. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned 1:39 PM PT.
 
 ## Quick Links
 * [Main Meeting Minutes Page](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes)
