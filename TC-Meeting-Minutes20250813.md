@@ -5,7 +5,7 @@
 * Valerie F took minutes.
 
 ## Attendance
-* Attendance: Valerie Fenwick,
+* Attendance: Valerie Fenwick, Robert Relyea, Dieter Bong, John Gray, Darren Johnson, Scott Marshall, Jonathan Schulze-Hewett
 
 ## Proposed agenda
 * Roll call
