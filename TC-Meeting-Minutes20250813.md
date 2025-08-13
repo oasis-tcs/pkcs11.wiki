@@ -30,7 +30,7 @@
 
 ## PKCS#11 v3.2
 * Items tracked in [3.2 Work Items](https://github.com/oasis-tcs/pkcs11/wiki/3.2WorkItems)
-* Public Comment Log (Tony)
+* Public Comment Log (Tony) https://www.oasis-open.org/policies-guidelines/tc-process-2017-05-26/#publicReview
 
 
 ## GitHub Updates
