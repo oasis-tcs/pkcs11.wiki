@@ -22,28 +22,34 @@
 
 ### Motion to approve Agenda
 * Motion: That the agenda for this meeting be approved.
-* Moved: . Seconded:. No objections, abstentions or comments. Agenda approved.
+* Moved: Dieter . Seconded: Jonathan. No objections, abstentions. Comment: Allow new member to introduce. Agenda approved.
 
 ### Motion to approve Minutes
 * Motion: That the minutes posted for [July 30, 2025](TC‐Meeting‐Minutes20250730) be approved.
-* Moved:. Seconded:. No comments. No abstentions. No objections. Minutes approved.
+* Moved: Jonathan. Seconded: Bob. No comments. No abstentions. No objections. Minutes approved.
+
+## Welcome new members
+* John Gray, Entrust, just joined the TC. Also involved in IETF, working on composite drafts, in particular.
 
 ## PKCS#11 v3.2
 * Items tracked in [3.2 Work Items](https://github.com/oasis-tcs/pkcs11/wiki/3.2WorkItems)
 * Public Comment Log (Tony) https://www.oasis-open.org/policies-guidelines/tc-process-2017-05-26/#publicReview
-
+  * Tony is out this week. Valerie did send pointers to comments and committee discussions.
+  * The only change TC agreed to make was to fix the missing comma in the header files. Cannot finalize the standard until we post the comment resolution log. 
+  * Developers, etc, should be able to begin to adopt v 3.2 as we will not be making any material changes.
 
 ## GitHub Updates
 * Project setup update
-  *
+  * Tim set up some projects, copied all open issues into GH issues.
+  * People seem to be able to access.  Seems to work for us for now.
 
 
 ## PKCS#11 v3.3
 * External mu support (Hamish)
-  *
+  * Hamish ish out this week, deferred. 
  
 * HASH restructuring (Dieter)
-  * 
+  * New [version](https://groups.oasis-open.org/higherlogic/ws/groups/922ef643-1e10-4d65-a5ea-018dc7d3f0a4/documents/working_drafts/document?document_id=72956) uploaded today. Renamed the header column, consistency between old & new notation. Fixed table in section 6.21, fixed mech vs function from digest to derive (bug fix) .  Forgot to add Key Derivation to table 142, which is fixed.  In table in section 6.22 removed SKHA256_KEY_DERIVATION) (table 143) - it should not have been there. 
 
 ## New Business
 *
