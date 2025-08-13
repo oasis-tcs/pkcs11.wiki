@@ -1,6 +1,6 @@
 # July 30, 2025 Meeting Minutes
 
-##  Meeting commenced 1:0 PM PT
+##  Meeting commenced 1:02 PM PT
 * Roll call taken by Valerie F, quorum achieved.
 * Valerie F took minutes.
 
