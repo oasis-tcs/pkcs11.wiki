@@ -45,7 +45,7 @@
 
 ## PKCS#11 v3.3
 * External mu support (Hamish)
-  * Hamish ish out this week, deferred. 
+  * Hamish is out this week, deferred. 
  
 * HASH restructuring (Dieter)
   * New [version](https://groups.oasis-open.org/higherlogic/ws/groups/922ef643-1e10-4d65-a5ea-018dc7d3f0a4/documents/working_drafts/document?document_id=72956) uploaded today. Renamed the header column, consistency between old & new notation. Fixed table in section 6.21, fixed mech vs function from digest to derive (bug fix) .  Forgot to add Key Derivation to table 142, which is fixed.  In table in section 6.22 removed SKHA256_KEY_DERIVATION) (table 143) - it should not have been there.   Today, section 6.9 is called HMAC mechanisms, but it has a definition that fits better in 6.22 - just some movement of existing text. Will rename to something like General Block Cipher, to better describe remaining content in section.
