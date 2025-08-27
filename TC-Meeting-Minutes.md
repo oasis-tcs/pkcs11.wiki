@@ -7,6 +7,7 @@
 [Front page](..): Return to PKCS11 Wiki Home
 
 ## August 2025
+* [August 27, 2025](TC-Meeting-Minutes20250827)
 * [August 13, 2025](TC-Meeting-Minutes20250813)
 
 ## July 2025
