@@ -34,6 +34,7 @@
   * Hamish moves to approve the comment log as presented at the TC meeting. Darren seconds. Small spelling error spotted and corrected. No abstentions or objections. Comment log approved.
 
 
+
 ## PKCS#11 v3.3
 * Items Tracked [3.3 Work Items](https://github.com/orgs/oasis-tcs/projects/14/views/5)
 * Valerie requested a base specification starter document for 3.3 in markdown.
@@ -44,30 +45,34 @@
   * No update this week. First half of accepting external mu is done, have created a fork and working on Markdown version.
  
 * HASH restructuring - Issue 31 (Dieter)
-  * 
+  * Finished bringing word document into Markdown, want to fix a few more editorial things, then will have ready for review. hopefully by next meeting.
 
 * Unassigned: Multi-Part Operations for XMSS and HSS - Issue 32
-  * 
+  * With no volunteer, will need to push to 3.4
+  * Darren can pick this up.
 
 * Composite Signatures (John Gray)
   * hoping to have a new version at IETF next Friday, then sending out for Last Call.  Will ask for IANA code points, should be very stable then.
   * submitted issues for composite signatures and composite KEMs. 
+  * can start working on the background, TC will likely have lots of feedback so sooner is better for getting started.
 
 ## New Business
-
+* Simo question on pending merge against 3.2.  That is the header file change we approved as part of the comment log.
+  * Simo would like to propose that we add automation that will verify the headerfile compiles and create the zip file.
 
 ## Next Meeting
-* . moved to set next meeting for Sept 27, 2025. Seconded: . No objections, abstentions, or comments. Meeting date set.
+* Darren moved to set next meeting for Sept 24, 2025. Seconded: John. No objections, abstentions, or comments. Meeting date set.
 
   
 
 ## Call for Late Arrivals
-* none
+* Simo. Darren.
+
 
 ## Motion to Adjourn
 * Motion: That the meeting be adjourned.
-* Moved: . Seconded: . No objections, abstentions, or comments. Meeting adjourned.
-* Meeting Adjourned 1:21 PM PT.
+* Moved: Darren. Seconded: Dieter. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned 1:40 PM PT.
 
 ## Quick Links
 * [Main Meeting Minutes Page](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes)
