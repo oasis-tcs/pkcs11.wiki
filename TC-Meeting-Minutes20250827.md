@@ -5,7 +5,7 @@
 * Valerie F took minutes.
 
 ## Attendance
-* Attendance: Valerie Fenwick, Robert Relyea, 
+* Attendance: Valerie Fenwick, Robert Relyea, Dieter Bong, Hamish Cameron, John Gray, Deepak Kumar Gupta, Darren Johnson, Michael Markowitz, Scott Marshall, Jonathan Schulze-Hewett
 
 ## Proposed agenda
 * Roll call
@@ -51,7 +51,7 @@
 * CK_NSS_TLS_EXTENDED_MASTER_KEY_DERIVE - anyone using it ? (Bob)
   * Concern is for HSM vendors.  Members in attendance do not see that anyone is using this.
   * does not change the specification, because there is now an official mechanism. New mechanism included for 3.2:  CKM_TLS12_EXTENDED_MASTER_KEY_DERIVE
-* Jonathan moves to approve a leave of absence for Bob through end of September. Dieter seconded. 
+* Jonathan moves to approve a leave of absence for Bob through end of September. Dieter seconded. No objections, abstentions, or comments Leave approved.
 
 ## Next Meeting
 * John G. moved to set next meeting for Sept 10, 2025. Seconded: Hamish. No objections, abstentions, or comments. Meeting date set.
