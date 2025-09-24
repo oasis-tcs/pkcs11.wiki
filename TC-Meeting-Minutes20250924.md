@@ -52,16 +52,20 @@
 * Composite Signatures - Issue 34 (John Gray)
   * Few tweaks expected out of IETF, still, but should not have major impact. John will start working on something over the next 2 weeks. 
   * What section should this go into? A new one? Dieter's preference is a dedicated section, as it will apply to multiple algorithms. 
-  * will it only be a new mechanism? or also it's own set of functions? There are 2 possible approaches.  Could be a single atomic operation, or could be multi-part.  In IETF there will be a separate/specific OID for the unique combinations. A new mechanism, would it require 2 keys? You could think of it that way, or one key that is composed of multiple keys.  How should PKCS#11 enforce this? There are pros and cons to both approaches. 
+  * will it only be a new mechanism? or also it's own set of functions? There are 2 possible approaches.  Could be a single atomic operation, or could be multi-part.  In IETF there will be a separate/specific OID for the unique combinations. A new mechanism, would it require 2 keys? You could think of it that way, or one key that is composed of multiple keys.  How should PKCS#11 enforce this? There are pros and cons to both approaches. Underlying implementation should be able to figure this out from the OID. John will start with one approach and see how it looks
 
 * KMAC Consideration - Issue 37 (Simo) 
+  * Simo created a PR to show what he is thinking. CKM_KMAC128 and CKM_KMAC256 using the CK_KMAC_PARAMS structure.  Signature length is arbitrary, would this still be okay to use in a signature section? 
+  * Simo will send out his questions & and link to PR.  In future, we may just put questions in the PR and have an agenda item to review PRs.
+
 
 ## New Business
 * Tim added some of the meeting notes into the tickets themselves. is that useful for folks? 
+  * When it provides additional context that would be useful. 
 
 ## Next Meeting
-* moved to set next meeting for October 8, 2025. Seconded:. No objections, abstentions, or comments. Meeting date set.
-
+* Simo moved to set next meeting for October 8, 2025. Seconded: Hamish. No objections, abstentions, or comments. Meeting date set.
+* Valerie Moves to grant Tony Cox a leave of absence, Michael seconded. No objections, abstentions, or comments.  LOA granted.
   
 
 ## Call for Late Arrivals
@@ -70,8 +74,8 @@
 
 ## Motion to Adjourn
 * Motion: That the meeting be adjourned.
-* Moved:. Seconded:. No objections, abstentions, or comments. Meeting adjourned.
-* Meeting Adjourned 1: PM PT.
+* Moved: Jonathan. Seconded: Simo. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned 1:46 PM PT.
 
 ## Quick Links
 * [Main Meeting Minutes Page](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes)
