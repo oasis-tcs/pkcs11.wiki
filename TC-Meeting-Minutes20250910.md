@@ -5,7 +5,7 @@
 * Valerie F took minutes.
 
 ## Attendance
-* Attendance: Valerie Fenwick, 
+* Attendance: Valerie Fenwick, Dieter Bong, Cameron Hamish, John Gray, Deepak Kumar Gupta, Tim Hudson, Mike Markowitz, Scott Marshall, Jonathan Schulze-Hewett, Simo Sorce
 
 ## Proposed agenda
 * Roll call
