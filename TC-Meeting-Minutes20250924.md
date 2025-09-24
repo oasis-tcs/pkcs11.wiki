@@ -48,6 +48,8 @@
 * Composite Signatures (John Gray)
   * 
 
+* KMAC Consideration - Issue 37 (Simo) 
+
 ## New Business
 * 
 
