@@ -20,11 +20,11 @@
 
 ### Motion to approve Agenda
 * Motion: That the agenda for this meeting be approved.
-* Moved: . Seconded:. No comments, objections, or abstentions. Agenda approved.
+* Moved: Hamish. Seconded: John. No comments, objections, or abstentions. Agenda approved.
 
 ### Motion to approve Minutes
 * Motion: That the minutes posted for [September 24, 2025](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes20250924) be approved.
-* Moved:. Seconded:. No comments, abstentions or objections. Minutes approved.
+* Moved: Jonathan. Seconded: Hamish. No comments, abstentions or objections. Minutes approved.
 
 
 ## PKCS#11 v3.2
@@ -39,10 +39,10 @@
 * Items Tracked [3.3 Work Items](https://github.com/orgs/oasis-tcs/projects/14/views/5)
 
 * External mu support - Issue 19 (Hamish)
-  * 
+  * no update 
  
 * HASH restructuring - Issue 31 (Dieter)
-  * 
+  * no update.
 
 * Multi-Part Operations for XMSS and HSS - Issue 32 (Darren)
   *
@@ -51,7 +51,12 @@
   * 
 
 * KMAC Consideration - Issue 37 (Simo) 
-  * 
+  * Multiple functions have extensible output.  Please see email from Simo and Dieter for some background.
+  * May need a final to close out the operations. there are a few different ways to approach this problem.
+  * Bob would be in favor of having a new interface for multiple inputs/outputs, and intermix. 
+
+* Control spec file order with an explicit list - Issue 40 (Simo)
+  * originally just named a file so they would stay in order.  But as soon as we want to reorganize, the name in the file makes things too complicated.   this PR renames them once, switches order to be in a list.  So if we want to reorder, can just insert in list or reorder list.
 
 ## New Business
 * 
@@ -61,7 +66,7 @@
 *
 
 ## Call for Late Arrivals
-*
+* Michael Markowitz
 
 
 ## Motion to Adjourn
