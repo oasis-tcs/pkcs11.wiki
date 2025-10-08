@@ -6,6 +6,9 @@
 ## Quick Links
 [Front page](..): Return to PKCS11 Wiki Home
 
+## October 2025
+* [October 08, 2025](TC-Meeting-Minutes20251008)
+
 ## September 2025
 * [September 24, 2025](TC-Meeting-Minutes20250924)
 * [September 10, 2025](TC-Meeting-Minutes20250910)
