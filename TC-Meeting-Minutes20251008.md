@@ -23,7 +23,7 @@
 * Moved: . Seconded:. No comments, objections, or abstentions. Agenda approved.
 
 ### Motion to approve Minutes
-* Motion: That the minutes posted for [September 24, 2025](TC‐Meeting‐Minutes20250924) be approved.
+* Motion: That the minutes posted for [September 24, 2025](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes20250924) be approved.
 * Moved:. Seconded:. No comments, abstentions or objections. Minutes approved.
 
 
