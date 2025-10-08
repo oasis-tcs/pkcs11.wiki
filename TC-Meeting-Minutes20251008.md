@@ -32,6 +32,7 @@
 * Public Comment Log ()
   * Now that we have approved the minutes from Sept 10, can publish the public log and move forward in our next meeting.
   * will move 3.2 carry-overs 
+  * we will need Statements of Use from Vendors, please start working with your legal/ PR teams.
 
 
 
@@ -45,24 +46,29 @@
   * no update.
 
 * Multi-Part Operations for XMSS and HSS - Issue 32 (Darren)
-  *
+  * Need Darren's GitHub ID to assign the issue to him.
 
 * Composite Signatures - Issue 34 (John Gray)
-  * 
+  * IETF still answering questions, hoping the IETF process will be closed by the next time we meet.
 
 * KMAC Consideration - Issue 37 (Simo) 
   * Multiple functions have extensible output.  Please see email from Simo and Dieter for some background.
   * May need a final to close out the operations. there are a few different ways to approach this problem.
   * Bob would be in favor of having a new interface for multiple inputs/outputs, and intermix. 
 
-* Control spec file order with an explicit list - Issue 40 (Simo)
+* Control spec file order with an explicit list - Issue/PR 40 (Simo)
   * originally just named a file so they would stay in order.  But as soon as we want to reorganize, the name in the file makes things too complicated.   this PR renames them once, switches order to be in a list.  So if we want to reorder, can just insert in list or reorder list.
+  * Reviewed PR in meeting
+  * Simo motioned to approve PR number 40, John Gray seconds. One comment regarding issue vs PR, TC current process is to also file issues. No comments, abstentions or objections. PR approved, Bob will merge.
+
+* Add Support for Composite KEM - Issue 35 
+  * John Gray will pick this up.
 
 ## New Business
 * 
 
 ## Next Meeting
-* moved to set next meeting for October , 2025. Seconded:. No objections, abstentions, or comments. Meeting date set.
+* John moved to set next meeting for October 22, 2025. Seconded: Deepak. No objections, abstentions, or comments. Meeting date set.
 *
 
 ## Call for Late Arrivals
@@ -71,8 +77,8 @@
 
 ## Motion to Adjourn
 * Motion: That the meeting be adjourned.
-* Moved:. Seconded:. No objections, abstentions, or comments. Meeting adjourned.
-* Meeting Adjourned 1: PM PT.
+* Moved: Hamish. Seconded: John. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned 1:34 PM PT.
 
 ## Quick Links
 * [Main Meeting Minutes Page](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes)
