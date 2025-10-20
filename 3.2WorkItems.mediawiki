@@ -4,7 +4,7 @@ Tracking record for Specification updates. This is a quick summary of progress o
 {|
 !'''Doc No''' !!'''Markup Link''' !!'''Date''' !!'''Editor''' !!'''Changes Made''' !!'''Reviewed''' !!'''Approved''' 
 |-
-|[https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/71392/pkcs11-spec-v3.2-wd01.docx  wd01] ||[https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/71393/pkcs11-spec-v3.2-wd01(markup).pdf  wd01 (markup)] ||27-Sep-2023 ||Greg Scott ||Import of PKCS11 V3.1 into  Working Draft 01 <br> - Moved some text to align with updated template formats ||--- ||--- 
+|[https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/71392/pkcs11-spec-v3.2-wd01.docx  wd01] ||[https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/71393/pkcs11-spec-v3.2-wd01(markup).pdf  wd01 (markup)] ||27-Sep-2023 ||Greg Scott ||Import of PKCS11 V3.1 into  Working Draft 01 <br> - Moved some text to align with updated template formats ||TBA ||TBA 
 |-
 |[https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/71451/pkcs11-spec-v3.2-wd02.docx  wd02] ||[https://www.oasis-open.org/apps/org/workgroup/pkcs11/download.php/71450/pkcs11-spec-v3.2-wd02(markup).pdf  wd02 (markup)] ||23-Oct-2023 ||Greg Scott ||From V3.2 Wiki - Work Item 14; Action Item 06; Public Comments items 04 and 05 ||style="background-color:#00ff00;" |Dieter Bong ||TBA 
 |-
@@ -135,7 +135,7 @@ Other action items. The results will contribute to the completion of PKCS#11 v3.
 |-
 |8 ||Dieter B ||[https://www.oasis-open.org/apps/org/workgroup/pkcs11/email/archives/202301/msg00002.html  Ambiguity in PKCS#11 when unwrapping an AES key] error in the specification - Suggested during the meeting that possibly there should be no footnote 6 - Update 15-Mar-2023 Updated Proposal raised by Dieter [https://groups.oasis-open.org/higherlogic/ws/groups/922ef643-1e10-4d65-a5ea-018dc7d3f0a4/documents/working_drafts/document?document_id=70854  C_Unwrap-CKA_VALUE_LEN-V2.docx (updated to new URL)] approved. ||15-Mar-2023 ||style="background-color:#00ff00;" |Closed ||[https://wiki.oasis-open.org/pkcs11/MeetingMinutes20230315  Meeting Minutes 15-Mar-2023] ||style="background-color:#00ff00;" |WD03 ||style="background-color:#00ff00;" |Valerie reviewed wd08 21-Feb-2025 
 |-
-|9 ||- ||Question raised regarding multi certificate references. Is there any current work in the specification regarding this - [https://datatracker.ietf.org/doc/draft-becker-guthrie-cert-binding-for-multi-auth/02/  Related Certificates for Use in Multiple Authentications within a Protocol] Update 1-Feb-2022 Jonathan suggested there was no current work being done on this, confirmed by Bob R - Close Item ||N/A ||style="background-color:#00ff00;" |Closed ||[https://wiki.oasis-open.org/pkcs11/MeetingMinutes20230201  Meeting Minutes 1-Feb-2023] ||style="background-color:#00ff00;" |N/A ||style="background-color:#00ff00;" |N/A 
+|9 ||N/A ||Question raised regarding multi certificate references. Is there any current work in the specification regarding this - [https://datatracker.ietf.org/doc/draft-becker-guthrie-cert-binding-for-multi-auth/02/  Related Certificates for Use in Multiple Authentications within a Protocol] Update 1-Feb-2022 Jonathan suggested there was no current work being done on this, confirmed by Bob R - Close Item ||N/A ||style="background-color:#00ff00;" |Closed ||[https://wiki.oasis-open.org/pkcs11/MeetingMinutes20230201  Meeting Minutes 1-Feb-2023] ||style="background-color:#00ff00;" |N/A ||style="background-color:#00ff00;" |N/A 
 |}
 
 
