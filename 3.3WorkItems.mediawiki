@@ -1,6 +1,25 @@
 = PKCS11 3.3 Work Items =
 __NOTOC__
 
+
+= PKCS11 v3.3 Document Update - Specification =
+Tracking record for Specification updates. This is a quick summary of progress on the specification document
+{|
+!'''Doc No''' !!'''Markup Link''' !!'''Date''' !!'''Editor''' !!'''Changes Made''' !!'''Reviewed''' !!'''Approved''' 
+|-
+|Doc Link ||Markup Link ||dd-mon-yyyy ||Editor ||Summary of changes ||TBA ||TBA 
+|}
+
+
+= PKCS11 v3.3 Document Update - Profiles =
+Tracking record for Profiles updates. This is a quick summary of progress on the profiles document
+{|
+!'''Doc No''' !!'''Markup Link''' !!'''Date''' !!'''Editor''' !!'''Changes Made''' !!'''Reviewed''' !!'''Approved''' 
+|-
+|Doc Link ||Markup Link ||dd-mon-yyyy ||Editor ||Summary of changes ||TBA ||TBA 
+|}
+
+
 NOTE: As of Summer 2025, we are using GitIssues and a Project Board to track open work items: https://github.com/orgs/oasis-tcs/projects/14/views/5
 
 Proposers should plan to review the relevant sections of the updated documents related to their proposed changes, to make sure all updates are made correctly.  If proposer is no longer active in TC, the chairs and secretary will ask someone else to cover the review.  The reviewer should verify the content, including any amendments made by voice vote, were included correctly in both the specification document and header files (if applicable). Change first cell to <u>GREEN</u> after '''ALL''' work is completed (approved by TC, added to specification and header file, changes reviewed).  '''Note: All Proposals(other than editorial items) not completed by <date> will be pushed into the next version'''
