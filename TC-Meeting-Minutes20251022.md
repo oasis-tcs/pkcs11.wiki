@@ -20,19 +20,19 @@
 
 ### Motion to approve Agenda
 * Motion: That the agenda for this meeting be approved.
-* Moved: Hamish. Seconded: John. No comments, objections, or abstentions. Agenda approved.
+* Moved: <name>. Seconded: <name>. No comments, objections, or abstentions. Agenda approved.
 
 ### Motion to approve Minutes
-* Motion: That the minutes posted for [September 24, 2025](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes20250924) be approved.
-* Moved: Jonathan. Seconded: Hamish. No comments, abstentions or objections. Minutes approved.
+* Motion: That the minutes posted for [October 08, 2025](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes20251008) be approved.
+* Moved: <name>. Seconded: <name>. No comments, abstentions or objections. Minutes approved.
 
 
 ## PKCS#11 v3.2
 * Items tracked in [3.2 Work Items](https://github.com/oasis-tcs/pkcs11/wiki/3.2WorkItems). [New project board](https://github.com/orgs/oasis-tcs/projects/14/views/4}
 * Public Comment Log ()
-  * Now that we have approved the minutes from Sept 10, can publish the public log and move forward in our next meeting.
-  * will move 3.2 carry-overs 
-  * we will need Statements of Use from Vendors, please start working with your legal/ PR teams.
+  * Valerie moved carry-over items from 3.2 Project Board to 3.3 Project board.
+  * Pending minor editorial updates & header file change (Issues: 24, 29 and 42), then we need a new zip file 
+  * Still need: Statements of Use from Vendors, please start working with your legal/ PR teams.
 
 
 
@@ -40,13 +40,13 @@
 * Items Tracked [3.3 Work Items](https://github.com/orgs/oasis-tcs/projects/14/views/5)
 
 * External mu support - Issue 19 (Hamish)
-  * no update 
+  * 
  
 * HASH restructuring - Issue 31 (Dieter)
-  * no update.
+  * 
 
 * Multi-Part Operations for XMSS and HSS - Issue 32 (Darren)
-  * Need Darren's GitHub ID to assign the issue to him.
+  * 
 
 * Composite Signatures - Issue 34 (John Gray)
   * IETF still answering questions, hoping the IETF process will be closed by the next time we meet.
