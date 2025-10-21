@@ -63,17 +63,17 @@
 * 
 
 ## Next Meeting
-* John moved to set next meeting for October 22, 2025. Seconded: Deepak. No objections, abstentions, or comments. Meeting date set.
+* <Name> moved to set next meeting for DATE, 2025. Seconded: <NAME>. No objections, abstentions, or comments. Meeting date set.
 *
 
 ## Call for Late Arrivals
-* Michael Markowitz
+* 
 
 
 ## Motion to Adjourn
 * Motion: That the meeting be adjourned.
-* Moved: Hamish. Seconded: John. No objections, abstentions, or comments. Meeting adjourned.
-* Meeting Adjourned 1:34 PM PT.
+* Moved: <name>. Seconded: <name>. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned 1: PM PT.
 
 ## Quick Links
 * [Main Meeting Minutes Page](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes)
