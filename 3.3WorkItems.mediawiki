@@ -1,4 +1,4 @@
-= PKCS11 3.3 Work Items =
+
 __NOTOC__
 
 
@@ -19,6 +19,7 @@ Tracking record for Profiles updates. This is a quick summary of progress on the
 |Doc Link ||Markup Link ||dd-mon-yyyy ||Editor ||Summary of changes ||TBA ||TBA 
 |}
 
+= PKCS11 3.3 Work Items =
 
 NOTE: As of Summer 2025, we are using GitIssues and a Project Board to track open work items: https://github.com/orgs/oasis-tcs/projects/14/views/5
 
