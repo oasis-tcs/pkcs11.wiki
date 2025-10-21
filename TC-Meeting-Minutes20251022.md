@@ -31,7 +31,7 @@
 * Items tracked in [3.2 Work Items](https://github.com/oasis-tcs/pkcs11/wiki/3.2WorkItems). [New project board](https://github.com/orgs/oasis-tcs/projects/14/views/4}
 * Public Comment Log ()
   * Valerie moved carry-over items from 3.2 Project Board to 3.3 Project board.
-  * Pending minor editorial updates & header file change (Issues: 24, 29 and 42), then we need a new zip file 
+  * Pending minor editorial updates & header file change (Issues: [24](https://github.com/oasis-tcs/pkcs11/issues/24), [29](https://github.com/oasis-tcs/pkcs11/issues/29) and [42](https://github.com/oasis-tcs/pkcs11/issues/42)), then we need a new zip file 
   * Still need: Statements of Use from Vendors, please start working with your legal/ PR teams.
 
 
