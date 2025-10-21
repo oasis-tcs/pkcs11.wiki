@@ -48,20 +48,16 @@
   * 
 
 * Composite Signatures - Issue 34 (John Gray)
-  * IETF still answering questions, hoping the IETF process will be closed by the next time we meet.
+  * 
 
 * KMAC Consideration - Issue 37 (Simo) 
-  * Multiple functions have extensible output.  Please see email from Simo and Dieter for some background.
-  * May need a final to close out the operations. there are a few different ways to approach this problem.
-  * Bob would be in favor of having a new interface for multiple inputs/outputs, and intermix. 
+  * 
 
 * Control spec file order with an explicit list - Issue/PR 40 (Simo)
-  * originally just named a file so they would stay in order.  But as soon as we want to reorganize, the name in the file makes things too complicated.   this PR renames them once, switches order to be in a list.  So if we want to reorder, can just insert in list or reorder list.
-  * Reviewed PR in meeting
-  * Simo motioned to approve PR number 40, John Gray seconds. One comment regarding issue vs PR, TC current process is to also file issues. No comments, abstentions or objections. PR approved, Bob will merge.
+  * Bob merged PR 40, per last meeting's approval.
 
-* Add Support for Composite KEM - Issue 35 
-  * John Gray will pick this up.
+* Add Support for Composite KEM - Issue 35  (John Gray)
+  * 
 
 ## New Business
 * 
