@@ -1,6 +1,6 @@
 # October 22, 2025 Meeting Minutes
 
-##  Meeting commenced 1:02 PM PT
+##  Meeting commenced 4:05 PM EST
 * Roll call taken by Bob R, quorum achieved.
 * took minutes.
 
@@ -56,7 +56,7 @@ In one case, split an issue (half was deferred to 3.3, half was considered edito
   * Some clerical restructuring of the PR is still needed
 
 * Multi-Part Operations for XMSS and HSS - Issue 32 (Darren)
-  * 
+  * Deferred, Darren had to drop at 4:46 EST
 
 * Composite Signatures - Issue 34 (John Gray)
   * IETF is close to approving (progress!)
@@ -72,11 +72,11 @@ In one case, split an issue (half was deferred to 3.3, half was considered edito
   * Will happen after Composite signature
 
 ## New Business
-* 
+* no new business
 
 ## Next Meeting
-* <Name> moved to set next meeting for DATE, 2025. Seconded: <NAME>. No objections, abstentions, or comments. Meeting date set.
-*
+* Simo Sorce moved to set next meeting for November 5, 2025. Seconded: Dieter Bong. No objections, abstentions, or comments. Meeting date set.
+* 
 
 ## Call for Late Arrivals
 * 
@@ -84,8 +84,8 @@ In one case, split an issue (half was deferred to 3.3, half was considered edito
 
 ## Motion to Adjourn
 * Motion: That the meeting be adjourned.
-* Moved: <name>. Seconded: <name>. No objections, abstentions, or comments. Meeting adjourned.
-* Meeting Adjourned 1: PM PT.
+* Moved: Jonathan Schulze-Hewett. Seconded: Mike Markowitz. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned 4:58 PM EST.
 
 ## Quick Links
 * [Main Meeting Minutes Page](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes)
