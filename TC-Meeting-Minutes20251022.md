@@ -48,16 +48,19 @@ In one case, split an issue (half was deferred to 3.3, half was considered edito
 * Items Tracked [3.3 Work Items](https://github.com/orgs/oasis-tcs/projects/14/views/5)
 
 * External mu support - Issue 19 (Hamish)
-  * 
+  * Create a draft (#49)
+  * Discussion about how the public key (hash) is provided to the mechanism
+  * Decided to split pull request in two signing mu vs generating mu
  
 * HASH restructuring - Issue 31 (Dieter)
-  * 
+  * Some clerical restructuring of the PR is still needed
 
 * Multi-Part Operations for XMSS and HSS - Issue 32 (Darren)
   * 
 
 * Composite Signatures - Issue 34 (John Gray)
-  * 
+  * IETF is close to approving (progress!)
+  * In a month from now should have a first proposal, with one option, for PKCS#11  
 
 * KMAC Consideration - Issue 37 (Simo) 
   * 
@@ -66,7 +69,7 @@ In one case, split an issue (half was deferred to 3.3, half was considered edito
   * Bob merged PR 40, per last meeting's approval.
 
 * Add Support for Composite KEM - Issue 35  (John Gray)
-  * 
+  * Will happen after Composite signature
 
 ## New Business
 * 
