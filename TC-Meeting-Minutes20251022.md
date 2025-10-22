@@ -63,7 +63,7 @@ In one case, split an issue (half was deferred to 3.3, half was considered edito
   * In a month from now should have a first proposal, with one option, for PKCS#11  
 
 * KMAC Consideration - Issue 37 (Simo) 
-  * 
+  * Simo explains changes that were done compared to the last meeting
 
 * Control spec file order with an explicit list - Issue/PR 40 (Simo)
   * Bob merged PR 40, per last meeting's approval.
