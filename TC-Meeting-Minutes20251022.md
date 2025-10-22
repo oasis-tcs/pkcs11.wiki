@@ -36,7 +36,9 @@ Some public comments already had GH Issues, others I had to file. If I made a du
 In one case, split an issue (half was deferred to 3.3, half was considered editorial)
   * Still need: Statements of Use from Vendors, please start working with your legal/ PR teams.
 
-  * Headers file published at: [https://groups.oasis-open.org/higherlogic/ws/groups/922ef643-1e10-4d65-a5ea-018dc7d3f0a4/download/73031/latest](https://groups.oasis-open.org/higherlogic/ws/groups/922ef643-1e10-4d65-a5ea-018dc7d3f0a4/download/73031/latest)
+  * Lastest document published at: [https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=73029&wg_id=922ef643-1e10-4d65-a5ea-018dc7d3f0a4](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=73029&wg_id=922ef643-1e10-4d65-a5ea-018dc7d3f0a4)
+  * Headers file published at: [https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=73031&wg_id=922ef643-1e10-4d65-a5ea-018dc7d3f0a4](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=73031&wg_id=922ef643-1e10-4d65-a5ea-018dc7d3f0a4)
+
 
 ## PKCS#11 v3.3
 * Items Tracked [3.3 Work Items](https://github.com/orgs/oasis-tcs/projects/14/views/5)
