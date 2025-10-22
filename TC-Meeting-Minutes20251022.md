@@ -5,7 +5,7 @@
 * took minutes.
 
 ## Attendance
-* Attendance: 
+* Attendance: Mike Markowitz, Dieter Bong, Simo Sorce, Bob Relyea, Richard Kettlewell, Darren Johnson , Deepak Gupta, Hamish Cameron, John Gray, Tony Cox, Scott Marshall, Jonathan Schulze-Hewett
 
 ## Proposed agenda
 * Roll call
@@ -20,11 +20,11 @@
 
 ### Motion to approve Agenda
 * Motion: That the agenda for this meeting be approved.
-* Moved: <name>. Seconded: <name>. No comments, objections, or abstentions. Agenda approved.
+* Moved: Jonathan Schulze-Hewett. Seconded: Simo Sorce. No comments, objections, or abstentions. Agenda approved.
 
 ### Motion to approve Minutes
 * Motion: That the minutes posted for [October 08, 2025](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes20251008) be approved.
-* Moved: <name>. Seconded: <name>. No comments, abstentions or objections. Minutes approved.
+* Moved: Dieter Bong. Seconded: John Gray. No comments, abstentions or objections. Minutes approved.
 
 
 ## PKCS#11 v3.2
