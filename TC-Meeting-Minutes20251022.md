@@ -36,9 +36,9 @@ Some public comments already had GH Issues, others I had to file. If I made a du
 In one case, split an issue (half was deferred to 3.3, half was considered editorial)
   * Still need: Statements of Use from Vendors, please start working with your legal/ PR teams.
 
-  * Simo moves that the TC approve PKCS #11 Specification Version 3.2, Committee Specification Draft 02 Working Draft 01, 22 October 2025  contained in the following URLs as a Committee Specification and further approve that it be submitted for Special Majority Vote.
-    * Lastest document published at: [https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=73029&wg_id=922ef643-1e10-4d65-a5ea-018dc7d3f0a4](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=73029&wg_id=922ef643-1e10-4d65-a5ea-018dc7d3f0a4)
-    * Headers file published at: [https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=73031&wg_id=922ef643-1e10-4d65-a5ea-018dc7d3f0a4](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=73031&wg_id=922ef643-1e10-4d65-a5ea-018dc7d3f0a4)
+* Simo moves (Dieter seconds) that the TC approve PKCS #11 Specification Version 3.2, Committee Specification Draft 02 Working Draft 01, 22 October 2025  contained in the following URLs as a Committee Specification and further approve that it be submitted for Special Majority Vote.
+  * Lastest document published at: [https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=73029&wg_id=922ef643-1e10-4d65-a5ea-018dc7d3f0a4](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=73029&wg_id=922ef643-1e10-4d65-a5ea-018dc7d3f0a4)
+  * Headers file published at: [https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=73031&wg_id=922ef643-1e10-4d65-a5ea-018dc7d3f0a4](https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=73031&wg_id=922ef643-1e10-4d65-a5ea-018dc7d3f0a4)
 
 
 ## PKCS#11 v3.3
