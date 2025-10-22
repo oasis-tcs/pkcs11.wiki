@@ -29,8 +29,11 @@
 
 ## PKCS#11 v3.2
 * Items tracked in [3.2 Work Items](https://github.com/oasis-tcs/pkcs11/wiki/3.2WorkItems). [New project board](https://github.com/orgs/oasis-tcs/projects/14/views/4}
-* Public Comment Log ()
+* Public Comment Log (Valerie/Bob/Dieter)
   * Valerie unable to attend today, but shares this status: I moved carry-over items from 3.2 Project Board to 3.3 Project board, emailed the comment log to our Comment List and emailed TC Admin regarding next steps. Emailed Bob & Dieter re: Pending minor editorial updates & header file change (Issues: [24](https://github.com/oasis-tcs/pkcs11/issues/24), [29](https://github.com/oasis-tcs/pkcs11/issues/29) and [42](https://github.com/oasis-tcs/pkcs11/issues/42)), then we need a new zip file 
+    * Valerie's further update: I filed GH Issues for Public Comments raised during our review and for "deferred work items" from [github.com/oasis-tcs/pkcs11/wiki/...](https://github.com/oasis-tcs/pkcs11/wiki/3.3WorkItems#work-items-deferred-from-pkcs11-32) 
+Some public comments already had GH Issues, others I had to file. If I made a duplicate, please feel free to close as such
+In one case, split an issue (half was deferred to 3.3, half was considered editorial)
   * Still need: Statements of Use from Vendors, please start working with your legal/ PR teams.
 
 
