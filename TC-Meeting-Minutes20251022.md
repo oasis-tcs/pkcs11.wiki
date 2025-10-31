@@ -2,7 +2,7 @@
 
 ##  Meeting commenced 4:05 PM EST
 * Roll call taken by Bob R, quorum achieved.
-* took minutes.
+* Simo took minutes.
 
 ## Attendance
 * Attendance: Mike Markowitz, Dieter Bong, Simo Sorce, Bob Relyea, Richard Kettlewell, Darren Johnson , Deepak Gupta, Hamish Cameron, John Gray, Tony Cox, Scott Marshall, Jonathan Schulze-Hewett
