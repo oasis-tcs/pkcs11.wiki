@@ -1,80 +1,53 @@
 # November 19, 2025 Meeting Minutes
 
-##  Meeting commenced 4:0 PM EST
+##  Meeting commenced 4:00 PM EST
 * Roll call taken by Bob R, quorum achieved.
-* <name> took minutes.
+* John Gray took minutes.
 
 ## Attendance
-* Attendance: 
-  * 
+  * Tim Hudson, Rob Relyea, John Gray, Mike Markovitz, Darren Johnson, Deepak Gupta, Hamish Cameron, Richard Kettlewell, Scott Marshall, simo, Tony Cox, 
 
-## Proposed agenda
-* Roll call
 * Review / approval of the agenda
+  - Hamish Moved, Michael 2nd.  Approved.
 * Approve Minutes (November 5, 2025)
+  - Hamish Moved, John Second.  Approved.
 * PKCS#11 v3.2 - Statements of Use
+  - Ballot passed without issue.  So far two statement of works.  Need one more.  
+  - Question on whether it is a legal statement.  In past some people have had their legal look at it.
+  - Question of where the 2 came from:  Answer:  One is from Jonathon and one from outside the TC.  
+  - Hamish has one that is currently with legal team.  
+  - Tim Hudson says Cryptsoft can make a statement of use if needed.
 * PKCS#11 v3.3
-* (time pending) Classification GH Issues with no milestone.
+  - External Mu
+    - Simo helped get it into shape.  No change on the second part of generate Mu.  PR comment from an external person to be addressed.  
+    - Some people want to model it as a Digest algorithm.  
+  - Hash Restructuring
+    - This is mostly editorial restructuring, but there were a few things added.
+    - No objections to merge it in.  
+    - Simo will Merge it
+  - Composite Signatures
+    - John started work, but not ready to show anything.
+    - At IETF Composite Signatures received official Object ID's.  
+    - https://www.iana.org/assignments/smi-numbers/smi-numbers.xhtml#smi-numbers-1.3.6.1.5.5.7.6
+  - KMAC 
+    - There is a Pull request for Proposing a KMAC Mechanism
+    - Will wait to Merge as it conflicts with the Hash restructuring 
+    - Discussion on the name XoHash vs XofHash 
+    - Discussion of proposing C_DigestXofInit C_DigestXofUpdate C_DigestXofExtract C_DigestXofFinal
+    - Action:  Document to be update with the updated names, and everyone to look at the text.  Will vote on this next week.
+
+* Classification GH Issues with no milestone.
+  - A separate group will look at the items that should be closed.   Tim, Bob and Valerie    
+  - Action:  Valerie to set up meeting to go through the list.  
+
 * New Business
+  - Issues when trying to use CKM_PUB_KEY_FROM_PRIV_KEY (Issues #56 and #57).
+  - Discussed at the meeting, and its ready for review.
+    
 * Next Meeting
+  - December 3rd.  Motion Jonathon, Michael 2nds.  Approved.
+
 * Call for late arrivals
+  - Valerie, Jonathon 
 * Adjourn
-
-### Motion to approve Agenda
-* Motion: That the agenda for this meeting be approved.
-* Moved: <name> Seconded: <name> No comments, objections, or abstentions. Agenda approved.
-
-### Motion to approve Minutes
-* Motion: That the minutes posted for [November 5, 2025](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes20251105) be approved.
-* Moved: <name> . Seconded: <name>  No comments, abstentions or objections. Minutes approved.
-
-
-## PKCS#11 v3.2
-* Items tracked in [3.2 Work Items](https://github.com/oasis-tcs/pkcs11/wiki/3.2WorkItems). [New project board](https://github.com/orgs/oasis-tcs/projects/14/views/4}
-* Statements of Use - who can commit to creating one?
-
-
-## PKCS#11 v3.3
-* Items Tracked [3.3 Work Items](https://github.com/orgs/oasis-tcs/projects/14/views/5)
-
-* External mu support - Issue 19 (Hamish)
-  * Merged in prior meeting. Will be removed from future agendas.
-
-* External ML-DSA mu calculating/generation - Issue 49 (Hamish)
-  * 
- 
-* HASH restructuring - Issue 31 (Dieter)
-  * 
-
-* Multi-Part Operations for XMSS and HSS - Issue 32 (Darren)
-  * 
-
-* Composite Signatures - Issue 34 (John Gray)
-  * 
-
-* KMAC Consideration - Issue 37 (Simo) 
-  * 
-
-## (time pending) Classification GH Issues with no milestone.
-* Items tracked on the [Needs Classification](https://github.com/orgs/oasis-tcs/projects/14/views/6). May need v 3.3 or 3.4 milestone added, may need to be closed as fixed or will not fix.  Do as many as time allows.
- * 
-
-
-## New Business
-* None
-
-## Next Meeting
-* <name> moved to set next meeting for <date> 2025. Seconded: <name>. No objections, abstentions, or comments. Meeting date set.
-
-## Call for Late Arrivals
-*
-
-
-## Motion to Adjourn
-* Motion: That the meeting be adjourned.
-* Moved: <name>. Seconded: <name>. No objections, abstentions, or comments. Meeting adjourned.
-* Meeting Adjourned 5:04 PM EST.
-
-## Quick Links
-* [Main Meeting Minutes Page](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes)
-* [Main PKCS11 Wiki Page](https://github.com/oasis-tcs/pkcs11/wiki)
+  - Motion to Adjorn. Moved by Simo, Jonathon 2nd.  Approved.   
