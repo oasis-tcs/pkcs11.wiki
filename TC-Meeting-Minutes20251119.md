@@ -42,34 +42,36 @@
     - Some people want to model it as a Digest algorithm.  
   * External ML-DSA mu calculating/generation - Issue 49 (Hamish)
     * No notes
-
   - Hash restructuring - Issue 31 (Dieter)
     - This is mostly editorial restructuring, but there were a few things added.
     - No objections to merge it in.  
     - Simo will Merge it
-  - Composite Signatures
+  * Multi-Part Operations for XMSS and HSS - Issue 32 (Darren)
+    * No notes (deferred?) 
+  - Composite Signatures  - Issue 34 (John Gray)
     - John started work, but not ready to show anything.
     - At IETF Composite Signatures received official Object ID's.  
     - https://www.iana.org/assignments/smi-numbers/smi-numbers.xhtml#smi-numbers-1.3.6.1.5.5.7.6
-  - KMAC 
+  - KMAC  - Issue 37 (Simo)
     - There is a Pull request for Proposing a KMAC Mechanism
     - Will wait to Merge as it conflicts with the Hash restructuring 
     - Discussion on the name XoHash vs XofHash 
     - Discussion of proposing C_DigestXofInit C_DigestXofUpdate C_DigestXofExtract C_DigestXofFinal
     - Action:  Document to be update with the updated names, and everyone to look at the text.  Will vote on this next week.
 
-* Classification GH Issues with no milestone.
+## (time pending) Classification GH Issues with no milestone.
+* Items tracked on the [Needs Classification](https://github.com/orgs/oasis-tcs/projects/14/views/6). May need v 3.3 or 3.4 milestone added, may need to be closed as fixed or will not fix.  Do as many as time allows.
   - A separate group will look at the items that should be closed.   Tim, Bob and Valerie    
   - Action:  Valerie to set up meeting to go through the list.  
 
-* New Business
+## New Business
   - Issues when trying to use CKM_PUB_KEY_FROM_PRIV_KEY (Issues #56 and #57).
   - Discussed at the meeting, and its ready for review.
     
-* Next Meeting
-  - December 3rd.  Motion Jonathon, Michael 2nds.  Approved.
+## Next Meeting
+  - December 3rd.  Motion Jonathon, Michael 2nds. No objections, abstentions, or comments. Approved.
 
 * Call for late arrivals
   - Valerie, Jonathon 
 * Adjourn
-  - Motion to Adjorn. Moved by Simo, Jonathon 2nd.  Approved.   
+  - Motion to Adjorn. Moved by Simo, Jonathon 2nd. No objections, abstentions, or comments. Approved.   
