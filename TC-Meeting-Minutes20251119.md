@@ -5,7 +5,7 @@
 * John Gray took minutes.
 
 ## Attendance
-  * Tim Hudson, Rob Relyea, John Gray, Mike Markovitz, Darren Johnson, Deepak Gupta, Hamish Cameron, Richard Kettlewell, Scott Marshall, simo, Tony Cox, Valerie Fenwick, Jonathan Schulze-Hewett
+  * Tim Hudson, Rob Relyea, John Gray, Mike Markovitz, Darren Johnson, Deepak Gupta, Hamish Cameron, Richard Kettlewell, Scott Marshall, Simo Sorce, Tony Cox, Valerie Fenwick, Jonathan Schulze-Hewett
 
 ## Proposed agenda
 * Roll call
