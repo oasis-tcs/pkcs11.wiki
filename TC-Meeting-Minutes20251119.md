@@ -5,12 +5,12 @@
 * John Gray took minutes.
 
 ## Attendance
-  * Tim Hudson, Rob Relyea, John Gray, Mike Markovitz, Darren Johnson, Deepak Gupta, Hamish Cameron, Richard Kettlewell, Scott Marshall, simo, Tony Cox, 
+  * Tim Hudson, Rob Relyea, John Gray, Mike Markovitz, Darren Johnson, Deepak Gupta, Hamish Cameron, Richard Kettlewell, Scott Marshall, simo, Tony Cox, Valerie Fenwick, Jonathan Schulze-Hewett
 
 * Review / approval of the agenda
-  - Hamish Moved, Michael 2nd.  Approved.
-* Approve Minutes (November 5, 2025)
-  - Hamish Moved, John Second.  Approved.
+  - Hamish Moved, Michael 2nd.  No comments, objections, or abstentions. Agenda approved. 
+* That the minutes posted for [November 5, 2025](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes20251105) be approved.
+  - Hamish Moved, John Second.  Approved. No comments, abstentions or objections. Minutes approved.
 * PKCS#11 v3.2 - Statements of Use
   - Ballot passed without issue.  So far two statement of works.  Need one more.  
   - Question on whether it is a legal statement.  In past some people have had their legal look at it.
