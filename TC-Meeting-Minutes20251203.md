@@ -22,16 +22,22 @@
 
 ### Motion to approve Agenda
 * Motion: That the agenda for this meeting be approved.
-* Moved: <name> Seconded: <name> No comments, objections, or abstentions. Agenda approved.
+* Moved: Dieter. Seconded: Jonathan. No comments, objections, or abstentions. Agenda approved.
 
 ### Motion to approve Minutes
 * Motion: That the minutes posted for [November 19, 2025](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes20251119) be approved.
-* Moved: <name> . Seconded: <name>  No comments, abstentions or objections. Minutes approved.
+* Moved: Hamish. Seconded: John.  Comments: Hamish clarified minutes are accurate regarding Issue 19, Valerie was late and unsure. No abstentions or objections. Minutes approved.
 
 
 ## PKCS#11 v3.2
 * Items tracked in [3.2 Work Items](https://github.com/orgs/oasis-tcs/projects/14/views/4)
 * Statements of Use: Motion to approve
+Simo moves the TC approve and accept the Statements of Use for PKCS #11 Version 3.2 CSD01 and PKCS #11 Profiles Version 3.2 CSD01 approved on 14 November 2025, received and posted to the OASIS Project mailing list on behalf of 
+ISC https://groups.oasis-open.org/discussion/draft-minutes-a-question-motions#bm0c92c4fe-c69c-4e45-96b5-83dffa9b9dbe
+KeyFactor https://groups.oasis-open.org/discussion/statement-of-use-from-keyfactor
+Entrust https://groups.oasis-open.org/discussion/entrust-statement-of-use-for-32-uploaded-1
+Utimaco https://groups.oasis-open.org/discussion/utimaco-statement-of-use-for-pkcs11-v32
+Michael seconds. No comments, objections, or abstentions. Approved all four statements of use.
 
 
 ## PKCS#11 v3.3
