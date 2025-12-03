@@ -64,7 +64,7 @@
   * 
 
 * Multi-Part Operations for XMSS and HSS - Issue 32 (Darren)
-  * 
+  * No update.
 
 * Composite Signatures - Issue 34 (John Gray)
   * Work on composite KEM pending on Composite Signatures.  John has gotten started on Composite Signatures.
@@ -78,11 +78,16 @@
   * TC is appreciative of this topic coming early.
 
 * KMAC Consideration - Issue 37 (Simo) 
-  * 
+  * There is a PR (#38). Simo made changes suggested in prior meeting.  Simo has some more work todo to review in January.
+
+* Issue 39 (Dieter)
+  * Simo updated some formatting, and updated the PR.  TC agrees with merging the pull request, it is editorial. Merged.
 
 ## (time permitting) Classification non-prioritized issues for 3.3
 * Items tracked on the 3.3 board that do not, yet, have priority or assignee - any we want to start working on?
- * 
+ * Moved to low priority: Issue 19 (Valerie), Issue (Bob)
+ * TC members, please take a look - everyone pick one up by our next meeting. Dieter is going to take Issue 41.   
+ * Issue 38 should go to Simo, have a priority added.  Same for Issue 56 and 57 (PR for 56). There was one comment from Dieter on CKA_DESTROYABLE.  Simo is not changing values from 3.2. It may  be wrong, maybe it should be true - that would be a change in guidance. 
 
 
 ## New Business
