@@ -1,0 +1,81 @@
+# December 3, 2025 Meeting Minutes
+
+##  Meeting commenced 1:0 PM PT
+* Roll call taken by Bob R, quorum achieved.
+* Valerie F. took minutes.
+
+## Attendance
+* Attendance: 
+  * 
+
+## Proposed agenda
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (November 19, 2025)
+* PKCS#11 v3.2 - Statements of Use
+* PKCS#11 v3.3
+* (time pending/motivated TC member) Review non-prioritized issues
+* New Business
+* Next Meeting
+* Call for late arrivals
+* Adjourn
+
+### Motion to approve Agenda
+* Motion: That the agenda for this meeting be approved.
+* Moved: <name> Seconded: <name> No comments, objections, or abstentions. Agenda approved.
+
+### Motion to approve Minutes
+* Motion: That the minutes posted for [November 19, 2025](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes20251119) be approved.
+* Moved: <name> . Seconded: <name>  No comments, abstentions or objections. Minutes approved.
+
+
+## PKCS#11 v3.2
+* Items tracked in [3.2 Work Items](https://github.com/orgs/oasis-tcs/projects/14/views/4)
+* Statements of Use: Motion to approve
+
+
+## PKCS#11 v3.3
+* Items Tracked [3.3 Work Items](https://github.com/orgs/oasis-tcs/projects/14/views/5)
+
+* Update on subcommittee action
+  * Please see Valerie's email: https://groups.oasis-open.org/discussion/notes-on-disposition-for-unclassified-issues
+  * 
+
+* External ML-DSA mu calculating/generation - Issue 49 (Hamish)
+  * 
+
+* HASH restructuring - Issue 31 (Dieter)
+  * 
+
+* Multi-Part Operations for XMSS and HSS - Issue 32 (Darren)
+  * 
+
+* Composite Signatures - Issue 34 (John Gray)
+  * 
+
+* KMAC Consideration - Issue 37 (Simo) 
+  * 
+
+## (time permitting) Classification non-prioritized issues for 3.3
+* Items tracked on the 3.3 board that do not, yet, have priority or assignee - any we want to start working on?
+ * 
+
+
+## New Business
+* None
+
+## Next Meeting
+* <name> moved to set next meeting for <date> 2026. Seconded: <name>. No objections, abstentions, or comments. Meeting date set.
+
+## Call for Late Arrivals
+*
+
+
+## Motion to Adjourn
+* Motion: That the meeting be adjourned.
+* Moved: <name>. Seconded: <name>. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned 
+
+## Quick Links
+* [Main Meeting Minutes Page](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes)
+* [Main PKCS11 Wiki Page](https://github.com/oasis-tcs/pkcs11/wiki)
