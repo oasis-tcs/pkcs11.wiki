@@ -21,19 +21,29 @@
 
 ### Motion to approve Agenda
   - Hamish Moved, Michael 2nd.  No comments, objections, or abstentions. Agenda approved. 
+
+### Motion to approve Minutes
 * That the minutes posted for [November 5, 2025](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes20251105) be approved.
   - Hamish Moved, John Second.  Approved. No comments, abstentions or objections. Minutes approved.
+
+## PKCS#11 v3.2
+* Items tracked in [3.2 Work Items](https://github.com/orgs/oasis-tcs/projects/14/views/4)
 * PKCS#11 v3.2 - Statements of Use
   - Ballot passed without issue.  So far two statement of works.  Need one more.  
   - Question on whether it is a legal statement.  In past some people have had their legal look at it.
   - Question of where the 2 came from:  Answer:  One is from Jonathon and one from outside the TC.  
   - Hamish has one that is currently with legal team.  
   - Tim Hudson says Cryptsoft can make a statement of use if needed.
-* PKCS#11 v3.3
-  - External Mu
+
+## PKCS#11 v3.3
+* Items Tracked [3.3 Work Items](https://github.com/orgs/oasis-tcs/projects/14/views/5)
+  - External Mu Support - Issue 19 (Hamish)
     - Simo helped get it into shape.  No change on the second part of generate Mu.  PR comment from an external person to be addressed.  
     - Some people want to model it as a Digest algorithm.  
-  - Hash Restructuring
+  * External ML-DSA mu calculating/generation - Issue 49 (Hamish)
+    * No notes
+
+  - Hash restructuring - Issue 31 (Dieter)
     - This is mostly editorial restructuring, but there were a few things added.
     - No objections to merge it in.  
     - Simo will Merge it
