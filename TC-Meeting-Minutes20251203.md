@@ -47,14 +47,14 @@
   * Please see Valerie's email: https://groups.oasis-open.org/discussion/notes-on-disposition-for-unclassified-issues
   * Bob briefed TC on items closed. No concerns raised.  If any future concerns come up, let us know.
 
-* Issue 19 (Hamish)
+* PKCS#11 mechanism with hash value 𝜇 for calculating an ML-DSA signature - Issue 19 (Hamish)
   * First half was completed November 5.  Some more discussion last time and today (PR 59).  We agreed not to do pre-hash values. really focusing on the gen params (CK_Mu_GEN_PARAMS).  If you know the size, it can be a byte array. TR and ctx should be CK_BYTE_PTR.  Hamish will make the updates from today and hopefully we can merge in January.
   * Do we need C_DigestFinal? C_DigestUpdate won't give you output. (note typo: C_Digestupdate should be C_DigestUpdate, unless the line is removed)
 
-* Issue 28 (Dieter)
+* Public Comment - Falko Strenzke - ML-DSA comment - Issue 28 (Dieter)
   * No Update
 
-* Issue 58 (Hamish)
+* CKM_ML_DSA_EXTERNAL_MU value needs to be defined - Issue 58 (Hamish)
   * Pending Bob.
 
 
@@ -78,7 +78,7 @@
 * KMAC Consideration - Issue 37 (Simo) 
   * There is a PR (#38). Simo made changes suggested in prior meeting.  Simo has some more work todo to review in January.
 
-* Issue 39 (Dieter)
+* Restructuring of hash and HMAC mechanisms - Issue 39 (Dieter)
   * Simo updated some formatting, and updated the PR.  TC agrees with merging the pull request, it is editorial. Merged.
 
 ## (time permitting) Classification non-prioritized issues for 3.3
