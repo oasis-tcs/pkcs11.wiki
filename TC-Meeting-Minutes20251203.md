@@ -45,7 +45,16 @@ Michael seconds. No comments, objections, or abstentions. Approved all four stat
 
 * Update on subcommittee action
   * Please see Valerie's email: https://groups.oasis-open.org/discussion/notes-on-disposition-for-unclassified-issues
-  * 
+  * Bob briefed TC on items closed.
+
+* Issue 19 (Hamish)
+  * First half was completed November 5.  
+
+* Issue 28 (Dieter)
+  * No Update
+
+* Issue 58 (Hamish)
+  * Pending Bob.
 
 * External ML-DSA mu calculating/generation - Issue 49 (Hamish)
   * 
@@ -57,7 +66,13 @@ Michael seconds. No comments, objections, or abstentions. Approved all four stat
   * 
 
 * Composite Signatures - Issue 34 (John Gray)
-  * 
+  * Work on composite KEM pending on Composite Signatures.  John has gotten started on Composite Signatures.
+  * John walked us through the proposed mechanisms, slotting into existing signature documentation. 
+  * Bob wonders do we need all the separate mechanisms, and drive it from the parameter set? John noted that might work, worth considering.
+    * Maybe a byte array, there are up to 18 combinations.  Would we need 18 key types? 
+    * Or generate your key, set your params.  John will update the proposal, to reduce the new number of mechanisms.
+    * Blobs usually point to PKCS#8,  Thinking about wrap/unwrap may help us design this correctly.  Bob likes the idea of parameter sets.
+  * John shared in IETF 6 years ago, things were too generic (according to committee). Object IDs (18 official object ID registrations now) were the path IETF went with.   Could be more generic in P11, but having some correlation with IETF Object IDs may make it easier to adopt.
 
 * KMAC Consideration - Issue 37 (Simo) 
   * 
