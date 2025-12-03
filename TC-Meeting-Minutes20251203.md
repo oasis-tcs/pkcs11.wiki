@@ -1,6 +1,6 @@
 # December 3, 2025 Meeting Minutes
 
-##  Meeting commenced 1:0 PM PT
+##  Meeting commenced 1:02 PM PT
 * Roll call taken by Bob R, quorum achieved.
 * Valerie F. took minutes.
 
@@ -57,11 +57,11 @@
 * Issue 58 (Hamish)
   * Pending Bob.
 
-* External ML-DSA mu calculating/generation - Issue 49 (Hamish)
-  * 
+* External ML-DSA mu calculating/generation - Issue 59 (Hamish)
+  * This is pull request for Issue 19.
 
 * HASH restructuring - Issue 31 (Dieter)
-  * 
+  * Merged
 
 * Multi-Part Operations for XMSS and HSS - Issue 32 (Darren)
   * No update.
@@ -87,23 +87,23 @@
 * Items tracked on the 3.3 board that do not, yet, have priority or assignee - any we want to start working on?
  * Moved to low priority: Issue 19 (Valerie), Issue (Bob)
  * TC members, please take a look - everyone pick one up by our next meeting. Dieter is going to take Issue 41.   
- * Issue 38 should go to Simo, have a priority added.  Same for Issue 56 and 57 (PR for 56). There was one comment from Dieter on CKA_DESTROYABLE.  Simo is not changing values from 3.2. It may  be wrong, maybe it should be true - that would be a change in guidance. 
+ * Issue 38 should go to Simo, have a priority added.  Same for Issue 56 and 57 (PR for 56). There was one comment from Dieter on CKA_DESTROYABLE.  Simo is not changing values from 3.2. It may  be wrong, maybe it should be true - that would be a change in guidance.  Mostly editorial, but also added an explanation. Simo will make small changes. 
 
 
 ## New Business
 * None
 
 ## Next Meeting
-* <name> moved to set next meeting for <date> 2026. Seconded: <name>. No objections, abstentions, or comments. Meeting date set.
+* Hamish moved to set next meeting for **January 14, 2026**. Seconded: John. No objections, abstentions, or comments. Meeting date set.
 
 ## Call for Late Arrivals
-*
+* none
 
 
 ## Motion to Adjourn
 * Motion: That the meeting be adjourned.
-* Moved: <name>. Seconded: <name>. No objections, abstentions, or comments. Meeting adjourned.
-* Meeting Adjourned 
+* Moved: Simo. Seconded: John. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned 1:56PM PT.
 
 ## Quick Links
 * [Main Meeting Minutes Page](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes)
