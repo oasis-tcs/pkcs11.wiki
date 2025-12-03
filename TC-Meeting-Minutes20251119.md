@@ -19,10 +19,10 @@
 * Call for late arrivals
 * Adjourn
 
-### Motion to approve Agenda
+## Motion to approve Agenda
   - Hamish Moved, Michael 2nd.  No comments, objections, or abstentions. Agenda approved. 
 
-### Motion to approve Minutes
+## Motion to approve Minutes
 * That the minutes posted for [November 5, 2025](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes20251105) be approved.
   - Hamish Moved, John Second.  Approved. No comments, abstentions or objections. Minutes approved.
 
