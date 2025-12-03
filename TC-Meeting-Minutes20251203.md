@@ -6,7 +6,7 @@
 
 ## Attendance
 * Attendance: 
-  * 
+  * Dieter Bong, Hamish Cameron, Valerie Fenwick, John Gray, Deepak Kumar Gupta, Richard Kettlewell, Michael Markowitz, Scott Marshall, Bob Relyea, Jonathan Schulze-Hewett, Simo Sorce.
 
 ## Proposed agenda
 * Roll call
@@ -48,7 +48,7 @@
   * Bob briefed TC on items closed. No concerns raised.  If any future concerns come up, let us know.
 
 * Issue 19 (Hamish)
-  * First half was completed November 5.  Some more discussion last time and today.  We agreed not to do pre-hash values. really focusing on the gen params (CK_Mu_GEN_PARAMS).  If you know the size, it can be a byte array. TR and ctx should be CK_BYTE_PTR.  Hamish will make the updates from today and hopefully we can merge in January.
+  * First half was completed November 5.  Some more discussion last time and today (PR 59).  We agreed not to do pre-hash values. really focusing on the gen params (CK_Mu_GEN_PARAMS).  If you know the size, it can be a byte array. TR and ctx should be CK_BYTE_PTR.  Hamish will make the updates from today and hopefully we can merge in January.
   * Do we need C_DigestFinal? C_DigestUpdate won't give you output. (note typo: C_Digestupdate should be C_DigestUpdate, unless the line is removed)
 
 * Issue 28 (Dieter)
@@ -57,8 +57,6 @@
 * Issue 58 (Hamish)
   * Pending Bob.
 
-* External ML-DSA mu calculating/generation - Issue 59 (Hamish)
-  * This is pull request for Issue 19.
 
 * HASH restructuring - Issue 31 (Dieter)
   * Merged
