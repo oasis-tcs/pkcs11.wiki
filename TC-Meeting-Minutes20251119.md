@@ -7,7 +7,19 @@
 ## Attendance
   * Tim Hudson, Rob Relyea, John Gray, Mike Markovitz, Darren Johnson, Deepak Gupta, Hamish Cameron, Richard Kettlewell, Scott Marshall, simo, Tony Cox, Valerie Fenwick, Jonathan Schulze-Hewett
 
+## Proposed agenda
+* Roll call
 * Review / approval of the agenda
+* Approve Minutes (November 5, 2025)
+* PKCS#11 v3.2 - Statements of Use
+* PKCS#11 v3.3
+* (time pending) Classification GH Issues with no milestone.
+* New Business
+* Next Meeting
+* Call for late arrivals
+* Adjourn
+
+### Motion to approve Agenda
   - Hamish Moved, Michael 2nd.  No comments, objections, or abstentions. Agenda approved. 
 * That the minutes posted for [November 5, 2025](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes20251105) be approved.
   - Hamish Moved, John Second.  Approved. No comments, abstentions or objections. Minutes approved.
