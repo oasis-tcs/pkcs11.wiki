@@ -32,12 +32,12 @@
 ## PKCS#11 v3.2
 * Items tracked in [3.2 Work Items](https://github.com/orgs/oasis-tcs/projects/14/views/4)
 * Statements of Use: Motion to approve
-Simo moves the TC approve and accept the Statements of Use for PKCS #11 Version 3.2 CSD01 and PKCS #11 Profiles Version 3.2 CSD01 approved on 14 November 2025, received and posted to the OASIS Project mailing list on behalf of 
-ISC https://groups.oasis-open.org/discussion/draft-minutes-a-question-motions#bm0c92c4fe-c69c-4e45-96b5-83dffa9b9dbe
-KeyFactor https://groups.oasis-open.org/discussion/statement-of-use-from-keyfactor
-Entrust https://groups.oasis-open.org/discussion/entrust-statement-of-use-for-32-uploaded-1
-Utimaco https://groups.oasis-open.org/discussion/utimaco-statement-of-use-for-pkcs11-v32
-Michael seconds. No comments, objections, or abstentions. Approved all four statements of use.
+  * Simo moves the TC approve and accept the Statements of Use for PKCS #11 Version 3.2 CSD01 and PKCS #11 Profiles Version 3.2 CSD01 approved on 14 November 2025, received and posted to the OASIS Project mailing list on behalf of 
+    * ISC https://groups.oasis-open.org/discussion/draft-minutes-a-question-motions#bm0c92c4fe-c69c-4e45-96b5-83dffa9b9dbe
+    * KeyFactor https://groups.oasis-open.org/discussion/statement-of-use-from-keyfactor
+    * Entrust https://groups.oasis-open.org/discussion/entrust-statement-of-use-for-32-uploaded-1
+    * Utimaco https://groups.oasis-open.org/discussion/utimaco-statement-of-use-for-pkcs11-v32
+  * Michael seconds. No comments, objections, or abstentions. Approved all four statements of use.
 
 
 ## PKCS#11 v3.3
@@ -45,10 +45,11 @@ Michael seconds. No comments, objections, or abstentions. Approved all four stat
 
 * Update on subcommittee action
   * Please see Valerie's email: https://groups.oasis-open.org/discussion/notes-on-disposition-for-unclassified-issues
-  * Bob briefed TC on items closed.
+  * Bob briefed TC on items closed. No concerns raised.  If any future concerns come up, let us know.
 
 * Issue 19 (Hamish)
-  * First half was completed November 5.  
+  * First half was completed November 5.  Some more discussion last time and today.  We agreed not to do pre-hash values. really focusing on the gen params (CK_Mu_GEN_PARAMS).  If you know the size, it can be a byte array. TR and ctx should be CK_BYTE_PTR.  Hamish will make the updates from today and hopefully we can merge in January.
+  * Do we need C_DigestFinal? C_DigestUpdate won't give you output. (note typo: C_Digestupdate should be C_DigestUpdate, unless the line is removed)
 
 * Issue 28 (Dieter)
   * No Update
@@ -72,7 +73,9 @@ Michael seconds. No comments, objections, or abstentions. Approved all four stat
     * Maybe a byte array, there are up to 18 combinations.  Would we need 18 key types? 
     * Or generate your key, set your params.  John will update the proposal, to reduce the new number of mechanisms.
     * Blobs usually point to PKCS#8,  Thinking about wrap/unwrap may help us design this correctly.  Bob likes the idea of parameter sets.
-  * John shared in IETF 6 years ago, things were too generic (according to committee). Object IDs (18 official object ID registrations now) were the path IETF went with.   Could be more generic in P11, but having some correlation with IETF Object IDs may make it easier to adopt.
+  * John shared in IETF 6 years ago, things were too generic (according to committee). Object IDs (18 official object ID registrations now) were the path IETF went with.   Could be more generic in P11, but having some correlation with IETF Object IDs may make it easier to adopt.  We will have parameter sets going forward, should consider this. 
+    * IETF has a key size table, but PK11 only has the concept of MIN and MAX. Would not be able to tell the difference if you supported the smallest key size, but not second smallest. 
+  * TC is appreciative of this topic coming early.
 
 * KMAC Consideration - Issue 37 (Simo) 
   * 
