@@ -71,7 +71,12 @@
 ## Next Meeting
   - December 3rd.  Motion Jonathon, Michael 2nds. No objections, abstentions, or comments. Approved.
 
-* Call for late arrivals
+## Call for Late Arrivals
   - Valerie, Jonathon 
-* Adjourn
+
+## Motion to Adjourn
   - Motion to Adjorn. Moved by Simo, Jonathon 2nd. No objections, abstentions, or comments. Approved.   
+
+## Quick Links
+* [Main Meeting Minutes Page](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes)
+* [Main PKCS11 Wiki Page](https://github.com/oasis-tcs/pkcs11/wiki)
