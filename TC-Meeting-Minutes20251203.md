@@ -83,7 +83,7 @@
 
 ## (time permitting) Classification non-prioritized issues for 3.3
 * Items tracked on the 3.3 board that do not, yet, have priority or assignee - any we want to start working on?
- * Moved to low priority: Issue 19 (Valerie), Issue (Bob)
+ * Moved to low priority: Issue 9 (Valerie), Issue 50 (Bob)
  * TC members, please take a look - everyone pick one up by our next meeting. Dieter is going to take Issue 41.   
  * Issue 38 should go to Simo, have a priority added.  Same for Issue 56 and 57 (PR for 56). There was one comment from Dieter on CKA_DESTROYABLE.  Simo is not changing values from 3.2. It may  be wrong, maybe it should be true - that would be a change in guidance.  Mostly editorial, but also added an explanation. Simo will make small changes. 
 
