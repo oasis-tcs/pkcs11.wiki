@@ -12,6 +12,7 @@
 * Roll call
 * Review / approval of the agenda
 * Approve Minutes (December 3, 2025)
+* PKCS#11 v3.2
 * PKCS#11 v3.3
 * (time pending/motivated TC member) Review non-prioritized issues
 * New Business
