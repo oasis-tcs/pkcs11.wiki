@@ -55,17 +55,26 @@
   * John took comments from last meeting, incorporated into a word document (not, yet, in markdown).  Walked us through his changes, simplified the number of parameters. Made it more similar to ML-DSA.   There is a new version (14) at IETF, updated references. Bob recommended looking at other external standards we reference.
   * Specific to ML DSA? Not currently generic, going through standardization in IETF. For others, like Falcon, would need to define a different parameter set.   Maybe we could future proof it, to make it easier to add parameters.  Or will these be completely different family?  Possibly. But then the name of the mechanism would change.   Could we have a generic one? Many debates in IETF on having a generic mechanism, starting back in 2019.  PKCS#11 is a bit different, as we can limit the allowed parameters.  
   * Consider changing the name to CKM_COMPSIG_KEY_PAIR, etc. MLDSA would still be in the parameter. New ones would be new parameter types. 
-  * Bob shared that mechanism parameters are something we have started using more broadly, we may need to add a method to query supported parameters. (Valerie to file a new ticket to track this work)
+  * Bob shared that mechanism parameters are something we have started using more broadly, we may need to add a method to query supported parameters. (Simo to file a new ticket to track this work)
   * Each token will likely only support a subset of parameter set. 
   * What about longer term plans for composite KEM? would need to be separate, nobody supports mixed use of keys. We are moving away from keys that can do both (direction from NIST expected).
   * next steps - get into markdown for folks to review. 
 
 * KMAC Consideration - Issue 37 (Simo) 
   * We reviewed last meeting, there were a few missing function renames.  Immediately fixed after last meeting. 
-  * 
+  * Simo moves to merge PR 38. Jonathan seconds. No objections, 
+  * Valerie merged.
 
 * Restructuring of hash and HMAC mechanisms - Issue 39 (Dieter)
-  * 
+  * Already merged. 
+
+* Issue 28 / PR 63 (Dieter)
+  * Dieter just noticed a small mistake while we reviewed.  Will bring to next meeting.
+
+* Issue 22 / PR 66 (Dieter)
+  * Dieter made a change to match the comment, but is this the correct way forward? 
+  * KEM is a type of key agreement that is pretty generic. Kyber is a key agreement. A key agreement algorithm, used as an encipherment, turned into a KEM.  Bob says this feels more like key agreement than encipherment, really neither of the two. Simo - would we need to ask LAMPS to change this to avoid the conflict? 
+  
 
 ## (time permitting) Classification non-prioritized issues for 3.3
 * 
