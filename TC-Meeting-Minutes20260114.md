@@ -1,7 +1,7 @@
 # January 14, 2026 Meeting Minutes
 
-##  Meeting commenced 1:0 PM PT
-* Roll call taken by Bob R, quorum achieved.
+##  Meeting commenced 1:02 PM PT
+* Roll call taken by Valerie F, quorum achieved.
 * Valerie F. took minutes.
 
 ## Attendance
@@ -22,34 +22,39 @@
 
 ### Motion to approve Agenda
 * Motion: That the agenda for this meeting be approved.
-* Moved:. Seconded:. No comments, objections, or abstentions. Agenda approved.
+* Moved: John G. Seconded: Jonathan S. No comments, objections, or abstentions. Agenda approved.
 
 ### Motion to approve Minutes
 * Motion: That the minutes posted for [December 3, 2025](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes20251203) be approved.
-* Moved:. Seconded:. No comments, abstentions or objections. Minutes approved.
+* Moved: Dieter. Seconded: Hamish. No comments, abstentions or objections. Minutes approved.
 
 
 ## PKCS#11 v3.2
 * Items tracked in [3.2 Work Items](https://github.com/orgs/oasis-tcs/projects/14/views/4)
-* Valerie: Pending moving spec for Special Majority Vote.
+* Valerie: Pending moving spec for Special Majority Vote.  Delayed due to issues with documents repo.  Thank you, Deepak, for making a backup of our document repo.
 
 
 ## PKCS#11 v3.3
 * Items Tracked [3.3 Work Items](https://github.com/orgs/oasis-tcs/projects/14/views/5)
 * PKCS#11 mechanism with hash value 𝜇 for calculating an ML-DSA signature - Issue 19 (Hamish)
-  * 
+  * Hamish fixed some typos from Dieter & Simo.  Reviewed changes in TC meeting.
+  * Hamish moved to merge, Dieter seconded. .... 
+  * Valerie merged.
 
+* issue 33 - previously merged. 
 * Public Comment - Falko Strenzke - ML-DSA comment - Issue 28 (Dieter)
   * No Update
 
-* CKM_ML_DSA_EXTERNAL_MU value needs to be defined - Issue 58 (Hamish)
-  * Pending Bob.
+* CKM_ML_DSA_EXTERNAL_MU value needs to be defined - Issue 58 (Bob/Hamish)
+  * Still pending Bob defining the value.
 
 * Multi-Part Operations for XMSS and HSS - Issue 32 (Darren)
-  * 
+  * No PR. No update.
 
 * Composite Signatures - Issue 34 (John Gray)
-  * 
+  * John took comments from last meeting, incorporated into a word document (not, yet, in markdown).  Walked us through his changes, simplified the number of parameters. Made it more similar to ML-DSA.   There is a new version (14) at IETF, updated references. Bob recommended looking at other external standards we reference.
+  * Specific to ML DSA? Not currently generic, going through standardization in IETF. For others, like Falcon, would need to define a different parameter set.   Maybe we could future proof it, to make it easier to add parameters.  Or will these be completely different family? 
+  * next steps - get into markdown for folks to review. 
 
 * KMAC Consideration - Issue 37 (Simo) 
   * 
@@ -68,8 +73,7 @@
 * moved to set next meeting for . Seconded:. No objections, abstentions, or comments. Meeting date set.
 
 ## Call for Late Arrivals
-* none
-
+* Simo
 
 ## Motion to Adjourn
 * Motion: That the meeting be adjourned.
