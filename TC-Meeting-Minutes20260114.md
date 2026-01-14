@@ -73,7 +73,9 @@
 
 * Issue 22 / PR 66 (Dieter)
   * Dieter made a change to match the comment, but is this the correct way forward? 
-  * KEM is a type of key agreement that is pretty generic. Kyber is a key agreement. A key agreement algorithm, used as an encipherment, turned into a KEM.  Bob says this feels more like key agreement than encipherment, really neither of the two. Simo - would we need to ask LAMPS to change this to avoid the conflict? 
+  * KEM is a type of key agreement that is pretty generic. Kyber is a key agreement. A key agreement algorithm, used as an encipherment, turned into a KEM.  Bob says this feels more like key agreement than encipherment, really neither of the two. Simo - would we need to ask LAMPS to change this to avoid the conflict? John noted this is about to be published: https://datatracker.ietf.org/doc/draft-ietf-lamps-kyber-certificates/11/
+  * why is there a table? there has always been :-). Maybe we deprecate the table? or maybe we put KeyAgreement and KeyEncipherment there. 
+  * sentiment is to keep the table, add non-repudiation to line 36 ... remove line 39 & 40. (per John Gray)
   
 
 ## (time permitting) Classification non-prioritized issues for 3.3
@@ -84,15 +86,15 @@
 * None
 
 ## Next Meeting
-* moved to set next meeting for . Seconded:. No objections, abstentions, or comments. Meeting date set.
+* John Gray moved to set next meeting for Jan 28. Seconded: Dieter. No objections, abstentions, or comments. Meeting date set.
 
 ## Call for Late Arrivals
 * Simo
 
 ## Motion to Adjourn
 * Motion: That the meeting be adjourned.
-* Moved:. Seconded:. No objections, abstentions, or comments. Meeting adjourned.
-* Meeting Adjourned 1:PM PT.
+* Moved: Hamish. Seconded: John G. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned 2:00 PM PT.
 
 ## Quick Links
 * [Main Meeting Minutes Page](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes)
