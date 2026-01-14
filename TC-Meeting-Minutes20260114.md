@@ -55,6 +55,9 @@
   * John took comments from last meeting, incorporated into a word document (not, yet, in markdown).  Walked us through his changes, simplified the number of parameters. Made it more similar to ML-DSA.   There is a new version (14) at IETF, updated references. Bob recommended looking at other external standards we reference.
   * Specific to ML DSA? Not currently generic, going through standardization in IETF. For others, like Falcon, would need to define a different parameter set.   Maybe we could future proof it, to make it easier to add parameters.  Or will these be completely different family?  Possibly. But then the name of the mechanism would change.   Could we have a generic one? Many debates in IETF on having a generic mechanism, starting back in 2019.  PKCS#11 is a bit different, as we can limit the allowed parameters.  
   * Consider changing the name to CKM_COMPSIG_KEY_PAIR, etc. MLDSA would still be in the parameter. New ones would be new parameter types. 
+  * Bob shared that mechanism parameters are something we have started using more broadly, we may need to add a method to query supported parameters. (Valerie to file a new ticket to track this work)
+  * Each token will likely only support a subset of parameter set. 
+  * What about longer term plans for composite KEM? would need to be separate, nobody supports mixed use of keys. We are moving away from keys that can do both (direction from NIST expected).
   * next steps - get into markdown for folks to review. 
 
 * KMAC Consideration - Issue 37 (Simo) 
