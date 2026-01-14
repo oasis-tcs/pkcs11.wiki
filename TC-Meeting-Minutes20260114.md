@@ -61,6 +61,7 @@
   * next steps - get into markdown for folks to review. 
 
 * KMAC Consideration - Issue 37 (Simo) 
+  * We reviewed last meeting, there were a few missing function renames.  Immediately fixed after last meeting. 
   * 
 
 * Restructuring of hash and HMAC mechanisms - Issue 39 (Dieter)
