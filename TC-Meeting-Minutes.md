@@ -7,6 +7,7 @@
 [Front page](..): Return to PKCS11 Wiki Home
 
 ## January 2026
+* [January 28, 2026](TC-Meeting-Minutes20260128)
 * [January 14, 2026](TC-Meeting-Minutes20260114)
 
 ## December 2025
