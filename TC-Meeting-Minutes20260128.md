@@ -86,20 +86,19 @@
   * Related to profiles document and issues Hamish was seeing.  They will take a look over the coming weeks.
   
 
-
 ## New Business
 * None
 
 ## Next Meeting
-*  moved to set next meeting for . Seconded:. No objections, abstentions, or comments. Meeting date set.
+* Dieter moved to set next meeting for Feb 11. Seconded: John G. No objections, abstentions, or comments. Meeting date set.
 
 ## Call for Late Arrivals
-*
+* none.
 
 ## Motion to Adjourn
 * Motion: That the meeting be adjourned.
-* Moved:. Seconded: . No objections, abstentions, or comments. Meeting adjourned.
-* Meeting Adjourned PM PT.
+* Moved: Hamish. Seconded: Dieter. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned 1:53 PM PT.
 
 ## Quick Links
 * [Main Meeting Minutes Page](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes)
