@@ -43,36 +43,20 @@
   * No Update
 
 * CKM_ML_DSA_EXTERNAL_MU value needs to be defined - Issue 58 (Bob/Hamish)
-  * Still pending Bob defining the value.
+  *
 
 * Multi-Part Operations for XMSS and HSS - Issue 32 (Darren)
-  * No PR. No update.
+  * 
 
 * Composite Signatures - Issue 34 (John Gray)
-  * John took comments from last meeting, incorporated into a word document (not, yet, in markdown).  Walked us through his changes, simplified the number of parameters. Made it more similar to ML-DSA.   There is a new version (14) at IETF, updated references. Bob recommended looking at other external standards we reference.
-  * Specific to ML DSA? Not currently generic, going through standardization in IETF. For others, like Falcon, would need to define a different parameter set.   Maybe we could future proof it, to make it easier to add parameters.  Or will these be completely different family?  Possibly. But then the name of the mechanism would change.   Could we have a generic one? Many debates in IETF on having a generic mechanism, starting back in 2019.  PKCS#11 is a bit different, as we can limit the allowed parameters.  
-  * Consider changing the name to CKM_COMPSIG_KEY_PAIR, etc. MLDSA would still be in the parameter. New ones would be new parameter types. 
-  * Bob shared that mechanism parameters are something we have started using more broadly, we may need to add a method to query supported parameters. (Simo to file a new ticket to track this work)
-  * Each token will likely only support a subset of parameter set. 
-  * What about longer term plans for composite KEM? would need to be separate, nobody supports mixed use of keys. We are moving away from keys that can do both (direction from NIST expected).
-  * next steps - get into markdown for folks to review. 
+  * 
 
-* KMAC Consideration - Issue 37 (Simo) 
-  * We reviewed last meeting, there were a few missing function renames.  Immediately fixed after last meeting. 
-  * Simo moves to merge PR 38. Jonathan seconds. No objections, 
-  * Valerie merged.
-
-* Restructuring of hash and HMAC mechanisms - Issue 39 (Dieter)
-  * Already merged. 
 
 * Issue 28 / PR 63 (Dieter)
-  * Dieter just noticed a small mistake while we reviewed.  Will bring to next meeting.
+  * 
 
 * Issue 22 / PR 66 (Dieter)
-  * Dieter made a change to match the comment, but is this the correct way forward? 
-  * KEM is a type of key agreement that is pretty generic. Kyber is a key agreement. A key agreement algorithm, used as an encipherment, turned into a KEM.  Bob says this feels more like key agreement than encipherment, really neither of the two. Simo - would we need to ask LAMPS to change this to avoid the conflict? John noted this is about to be published: https://datatracker.ietf.org/doc/draft-ietf-lamps-kyber-certificates/11/
-  * why is there a table? there has always been :-). Maybe we deprecate the table? or maybe we put KeyAgreement and KeyEncipherment there. 
-  * sentiment is to keep the table, add non-repudiation to line 36 ... remove line 39 & 40. (per John Gray)
+  * 
   
 
 ## (time permitting) Classification non-prioritized issues for 3.3
@@ -83,15 +67,15 @@
 * None
 
 ## Next Meeting
-* John Gray moved to set next meeting for Jan 28. Seconded: Dieter. No objections, abstentions, or comments. Meeting date set.
+*  moved to set next meeting for . Seconded:. No objections, abstentions, or comments. Meeting date set.
 
 ## Call for Late Arrivals
-* Simo
+*
 
 ## Motion to Adjourn
 * Motion: That the meeting be adjourned.
-* Moved: Hamish. Seconded: John G. No objections, abstentions, or comments. Meeting adjourned.
-* Meeting Adjourned 2:00 PM PT.
+* Moved:. Seconded: . No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned PM PT.
 
 ## Quick Links
 * [Main Meeting Minutes Page](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes)
