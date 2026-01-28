@@ -44,21 +44,47 @@
   * Bob still needs to assign a value.  Anyone else have values that need to be assigned? You can propose one to Bob, he will run his script to be sure we are not reusing an allocation.  Bob shared his process, which is documented here: https://github.com/oasis-tcs/pkcs11/blob/master/working/identifier_db/README
 
 * Multi-Part Operations for XMSS and HSS - Issue 32 (Darren)
-  * 
+  * About to do a pull off of a branch, will be sure to fork first. Modeled after other multi-part operations.
 
 * Composite Signatures - Issue 34 (John Gray)
-  * 
+  * Working on doing his first PR, but received an error.  Will send his ID to Valerie & Bob, to make sure ADMIN sorts out his permissions. Also maybe it's a matter of how it was initiated? he'll take a look and try again
+  * Did get some comments from Richard & Hamish. Added a references markdown.
 
 
-* Issue 28 / PR 63 (Dieter)
-  * 
+* Public Comment - Falko Strenzke - ML-DSA comment Issue 28 / PR 63 (Dieter)
+  * Dieter moves to merge. Jonathan seconds. No comments, abstentions or objections. Merge approved
+  * Bob merged.
 
-* Issue 22 / PR 66 (Dieter)
-  * 
+* Table 28, Mapping of X.509 key usage flags to Cryptoki... should include CKA_ENCAPSULATE
+ Issue 22 / PR 66 (Dieter)
+  * Dieter has extended the attribute assignment, incorporated comments from our last meeting.
+  * Dieter moves. John Gray seconded.  No comments, abstentions or objections. 
+  * Bob merged.
+
+* PR 57 (Simo) 
+  * Deferred, not here. 
+
+* Issue #9 (Valerie)
+  * This seems to be a dead end, due to IPR terms and how the TC was formed.  Publishing under a different license would require reestablishing the TC under a different IPR mode. 
   
+* Fix typo in the SHA mechanism name in trust_objects.md Issue #61 / PR #62 (Dieter)
+ * Dieter fixed some more missing comments. Editorial, Bob Merged.
+
 
 ## (time permitting) Classification non-prioritized issues for 3.3
-* 
+* Reviewed some non-priority issues and gave them priorities
+* Carry Over: SHAKE consistency [#47](https://github.com/oasis-tcs/pkcs11/issues/47)
+  * Lacking definitions for SHAKE.  This may overlap with Simo's work, assigned to him to check for overlap with his current work.
+* Public Comment - Tomas Gustavsson - ML-KEM key type has no recommendations
+[#43](https://github.com/oasis-tcs/pkcs11/issues/43)
+  * needs discussion. let's add to next review.
+* The CKA_OBJECT_VALIDATION_FLAGS is CK_FLAGS type, but a footnote 12, which talks about CK_FALSE` type
+[#33](https://github.com/oasis-tcs/pkcs11/issues/33) 
+  * Assigned to Dieter, he is looking for feedback. Add as an agenda item.
+* Carry over: Cross Version Compatibility Approach
+[#45](https://github.com/oasis-tcs/pkcs11/issues/45) (Tim & Hamish)
+  * Related to profiles document and issues Hamish was seeing.  They will take a look over the coming weeks.
+  
 
 
 ## New Business
