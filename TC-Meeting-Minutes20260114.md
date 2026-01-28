@@ -6,7 +6,7 @@
 
 ## Attendance
 * Attendance: 
-  * 
+  * Valerie Fenwick, Bob Relyea, Dieter Bong, Hamish Cameron, Aaron Curley, John Gray, Deepak Kumar Gupta, Richard Kettlewell, Scott Marshall, Jonathan Schulze-Hewett, Simo Sorce
 
 ## Proposed agenda
 * Roll call
