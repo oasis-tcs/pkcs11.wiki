@@ -6,7 +6,7 @@
 
 ## Attendance
 * Attendance: 
-  * Valerie Fenwick, Bob Relyea, Dieter Bong, Hamish Cameron, Aaron Curley, John Gray, Deepak Kumar Gupta, Tim Hudson, Darren Johnson, Richard Kettlewell, Michael Markowitz, Johnathan Schulze-Hewett
+  * Valerie Fenwick, Bob Relyea, Dieter Bong, Hamish Cameron, Aaron Curley, John Gray, Deepak Kumar Gupta, Tim Hudson, Darren Johnson, Richard Kettlewell, Michael Markowitz, Jonathan Schulze-Hewett
 
 ## Proposed agenda
 * Roll call
