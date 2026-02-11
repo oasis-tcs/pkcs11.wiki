@@ -89,6 +89,7 @@ https://github.com/oasis-tcs/pkcs11/issues/13 (Simo)
 [#45](https://github.com/oasis-tcs/pkcs11/issues/45) (Tim & Hamish)
 
 The C_AsyncJoin return parameters ulData #50 (Bob - reassign to Jonathan)
+  * blackbird1999
 
 Carry Over: Add C_SetPINUser as well #46 (Tim)
   * Delayed by old links
@@ -102,8 +103,8 @@ https://github.com/oasis-tcs/pkcs11/issues/33 (Dieter)
   * Clarification about Storage Objects category
 https://github.com/oasis-tcs/pkcs11/issues/53 (Simo)
      * There are some objects that are not clear that they are not storage objects.  It is important, because storage objects need some properties.
-     * What would the meaning be? Objects are semi-inheritable. All storage objects have a label, like modifiable or copyable 
-
+     * What would the meaning be? Objects are semi-inheritable. All storage objects have a label, like modifiable or copyable. 
+     * First need to make clear.  CKA_UNIQUE_ID should be added to top level.    Suggestion to split the issue.  Tim added the current image to the issue.  We probably need an issue to update the image.
 
 
 
@@ -113,15 +114,15 @@ https://github.com/oasis-tcs/pkcs11/issues/53 (Simo)
   * let's add this as an agenda item for next time. Valerie will file an issue to track / discuss.
 
 ## Next Meeting
-* moved to set next meeting for . Seconded: . No objections, abstentions, or comments. Meeting date set.
+* Simo moved to set next meeting for Feb 25, 2026. Seconded: John G. No objections, abstentions, or comments. Meeting date set.
 
 ## Call for Late Arrivals
 * Aaron Curley.
 
 ## Motion to Adjourn
 * Motion: That the meeting be adjourned.
-* Moved:. Seconded:. No objections, abstentions, or comments. Meeting adjourned.
-* Meeting Adjourned 1 PM PT.
+* Moved: Hamish. Seconded: Simo. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned 2:02 PM PT.
 
 ## Quick Links
 * [Main Meeting Minutes Page](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes)
