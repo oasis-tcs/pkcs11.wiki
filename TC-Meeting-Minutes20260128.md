@@ -68,7 +68,7 @@
   * This seems to be a dead end, due to IPR terms and how the TC was formed.  Publishing under a different license would require reestablishing the TC under a different IPR mode. 
   
 * Fix typo in the SHA mechanism name in trust_objects.md Issue #61 / PR #62 (Dieter)
- * Dieter fixed some more missing comments. Editorial, Bob Merged.
+  * Dieter fixed some more missing comments. Editorial, Bob Merged.
 
 
 ## (time permitting) Classification non-prioritized issues for 3.3
