@@ -37,39 +37,36 @@
 ## PKCS#11 v3.3
 * Items Tracked [3.3 Work Items](https://github.com/orgs/oasis-tcs/projects/14/views/5)
 
+# Done
 * Public Comment - Falko Strenzke - ML-DSA comment - Issue 28 (Dieter)
-  * No Update
+  * Merged 2 weeks ago with PR 53.
 
+# In Review
+* Update spec for CKM_PUB_KEY_FROM_PRIV_KEY PR 57 (Simo) 
+  * 
+
+* Clarifications about CKM_PUB_KEY_FROM_PRIV_KEY mechanism
+https://github.com/oasis-tcs/pkcs11/issues/56 (Simo)
+  * 
+
+# In Progress
 * CKM_ML_DSA_EXTERNAL_MU value needs to be defined - Issue 58 (Bob/Hamish)
-  * Bob still needs to assign a value.  Anyone else have values that need to be assigned? You can propose one to Bob, he will run his script to be sure we are not reusing an allocation.  Bob shared his process, which is documented here: https://github.com/oasis-tcs/pkcs11/blob/master/working/identifier_db/README
-
-* Multi-Part Operations for XMSS and HSS - Issue 32 (Darren)
-  * About to do a pull off of a branch, will be sure to fork first. Modeled after other multi-part operations.
+  *
 
 * Composite Signatures - Issue 34 (John Gray)
-  * Working on doing his first PR, but received an error.  Will send his ID to Valerie & Bob, to make sure ADMIN sorts out his permissions. Also maybe it's a matter of how it was initiated? he'll take a look and try again
-  * Did get some comments from Richard & Hamish. Added a references markdown.
+  * 
+
+* Multi-Part Operations for XMSS and HSS - Issue 32 (Darren)
+  * 
+
+* Addressing the need to query the list of parameter set supported by a mechanism
+https://github.com/oasis-tcs/pkcs11/issues/67 (Simo)
 
 
-* Public Comment - Falko Strenzke - ML-DSA comment Issue 28 / PR 63 (Dieter)
-  * Dieter moves to merge. Jonathan seconds. No comments, abstentions or objections. Merge approved
-  * Bob merged.
-
-* Table 28, Mapping of X.509 key usage flags to Cryptoki... should include CKA_ENCAPSULATE
- Issue 22 / PR 66 (Dieter)
-  * Dieter has extended the attribute assignment, incorporated comments from our last meeting.
-  * Dieter moves. John Gray seconded.  No comments, abstentions or objections. 
-  * Bob merged.
-
-* PR 57 (Simo) 
-  * Deferred, not here. 
 
 * Issue #9 (Valerie)
-  * This seems to be a dead end, due to IPR terms and how the TC was formed.  Publishing under a different license would require reestablishing the TC under a different IPR mode. 
-  
-* Fix typo in the SHA mechanism name in trust_objects.md Issue #61 / PR #62 (Dieter)
-  * Dieter fixed some more missing comments. Editorial, Bob Merged.
-
+  * Valerie has closed, per last meeting.
+ 
 
 ## (time permitting) Classification non-prioritized issues for 3.3
 * Reviewed some non-priority issues and gave them priorities
