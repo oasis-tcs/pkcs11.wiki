@@ -31,7 +31,7 @@
 
 ## PKCS#11 v3.2
 * Items tracked in [3.2 Work Items](https://github.com/orgs/oasis-tcs/projects/14/views/4)
-* Valerie: Pending moving spec for Special Majority Vote.  
+* Valerie: Pending moving spec for Special Majority Vote, was delayed due to OASIS JIRA being offline.
 
 
 ## PKCS#11 v3.3
