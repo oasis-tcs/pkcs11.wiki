@@ -41,6 +41,9 @@
 * Public Comment - Falko Strenzke - ML-DSA comment - Issue 28 (Dieter)
   * Merged 2 weeks ago with PR 53.
 
+* Issue #9 - Headerfiles under different IPR request (Valerie)
+  * Valerie has closed, per last meeting.
+
 ### In Review
 * Update spec for CKM_PUB_KEY_FROM_PRIV_KEY PR 57 (Simo) 
   * 
@@ -49,7 +52,7 @@
 https://github.com/oasis-tcs/pkcs11/issues/56 (Simo)
   * 
 
-### In Progress
+### In Progress 
 * CKM_ML_DSA_EXTERNAL_MU value needs to be defined - Issue 58 (Bob/Hamish)
   *
 
@@ -62,40 +65,37 @@ https://github.com/oasis-tcs/pkcs11/issues/56 (Simo)
 * Addressing the need to query the list of parameter set supported by a mechanism
 https://github.com/oasis-tcs/pkcs11/issues/67 (Simo)
 
+* Missing description of CKA_ENCAPSULATE_TEMPLATE / CKA_DECAPSULATE_TEMPLATE
+https://github.com/oasis-tcs/pkcs11/issues/13 (Simo)
 
+* Carry Over: SHAKE consistency [#47](https://github.com/oasis-tcs/pkcs11/issues/47) (maybe Simo? )
 
-* Issue #9 (Valerie)
-  * Valerie has closed, per last meeting.
- 
+* Public Comment - Tomas Gustavsson - ML-KEM key type has no recommendations
+[#43](https://github.com/oasis-tcs/pkcs11/issues/43) (Needs discussion)
+
+* The CKA_OBJECT_VALIDATION_FLAGS is CK_FLAGS type, but a footnote 12, which talks about CK_FALSE` type
+[#33](https://github.com/oasis-tcs/pkcs11/issues/33) (Dieter)
+
+* Carry over: Cross Version Compatibility Approach
+[#45](https://github.com/oasis-tcs/pkcs11/issues/45) (Tim & Hamish)
 
 ## (time permitting) Classification non-prioritized issues for 3.3
 * Reviewed some non-priority issues and gave them priorities
-* Carry Over: SHAKE consistency [#47](https://github.com/oasis-tcs/pkcs11/issues/47)
-  * Lacking definitions for SHAKE.  This may overlap with Simo's work, assigned to him to check for overlap with his current work.
-* Public Comment - Tomas Gustavsson - ML-KEM key type has no recommendations
-[#43](https://github.com/oasis-tcs/pkcs11/issues/43)
-  * needs discussion. let's add to next review.
-* The CKA_OBJECT_VALIDATION_FLAGS is CK_FLAGS type, but a footnote 12, which talks about CK_FALSE` type
-[#33](https://github.com/oasis-tcs/pkcs11/issues/33) 
-  * Assigned to Dieter, he is looking for feedback. Add as an agenda item.
-* Carry over: Cross Version Compatibility Approach
-[#45](https://github.com/oasis-tcs/pkcs11/issues/45) (Tim & Hamish)
-  * Related to profiles document and issues Hamish was seeing.  They will take a look over the coming weeks.
-  
+
 
 ## New Business
-* None
+*
 
 ## Next Meeting
-* Dieter moved to set next meeting for Feb 11. Seconded: John G. No objections, abstentions, or comments. Meeting date set.
+* moved to set next meeting for . Seconded: . No objections, abstentions, or comments. Meeting date set.
 
 ## Call for Late Arrivals
-* none.
+*.
 
 ## Motion to Adjourn
 * Motion: That the meeting be adjourned.
-* Moved: Hamish. Seconded: Dieter. No objections, abstentions, or comments. Meeting adjourned.
-* Meeting Adjourned 1:53 PM PT.
+* Moved:. Seconded:. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned 1 PM PT.
 
 ## Quick Links
 * [Main Meeting Minutes Page](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes)
