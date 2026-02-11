@@ -37,11 +37,11 @@
 ## PKCS#11 v3.3
 * Items Tracked [3.3 Work Items](https://github.com/orgs/oasis-tcs/projects/14/views/5)
 
-# Done
+### Done
 * Public Comment - Falko Strenzke - ML-DSA comment - Issue 28 (Dieter)
   * Merged 2 weeks ago with PR 53.
 
-# In Review
+### In Review
 * Update spec for CKM_PUB_KEY_FROM_PRIV_KEY PR 57 (Simo) 
   * 
 
@@ -49,7 +49,7 @@
 https://github.com/oasis-tcs/pkcs11/issues/56 (Simo)
   * 
 
-# In Progress
+### In Progress
 * CKM_ML_DSA_EXTERNAL_MU value needs to be defined - Issue 58 (Bob/Hamish)
   *
 
