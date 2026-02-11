@@ -6,7 +6,7 @@
 
 ## Attendance
 * Attendance: 
-  * Valerie Fenwick, Bob Relyea, 
+  * Valerie Fenwick, Bob Relyea, Tim Hudson, Simo Sorce, Jonathan Schulze-Hewett, Hamish Cameron, Scott Marshall, John Gray, Dieter Bong, Joel Livingston, Darren Johnson, Aaron Curely
 
 ## Proposed agenda
 * Roll call
@@ -49,19 +49,20 @@
 
 
 ### In Progress 
-* CKM_ML_DSA_EXTERNAL_MU value needs to be defined - Issue 58 (Bob/Hamish)
+* CKM_ML_DSA_EXTERNAL_MU value needs to be defined - Issue 58 (Hamish)
   * Got an error using Bob's tooling to get an identifier, some whitespace issues resolved.  Error on recognizing the type.  Bob offered to help review the errors /setup to help improve the instructions.
 
 * Adjust the CKR_USER_PIN_NOT_INITIALIZED description to match reality https://github.com/oasis-tcs/pkcs11/pull/65/changes (raised by TC member Jakub Jelen).
   * This is correct, though Simo thinks there may be more cases. Still better than what we have now.
-  * Simo moved to merge this change. John Gray seconded. No objections, abstentions. Comment: in future, would be good to also have an issue, so it will appear on our board. Merge approved.
+  * Simo moved to merge this change. John Gray seconded. No objections, abstentions. Comment: Bob: in future, would be good to also have an issue, so it will appear on our board. Merge approved.
+  * Bob merged the change.
 
 * Composite Signatures - Issue 34 (John Gray)
-  * PUll request 68 submitted. https://github.com/oasis-tcs/pkcs11/pull/68
+  * Pull request 68 submitted. https://github.com/oasis-tcs/pkcs11/pull/68
   * We typically do not refer to IETF drafts, we typically refer to RFCs or other official standards.  Simo recommends filing an issue to track updating to official RFC.   Tim noted the process of final call in IETF to RFC is not a set length, could be awhile.
   * Mechanisms should use all upper case, to match PKCS#11 tradition.  Simo adding comments.
   * TC: take a look over next 2 weeks to hopefully merge next meeting.
-  * Why are there still PKCS 1.5 signatures? they were requested by IETF members.
+  * Why are there still PKCS 1.5 signatures? they were requested by IETF members.  Sparked discussion on consideration of doing true deprecation (captured in New Business)
 
 * Multi-Part Operations for XMSS and HSS - Issue 32 (Darren)
   * Made updates to multi-part, following patters of others in document. 
@@ -89,7 +90,7 @@ https://github.com/oasis-tcs/pkcs11/issues/13 (Simo)
 [#45](https://github.com/oasis-tcs/pkcs11/issues/45) (Tim & Hamish)
 
 The C_AsyncJoin return parameters ulData #50 (Bob - reassign to Jonathan)
-  * blackbird1999
+  * Assign to blackbird1999, and Jonathan will take a look.
 
 Carry Over: Add C_SetPINUser as well #46 (Tim)
   * Delayed by old links
