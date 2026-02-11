@@ -37,8 +37,6 @@
 ## PKCS#11 v3.3
 * Items Tracked [3.3 Work Items](https://github.com/orgs/oasis-tcs/projects/14/views/5)
 
-* Public Comment - Falko Strenzke - ML-DSA comment - Issue 28 (Dieter)
-  * No Update
 
 * CKM_ML_DSA_EXTERNAL_MU value needs to be defined - Issue 58 (Bob/Hamish)
   * Bob still needs to assign a value.  Anyone else have values that need to be assigned? You can propose one to Bob, he will run his script to be sure we are not reusing an allocation.  Bob shared his process, which is documented here: https://github.com/oasis-tcs/pkcs11/blob/master/working/identifier_db/README
