@@ -79,15 +79,20 @@ https://github.com/oasis-tcs/pkcs11/issues/13 (Simo)
   * no progress.
 
 * Carry Over: SHAKE consistency [#47](https://github.com/oasis-tcs/pkcs11/issues/47) (maybe Simo? )
+  * No updates
 
 * Public Comment - Tomas Gustavsson - ML-KEM key type has no recommendations
 [#43](https://github.com/oasis-tcs/pkcs11/issues/43) (Needs discussion)
+  * No updates
+
 
 * The CKA_OBJECT_VALIDATION_FLAGS is CK_FLAGS type, but a footnote 12, which talks about CK_FALSE` type
 [#33](https://github.com/oasis-tcs/pkcs11/issues/33) (Dieter)
+  * No updates
 
 * Carry over: Cross Version Compatibility Approach
 [#45](https://github.com/oasis-tcs/pkcs11/issues/45) (Tim & Hamish)
+  * No updates
 
 The C_AsyncJoin return parameters ulData #50 (Bob - reassign to Jonathan)
   * Assign to blackbird1999, and Jonathan will take a look.
