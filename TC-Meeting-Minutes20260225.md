@@ -58,51 +58,47 @@ https://github.com/oasis-tcs/pkcs11/issues/67 (Simo)
 
 * Missing description of CKA_ENCAPSULATE_TEMPLATE / CKA_DECAPSULATE_TEMPLATE
 https://github.com/oasis-tcs/pkcs11/issues/13 (Simo)
-  * no progress.
+  * 
 
 * Carry Over: SHAKE consistency [#47](https://github.com/oasis-tcs/pkcs11/issues/47) (maybe Simo? )
-  * No updates
+  * 
 
 * Public Comment - Tomas Gustavsson - ML-KEM key type has no recommendations
 [#43](https://github.com/oasis-tcs/pkcs11/issues/43) (Needs discussion)
-  * No updates
+  * 
 
 
 * The CKA_OBJECT_VALIDATION_FLAGS is CK_FLAGS type, but a footnote 12, which talks about CK_FALSE` type
 [#33](https://github.com/oasis-tcs/pkcs11/issues/33) (Dieter)
-  * No updates
+  * 
 
 * Carry over: Cross Version Compatibility Approach
 [#45](https://github.com/oasis-tcs/pkcs11/issues/45) (Tim & Hamish)
-  * No updates
+  * 
 
 The C_AsyncJoin return parameters ulData #50 (Bob - reassign to Jonathan)
-  * Assign to blackbird1999, and Jonathan will take a look.
+  * 
 
 Carry Over: Add C_SetPINUser as well #46 (Tim)
-  * Delayed by old links
+  * 
 
 The CKA_OBJECT_VALIDATION_FLAGS is CK_FLAGS type, but a footnote 12, which talks about CK_FALSE` type
 https://github.com/oasis-tcs/pkcs11/issues/33 (Dieter)
-   * No updates. 
+   * 
 
 ## (time permitting) Classification non-prioritized issues for 3.3
 * Reviewed some non-priority issues and gave them priorities
   * Clarification about Storage Objects category
 https://github.com/oasis-tcs/pkcs11/issues/53 (Simo)
-     * There are some objects that are not clear that they are not storage objects.  It is important, because storage objects need some properties.
-     * What would the meaning be? Objects are semi-inheritable. All storage objects have a label, like modifiable or copyable. 
-     * First need to make clear.  CKA_UNIQUE_ID should be added to top level.    Suggestion to split the issue.  Tim added the current image to the issue.  We probably need an issue to update the image.
+
 
 
 
 ## New Business
-* Deprecation process - should we consider it? 
-  * we have had "historical mechanisms" document that has been carried forward to new specification, but still lingering in header files. 
-  * let's add this as an agenda item for next time. Valerie will file an issue to track / discuss.
+
 
 ## Next Meeting
-* Simo moved to set next meeting for Feb 25, 2026. Seconded: John G. No objections, abstentions, or comments. Meeting date set.
+* moved to set next meeting for , 2026. Seconded:  No objections, abstentions, or comments. Meeting date set.
 
 ## Call for Late Arrivals
 * Aaron Curley.
