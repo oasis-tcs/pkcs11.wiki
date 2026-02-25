@@ -51,7 +51,8 @@ https://github.com/oasis-tcs/pkcs11/issues/58 ( Hamish/ Bob)
 * Add support for Composite Signatures in PKCS11v3.3
 https://github.com/oasis-tcs/pkcs11/issues/34 (PR 68) (John Gray)
    * John fixed the upper case concerns, and another issue was raised for a pre-hash. John thinks we may need it? Composites are pre-hash algorithms. Question from Bob - were they removed on purpose? John noted that there may be a need to allow a pre-hash to be passed in, it would be more efficient.  That could be a follow-on, may be a different mechanism.  Bob noted we did a separate mechanism for DSA, John noted he could follow that. Either we add a new parameter, or another mechanism.
-   * If IETF defines the entire set, then how does passing in the hash help? instead of passing entire data, you could pass in just the hash.  If you put the hash name in the mechanism, it implies one thing in the rest of the standard. 
+   * If IETF defines the entire set, then how does passing in the hash help? instead of passing entire data, you could pass in just the hash.  If you put the hash name in the mechanism, it implies one thing in the rest of the standard. We want to be sure we don't create additional confusion.
+   * Longer discussion on parameter vs mechanism, and values from IETF.
 
 * The CKA_OBJECT_VALIDATION_FLAGS is CK_FLAGS type, but a footnote 12, which talks about CK_FALSE` type
 https://github.com/oasis-tcs/pkcs11/issues/33 (PR 78)
