@@ -14,6 +14,9 @@
 * Approve Minutes (February 11, 2026)
 * PKCS#11 v3.2
 * PKCS#11 v3.3
+  * In Review
+  * In Progress
+  * To Do
   * (time pending/motivated TC member) Review non-prioritized issues
 * New Business
 * Next Meeting
@@ -39,26 +42,39 @@
 
 
 ### In Review
+* CKM_ML_DSA_EXTERNAL_MU value needs to be defined
+https://github.com/oasis-tcs/pkcs11/issues/58 ( Hamish/ Bob)
+
+* Add support for Composite Signatures in PKCS11v3.3
+https://github.com/oasis-tcs/pkcs11/issues/34 (PR 68) (John Gray)
+
+* The CKA_OBJECT_VALIDATION_FLAGS is CK_FLAGS type, but a footnote 12, which talks about CK_FALSE` type
+https://github.com/oasis-tcs/pkcs11/issues/33 (PR 78)
+
+
+* Missing description of CKA_ENCAPSULATE_TEMPLATE / CKA_DECAPSULATE_TEMPLATE
+https://github.com/oasis-tcs/pkcs11/issues/13 (Simo) (PR 71)
+  * 
+
+* Definition of CKA_ENCAPSULATE_TEMPLATE and CKA_DECAPSULATE_TEMPLATE missing CKF_ARRAY_ATTRIBUTE ?
+https://github.com/oasis-tcs/pkcs11/issues/64 (simo)
 
 
 ### In Progress 
-* CKM_ML_DSA_EXTERNAL_MU value needs to be defined - Issue 58 (Hamish)
-  * 
 
-
-
-* Composite Signatures - Issue 34 (John Gray)
-  * Pull request 68 submitted. https://github.com/oasis-tcs/pkcs11/pull/68
-  * 
-
+* Add Support for Composite KEM in PKCS11v3.3
+https://github.com/oasis-tcs/pkcs11/issues/35 (John Gray)
 
 * Addressing the need to query the list of parameter set supported by a mechanism
 https://github.com/oasis-tcs/pkcs11/issues/67 (Simo)
   * 
 
-* Missing description of CKA_ENCAPSULATE_TEMPLATE / CKA_DECAPSULATE_TEMPLATE
-https://github.com/oasis-tcs/pkcs11/issues/13 (Simo)
-  * 
+* Add parameter set attributes to mechanism spec
+#74 https://github.com/oasis-tcs/pkcs11/pull/74 (Simo)
+
+  * Clarification about Storage Objects category
+https://github.com/oasis-tcs/pkcs11/issues/53 (Simo)
+
 
 * Carry Over: SHAKE consistency [#47](https://github.com/oasis-tcs/pkcs11/issues/47) (maybe Simo? )
   * 
@@ -71,6 +87,9 @@ https://github.com/oasis-tcs/pkcs11/issues/13 (Simo)
 * The CKA_OBJECT_VALIDATION_FLAGS is CK_FLAGS type, but a footnote 12, which talks about CK_FALSE` type
 [#33](https://github.com/oasis-tcs/pkcs11/issues/33) (Dieter)
   * 
+
+* C_VerifySignatureInit() should be allowed to return CKR_SIGNATURE_LEN_RANGE
+https://github.com/oasis-tcs/pkcs11/issues/14 (SImo)
 
 * Carry over: Cross Version Compatibility Approach
 [#45](https://github.com/oasis-tcs/pkcs11/issues/45) (Tim & Hamish)
@@ -88,8 +107,6 @@ https://github.com/oasis-tcs/pkcs11/issues/33 (Dieter)
 
 ## (time permitting) Classification non-prioritized issues for 3.3
 * Reviewed some non-priority issues and gave them priorities
-  * Clarification about Storage Objects category
-https://github.com/oasis-tcs/pkcs11/issues/53 (Simo)
 
 
 
