@@ -53,17 +53,23 @@ https://github.com/oasis-tcs/pkcs11/issues/34 (PR 68) (John Gray)
    * John fixed the upper case concerns, and another issue was raised for a pre-hash. John thinks we may need it? Composites are pre-hash algorithms. Question from Bob - were they removed on purpose? John noted that there may be a need to allow a pre-hash to be passed in, it would be more efficient.  That could be a follow-on, may be a different mechanism.  Bob noted we did a separate mechanism for DSA, John noted he could follow that. Either we add a new parameter, or another mechanism.
    * If IETF defines the entire set, then how does passing in the hash help? instead of passing entire data, you could pass in just the hash.  If you put the hash name in the mechanism, it implies one thing in the rest of the standard. We want to be sure we don't create additional confusion.
    * Longer discussion on parameter vs mechanism, and values from IETF.
+   * Bob proposing we accept this work as it is, and follow up with another proposal for the already hashed data.   The hashed versions of MLDSA are explicitly in the spec.
+   * there is at least one remaining comment that needs to be addressed before we can merge.  We will need prose that this is only guaranteed to apply to MLDSA.
 
 * The CKA_OBJECT_VALIDATION_FLAGS is CK_FLAGS type, but a footnote 12, which talks about CK_FALSE` type
 https://github.com/oasis-tcs/pkcs11/issues/33 (PR 78)
+  * 
 
 
 * Missing description of CKA_ENCAPSULATE_TEMPLATE / CKA_DECAPSULATE_TEMPLATE
 https://github.com/oasis-tcs/pkcs11/issues/13 (Simo) (PR 71)
-  * 
+  * When you want to read from the template, you need to know how much memory you need to store these values. Maybe we could return a correctly sized buffer, then when return the space.  This may simplify things like memory alignment. Could help prevent a race condition. If buffer is too small, we have an error for that.
+  * Simo moved back to in progress and will address the comments.
 
 * Definition of CKA_ENCAPSULATE_TEMPLATE and CKA_DECAPSULATE_TEMPLATE missing CKF_ARRAY_ATTRIBUTE ?
-https://github.com/oasis-tcs/pkcs11/issues/64 (simo)
+https://github.com/oasis-tcs/pkcs11/issues/64 (Simo)
+  * Dieter moved to merge this change in. Simo seconded. No objections, abstenions or comments. Bob is going to merge.
+  * request from Simo to only put PRs in "in review"
 
 
 ### In Progress 
