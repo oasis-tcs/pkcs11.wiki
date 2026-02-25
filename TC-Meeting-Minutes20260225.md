@@ -58,8 +58,8 @@ https://github.com/oasis-tcs/pkcs11/issues/34 (PR 68) (John Gray)
 
 * The CKA_OBJECT_VALIDATION_FLAGS is CK_FLAGS type, but a footnote 12, which talks about CK_FALSE` type
 https://github.com/oasis-tcs/pkcs11/issues/33 (PR 78)
-  * 
-
+  * Dieter moves to merge
+  * Simo seconds
 
 * Missing description of CKA_ENCAPSULATE_TEMPLATE / CKA_DECAPSULATE_TEMPLATE
 https://github.com/oasis-tcs/pkcs11/issues/13 (Simo) (PR 71)
@@ -70,9 +70,19 @@ https://github.com/oasis-tcs/pkcs11/issues/13 (Simo) (PR 71)
 https://github.com/oasis-tcs/pkcs11/issues/64 (Simo)
   * Dieter moved to merge this change in. Simo seconded. No objections, abstenions or comments. Bob is going to merge.
   * request from Simo to only put PRs in "in review"
+  * merged
+
+* Add CKR_SIGNATURE_LEN_RANGE for C_VerifySignatureInit
+https://github.com/oasis-tcs/pkcs11/pull/73 (Simo) (issue #14)
+  * Simo moves to merge
+  * Dieter seconds
+  * merged
 
 
-### In Progress 
+
+### In Progress
+
+- no time to go over the remaining in progress, deferred
 
 * Add Support for Composite KEM in PKCS11v3.3
 https://github.com/oasis-tcs/pkcs11/issues/35 (John Gray)
@@ -127,15 +137,17 @@ https://github.com/oasis-tcs/pkcs11/issues/33 (Dieter)
 
 
 ## Next Meeting
-* moved to set next meeting for , 2026. Seconded:  No objections, abstentions, or comments. Meeting date set.
+* moved to set next meeting for March 11th, 2026. Seconded:  No objections, abstentions, or comments. Meeting date set.
+    * Jonathan moves
+    * Michael seconds
 
 ## Call for Late Arrivals
-* 
+    * Jonathan
 
 ## Motion to Adjourn
 * Motion: That the meeting be adjourned.
-* Moved:. Seconded:  No objections, abstentions, or comments. Meeting adjourned.
-* Meeting Adjourned  PM PT.
+* Moved: Hamish. Seconded: Simo. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned 2:03 PM PT.
 
 ## Quick Links
 * [Main Meeting Minutes Page](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes)
