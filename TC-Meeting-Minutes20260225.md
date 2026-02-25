@@ -25,11 +25,11 @@
 
 ### Motion to approve Agenda
 * Motion: That the agenda for this meeting be approved.
-* Moved:. Seconded:. No comments, objections, or abstentions. Agenda approved.
+* Moved: Hamish. Seconded: Simo. No comments, objections, or abstentions. Agenda approved.
 
 ### Motion to approve Minutes
 * Motion: That the minutes posted for [February 11, 2026](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes20260211) be approved.
-* Moved:. Seconded:. No comments, abstentions or objections. Minutes approved.
+* Moved: Dieter. Seconded: John Gray. URL needs to be updated. No abstentions or objections. Minutes approved.
 
 
 ## PKCS#11 v3.2
@@ -44,9 +44,14 @@
 ### In Review
 * CKM_ML_DSA_EXTERNAL_MU value needs to be defined
 https://github.com/oasis-tcs/pkcs11/issues/58 ( Hamish/ Bob)
+  * this is basically allocating the identifiers.   Any questions or concerns? Question from Simo - does this update the headers? this will assign the identifiers, can be wrapped after Bob ties off 3.2 header files.
+   * Hamish moves. Simo seconded.  Valerie asked for clarification on the 3.2 branch of header files. They have already been branched. No other comments, objections or abstentions. Merge approved.
+   * Bob merged.
 
 * Add support for Composite Signatures in PKCS11v3.3
 https://github.com/oasis-tcs/pkcs11/issues/34 (PR 68) (John Gray)
+   * John fixed the upper case concerns, and another issue was raised for a pre-hash. John thinks we may need it? Composites are pre-hash algorithms. Question from Bob - were they removed on purpose? John noted that there may be a need to allow a pre-hash to be passed in, it would be more efficient.  That could be a follow-on, may be a different mechanism.  Bob noted we did a separate mechanism for DSA, John noted he could follow that. Either we add a new parameter, or another mechanism.
+   * If IETF defines the entire set, then how does passing in the hash help? instead of passing entire data, you could pass in just the hash.  If you put the hash name in the mechanism, it implies one thing in the rest of the standard. 
 
 * The CKA_OBJECT_VALIDATION_FLAGS is CK_FLAGS type, but a footnote 12, which talks about CK_FALSE` type
 https://github.com/oasis-tcs/pkcs11/issues/33 (PR 78)
