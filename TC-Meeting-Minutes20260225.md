@@ -118,12 +118,12 @@ https://github.com/oasis-tcs/pkcs11/issues/33 (Dieter)
 * moved to set next meeting for , 2026. Seconded:  No objections, abstentions, or comments. Meeting date set.
 
 ## Call for Late Arrivals
-* Aaron Curley.
+* 
 
 ## Motion to Adjourn
 * Motion: That the meeting be adjourned.
-* Moved: Hamish. Seconded: Simo. No objections, abstentions, or comments. Meeting adjourned.
-* Meeting Adjourned 2:02 PM PT.
+* Moved:. Seconded:  No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned  PM PT.
 
 ## Quick Links
 * [Main Meeting Minutes Page](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes)
