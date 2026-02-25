@@ -31,7 +31,7 @@
 
 ## PKCS#11 v3.2
 * Items tracked in [3.2 Work Items](https://github.com/orgs/oasis-tcs/projects/14/views/4)
-*
+* Valerie: Submitted JIRA to start the special majority vote.
 
 
 ## PKCS#11 v3.3
