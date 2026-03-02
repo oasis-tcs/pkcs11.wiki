@@ -38,8 +38,12 @@
 * [July 16, 2025](TC‐Meeting‐Minutes20250716)
 * [July 02, 2025](TC‐Meeting‐Minutes20250702)
 
+## June 2025
+* [June 18, 2025](TC‐Meeting‐Minutes20250618)
+* [June 4, 2025](MeetingMinutes20250604)
+
 ## May 2025
-* [May 7, 2025}(MeetingMinutes20250507)
+* [May 7, 2025](MeetingMinutes20250507)
 * [May 21, 2025](MeetingMinutes20250521)
 
 ## April 2025
@@ -49,10 +53,6 @@
 ## March 2025
 * [March 12, 2025](MeetingMinutes20250312)
 * [March 25, 2025](MeetingMinutes20250325)
-
-## June 2025
-* [June 18, 2025](TC‐Meeting‐Minutes20250618)
-* [June 4, 2025](MeetingMinutes20250604)
 
 ## Feb 2025
 * [February 12, 2025](MeetingMinutes20250212)
