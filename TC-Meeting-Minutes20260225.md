@@ -6,7 +6,7 @@
 
 ## Attendance
 * Attendance: 
-  * Valerie Fenwick, 
+  * Valerie Fenwick, Richard Kettlewell, Michael Markowitz, Scott Marshall, Bob Relyea, Jonathan Schulz-Hewett, Simo Sorce, Dieter Bong, Hamish Cameron, Aaron Curley, John Gray, Darren Johnson
 
 ## Proposed agenda
 * Roll call
@@ -142,7 +142,7 @@ https://github.com/oasis-tcs/pkcs11/issues/33 (Dieter)
     * Michael seconds
 
 ## Call for Late Arrivals
-    * Jonathan
+  * Jonathan
 
 ## Motion to Adjourn
 * Motion: That the meeting be adjourned.
