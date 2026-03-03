@@ -2,7 +2,7 @@
 
 ##  Meeting commenced 1:01 PM PT
 * Roll call taken by Valerie F, quorum achieved.
-* Valerie F. took minutes.
+* Valerie F. took minutes though 1:53PM, Simo completed the minutes.
 
 ## Attendance
 * Attendance: 
