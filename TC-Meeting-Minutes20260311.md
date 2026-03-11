@@ -29,7 +29,7 @@
 
 ### Motion to approve Minutes
 * Motion: That the minutes posted for [February 25, 2026](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes20260225) be approved.
-* Moved: Simo. Seconded: Hamish. URL needs to be updated. No abstentions or objections. Minutes approved.
+* Moved: Simo. Seconded: Hamish. No abstentions, objections or comments. Minutes approved.
 
 
 ## PKCS#11 v3.2
@@ -45,7 +45,16 @@
 * Add parameter set attributes to mechanism spec
 #74 https://github.com/oasis-tcs/pkcs11/pull/74 (Simo)
   * Decided not to put parameter sets for EC. what should we put in there for EC? that would be a follow-up.  RSA also won't apply. 
+    * Simo moves to merge this change. Aaron seconds. No abstentions, objections or comments. Bob merged.
 
+* Add object classification and update refs
+#72 https://github.com/oasis-tcs/pkcs11/pull/72 (Simo)
+  * We reviewed in the meeting. 
+  * Simo moves to merge. Hamish seconds. No abstentions, objections or comments. Bob merged.
+
+* Carry Over: SHAKE consistency
+https://github.com/oasis-tcs/pkcs11/issues/47 (Simo)
+  * Simo was unclear why this was assigned to him.  The open action item is for someone to verify if we have fixed this already or not.  Comment came from public comment for v3.2 standard.  We may have addressed it, in which case we should connect to the PR that covered this (or duplicate issue).  If we have not addressed it, we should look at this and see if we should address it.  Bob is going to pick it up.
 
 * Add support for Composite Signatures in PKCS11v3.3
 https://github.com/oasis-tcs/pkcs11/issues/34 (PR 68) (John Gray)
@@ -56,78 +65,48 @@ https://github.com/oasis-tcs/pkcs11/issues/34 (PR 68) (John Gray)
    * there is at least one remaining comment that needs to be addressed before we can merge.  We will need prose that this is only guaranteed to apply to MLDSA.
 
 * The CKA_OBJECT_VALIDATION_FLAGS is CK_FLAGS type, but a footnote 12, which talks about CK_FALSE` type
-https://github.com/oasis-tcs/pkcs11/issues/33 (PR 78)
-  * Dieter moves to merge
-  * Simo seconds
 
-* Missing description of CKA_ENCAPSULATE_TEMPLATE / CKA_DECAPSULATE_TEMPLATE
-https://github.com/oasis-tcs/pkcs11/issues/13 (Simo) (PR 71)
-  * When you want to read from the template, you need to know how much memory you need to store these values. Maybe we could return a correctly sized buffer, then when return the space.  This may simplify things like memory alignment. Could help prevent a race condition. If buffer is too small, we have an error for that.
-  * Simo moved back to in progress and will address the comments.
 
-* Definition of CKA_ENCAPSULATE_TEMPLATE and CKA_DECAPSULATE_TEMPLATE missing CKF_ARRAY_ATTRIBUTE ?
-https://github.com/oasis-tcs/pkcs11/issues/64 (Simo)
-  * Dieter moved to merge this change in. Simo seconded. No objections, abstenions or comments. Bob is going to merge.
-  * request from Simo to only put PRs in "in review"
-  * merged
-
-* Add CKR_SIGNATURE_LEN_RANGE for C_VerifySignatureInit
-https://github.com/oasis-tcs/pkcs11/pull/73 (Simo) (issue #14)
-  * Simo moves to merge
-  * Dieter seconds
-  * merged
 
 
 
 ### In Progress
 
-- no time to go over the remaining in progress, deferred
+## To-Do
+* Deprecate old "historical" mechanisms.
+https://github.com/oasis-tcs/pkcs11/issues/79 (TBD)
+  * where did this come from? Prior meeting "new business" - should we remove from header files? This is just a new business topic, what might deprecation look like? Bob can lock down old identifiers
+  * Valerie will take a first stab at a high level proposal and options.
 
-* Add Support for Composite KEM in PKCS11v3.3
-https://github.com/oasis-tcs/pkcs11/issues/35 (John Gray)
+* Add missing encapsulation template attributes
+#71 (Simo)
+  * Darren provided feedback, moved to "in review" for next meeting.
 
-* Addressing the need to query the list of parameter set supported by a mechanism
-https://github.com/oasis-tcs/pkcs11/issues/67 (Simo)
-  * 
-
-* Add parameter set attributes to mechanism spec
-#74 https://github.com/oasis-tcs/pkcs11/pull/74 (Simo)
-
-  * Clarification about Storage Objects category
-https://github.com/oasis-tcs/pkcs11/issues/53 (Simo)
-
-
-* Carry Over: SHAKE consistency [#47](https://github.com/oasis-tcs/pkcs11/issues/47) (maybe Simo? )
-  * 
-
-* Public Comment - Tomas Gustavsson - ML-KEM key type has no recommendations
-[#43](https://github.com/oasis-tcs/pkcs11/issues/43) (Needs discussion)
-  * 
-
-
-* The CKA_OBJECT_VALIDATION_FLAGS is CK_FLAGS type, but a footnote 12, which talks about CK_FALSE` type
-[#33](https://github.com/oasis-tcs/pkcs11/issues/33) (Dieter)
-  * 
-
-* C_VerifySignatureInit() should be allowed to return CKR_SIGNATURE_LEN_RANGE
-https://github.com/oasis-tcs/pkcs11/issues/14 (SImo)
+* The C_AsyncJoin return parameters ulData
+https://github.com/oasis-tcs/pkcs11/issues/50 (Jonathan)
+  * Jonathan has an idea/ just needs to sort out pull requests.
 
 * Carry over: Cross Version Compatibility Approach
-[#45](https://github.com/oasis-tcs/pkcs11/issues/45) (Tim & Hamish)
-  * 
-
-The C_AsyncJoin return parameters ulData #50 (Bob - reassign to Jonathan)
-  * 
-
-Carry Over: Add C_SetPINUser as well #46 (Tim)
-  * 
-
-The CKA_OBJECT_VALIDATION_FLAGS is CK_FLAGS type, but a footnote 12, which talks about CK_FALSE` type
-https://github.com/oasis-tcs/pkcs11/issues/33 (Dieter)
-   * 
+https://github.com/oasis-tcs/pkcs11/issues/45 (Hamish)
+  * No update.
 
 ## (time permitting) Classification non-prioritized issues for 3.3
-* Reviewed some non-priority issues and gave them priorities
+* CKA_UNIQUE_ID should be noted in the objects section
+https://github.com/oasis-tcs/pkcs11/issues/70 (Simo)
+  * Fixed as part of earlier pull request. Simo will be sure to link them.
+
+* Single-step functions in PKCS#11
+https://github.com/oasis-tcs/pkcs11/issues/84 (Dieter)
+   * Giving a priority so we can discuss at a future meeting with Dieter. 
+
+* Public Comment - Tomas Gustavsson - ML-KEM key type has no recommendations
+https://github.com/oasis-tcs/pkcs11/issues/43
+   * Bob will explore
+
+* Discovering size of ciphertext buffer for C_Encapsulate
+https://github.com/oasis-tcs/pkcs11/issues/15
+  * Bob thinks this is good to solve, assigning to Simo. 
+  
 
 
 
