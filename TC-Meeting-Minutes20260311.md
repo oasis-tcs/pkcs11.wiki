@@ -2,7 +2,7 @@
 
 ##  Meeting commenced 1:05 PM PT
 * Roll call taken by Valerie F, quorum achieved.
-* Valerie F. took minutes though 1:53PM, Simo completed the minutes.
+* Valerie F. took minutes though 
 
 ## Attendance
 * Attendance: 
@@ -29,12 +29,12 @@
 
 ### Motion to approve Minutes
 * Motion: That the minutes posted for [February 25, 2026](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes20260225) be approved.
-* Moved: Simo. Seconded: Joe Livingston. URL needs to be updated. No abstentions or objections. Minutes approved.
+* Moved: Simo. Seconded: Hamish. URL needs to be updated. No abstentions or objections. Minutes approved.
 
 
 ## PKCS#11 v3.2
 * Items tracked in [3.2 Work Items](https://github.com/orgs/oasis-tcs/projects/14/views/4)
-* Valerie: Submitted JIRA to start the special majority vote.
+* Valerie: A ballot was open just to committee. this was not what Valerie expected, was expecting special majority vote for full OASIS membership.  7/11 have voted. valerie believes this is an invalid ballot, Valerie will follow-up with OASIS admin. This ballot was also open before Valerie confirmed roster updates for who could and could not vote (last week). 
 
 
 ## PKCS#11 v3.3
@@ -42,11 +42,10 @@
 
 
 ### In Review
-* CKM_ML_DSA_EXTERNAL_MU value needs to be defined
-https://github.com/oasis-tcs/pkcs11/issues/58 ( Hamish/ Bob)
-  * this is basically allocating the identifiers.   Any questions or concerns? Question from Simo - does this update the headers? this will assign the identifiers, can be wrapped after Bob ties off 3.2 header files.
-   * Hamish moves. Simo seconded.  Valerie asked for clarification on the 3.2 branch of header files. They have already been branched. No other comments, objections or abstentions. Merge approved.
-   * Bob merged.
+* Add parameter set attributes to mechanism spec
+#74 https://github.com/oasis-tcs/pkcs11/pull/74 (Simo)
+  * Decided not to put parameter sets for EC. what should we put in there for EC? that would be a follow-up.  RSA also won't apply. 
+
 
 * Add support for Composite Signatures in PKCS11v3.3
 https://github.com/oasis-tcs/pkcs11/issues/34 (PR 68) (John Gray)
