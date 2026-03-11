@@ -104,10 +104,11 @@ https://github.com/oasis-tcs/pkcs11/issues/16
 
 * CKA_PUBLIC_CRC64_VALUE and ECC keys
 https://github.com/oasis-tcs/pkcs11/issues/18 
-   * Jonathan opened this issue.  We don't have a definition for how to generate value for ECC. Should be a small change.  bob assigning to Jonathan for a proposal
+   * Jonathan opened this issue.  We don't have a definition for how to generate value for ECC. Should be a small change.  bob assigning to Jonathan for a proposal. It is well defined.
 
 * Propose adding CI for header file modifications
 https://github.com/oasis-tcs/pkcs11/issues/36 
+  
 
   
 
@@ -116,16 +117,15 @@ https://github.com/oasis-tcs/pkcs11/issues/36
 
 
 ## Next Meeting
-* moved to set next meeting for March 11th, 2026. Seconded:  No objections, abstentions, or comments. Meeting date set.
-    * Jonathan moves
-    * Michael seconds
+* Jonathan moved to set next meeting for March 25, 2026. Seconded:Aaron  No objections, abstentions, or comments. Meeting date set. 
+    * 
 
 ## Call for Late Arrivals
-  * Jonathan
+  * none.
 
 ## Motion to Adjourn
 * Motion: That the meeting be adjourned.
-* Moved: Hamish. Seconded: Simo. No objections, abstentions, or comments. Meeting adjourned.
+* Moved: Valerie. Seconded: Jonathan. No objections, abstentions, or comments. Meeting adjourned.
 * Meeting Adjourned 2:03 PM PT.
 
 ## Quick Links
