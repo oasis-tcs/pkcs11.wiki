@@ -56,16 +56,7 @@
 https://github.com/oasis-tcs/pkcs11/issues/47 (Simo)
   * Simo was unclear why this was assigned to him.  The open action item is for someone to verify if we have fixed this already or not.  Comment came from public comment for v3.2 standard.  We may have addressed it, in which case we should connect to the PR that covered this (or duplicate issue).  If we have not addressed it, we should look at this and see if we should address it.  Bob is going to pick it up.
 
-* Add support for Composite Signatures in PKCS11v3.3
-https://github.com/oasis-tcs/pkcs11/issues/34 (PR 68) (John Gray)
-   * John fixed the upper case concerns, and another issue was raised for a pre-hash. John thinks we may need it? Composites are pre-hash algorithms. Question from Bob - were they removed on purpose? John noted that there may be a need to allow a pre-hash to be passed in, it would be more efficient.  That could be a follow-on, may be a different mechanism.  Bob noted we did a separate mechanism for DSA, John noted he could follow that. Either we add a new parameter, or another mechanism.
-   * If IETF defines the entire set, then how does passing in the hash help? instead of passing entire data, you could pass in just the hash.  If you put the hash name in the mechanism, it implies one thing in the rest of the standard. We want to be sure we don't create additional confusion.
-   * Longer discussion on parameter vs mechanism, and values from IETF.
-   * Bob proposing we accept this work as it is, and follow up with another proposal for the already hashed data.   The hashed versions of MLDSA are explicitly in the spec.
-   * there is at least one remaining comment that needs to be addressed before we can merge.  We will need prose that this is only guaranteed to apply to MLDSA.
-
-* The CKA_OBJECT_VALIDATION_FLAGS is CK_FLAGS type, but a footnote 12, which talks about CK_FALSE` type
-
+*
 
 
 
@@ -107,8 +98,18 @@ https://github.com/oasis-tcs/pkcs11/issues/43
 https://github.com/oasis-tcs/pkcs11/issues/15
   * Bob thinks this is good to solve, assigning to Simo. 
   
+* It is not very clear form spec what mechanisms support which Multi-Message operations
+https://github.com/oasis-tcs/pkcs11/issues/16
+   * Could API be completely ignored? could be useless. close issue, per update in ticket.
 
+* CKA_PUBLIC_CRC64_VALUE and ECC keys
+https://github.com/oasis-tcs/pkcs11/issues/18 
+   * Jonathan opened this issue.  We don't have a definition for how to generate value for ECC. Should be a small change.  bob assigning to Jonathan for a proposal
 
+* Propose adding CI for header file modifications
+https://github.com/oasis-tcs/pkcs11/issues/36 
+
+  
 
 
 ## New Business
