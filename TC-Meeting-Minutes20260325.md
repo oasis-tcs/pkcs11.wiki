@@ -6,7 +6,7 @@
 
 ## Attendance
 * Attendance: 
-  * Valerie Fenwick, 
+  * Valerie Fenwick, Dieter Bong, Hamish Cameron, Aaron Curley, John Gray, Deepak Kumar Gupta, Darren Johnson, Richard Kettlewell, Joe Livingston, Michael Markowitz, Scott Marshall, Bob Relyea, Jonathan Schulze-Hewett, Simo Sorce
 
 ## Proposed agenda
 * Roll call
@@ -19,6 +19,7 @@
   * To Do
   * (time pending/motivated TC member) Review non-prioritized issues
 * New Business
+  * ICMC next month - who's going?
 * Next Meeting
 * Call for late arrivals
 * Adjourn
