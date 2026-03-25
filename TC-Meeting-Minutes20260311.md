@@ -2,11 +2,11 @@
 
 ##  Meeting commenced 1:05 PM PT
 * Roll call taken by Valerie F, quorum achieved.
-* Valerie F. took minutes though 
+* Valerie F. took minutes 
 
 ## Attendance
 * Attendance: 
-  * Valerie Fenwick,
+  * Valerie Fenwick, Hamish Cameron, Aaron Curley, Darren Johnson, Joe Livingston, Michael Markowitz, Scott Marshall, Bob Relyea, Jonathan Schulze-Hewett, Simo Sorce
 
 ## Proposed agenda
 * Roll call
@@ -117,7 +117,7 @@ https://github.com/oasis-tcs/pkcs11/issues/36
 
 
 ## Next Meeting
-* Jonathan moved to set next meeting for March 25, 2026. Seconded:Aaron  No objections, abstentions, or comments. Meeting date set. 
+* Jonathan moved to set next meeting for March 25, 2026. Seconded: Aaron  No objections, abstentions, or comments. Meeting date set. 
     * 
 
 ## Call for Late Arrivals
@@ -126,7 +126,7 @@ https://github.com/oasis-tcs/pkcs11/issues/36
 ## Motion to Adjourn
 * Motion: That the meeting be adjourned.
 * Moved: Valerie. Seconded: Jonathan. No objections, abstentions, or comments. Meeting adjourned.
-* Meeting Adjourned 2:03 PM PT.
+* Meeting Adjourned 1:58 PM PT.
 
 ## Quick Links
 * [Main Meeting Minutes Page](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes)
