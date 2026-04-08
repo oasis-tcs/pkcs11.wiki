@@ -35,7 +35,7 @@
 
 ## PKCS#11 v3.2
 * Items tracked in [3.2 Work Items](https://github.com/orgs/oasis-tcs/projects/14/views/4)
- * Public review open again, TC SMV passed. 
+ *  
 
 
 ## PKCS#11 v3.3
@@ -53,13 +53,6 @@ https://github.com/oasis-tcs/pkcs11/issues/34
   * PR https://github.com/oasis-tcs/pkcs11/pull/68
   * Pre-merge checks failed. John will take a look. hopefully he can run the checks himself in advance.
 
-* Add missing encapsulation template attributes #71 (Simo)
-  * Darren's comments were addressed. Simo moved to merge, Darren seconded. No objections, abstentions or comments. Bob merged.
-
-* Remove "without hashing" from description of hss xmss xmssmt
-#90 (Dieter)
-   *  Straight forward, no merges.  Dieter moves to merge, Simo seconded. No abstentions, objections or comments. Bob merged.
-
 
 
 
@@ -67,14 +60,13 @@ https://github.com/oasis-tcs/pkcs11/issues/34
 
 * Add Support for Composite KEM in PKCS11v3.3
 https://github.com/oasis-tcs/pkcs11/issues/35 (John Gray)
-  * could undo both signature & kem to put in separate branches. This is the first time submitted for review. There is a pull request
-  * https://github.com/oasis-tcs/pkcs11/pull/91 - needed to be prioritized and add to our board.   Valerie to ask for access for Aaron and John so they can run
+  * 
 
 ## To-Do
 
 * Outdated key sizes for operation in FIPS mode
 https://github.com/oasis-tcs/pkcs11/issues/80 (Dieter)
-  * 186-4 may be come 186-5.  Could we instead point to FIPS-140-3? Or point to general standards and remove all of the specifics.  Dieter will make an update with generic language and open a pull-request. Please review.
+  * 
 
 * no updates on any of the other to-dos.
 
@@ -87,13 +79,10 @@ https://github.com/oasis-tcs/pkcs11/issues/36
   
 
 ## New Business
-  * ICMC next month
-    * Simo, Bob, Valerie, John Gray, Joe L is a maybe.
-    * Meeting will be April 22 4PM ET, Valerie & Bob will see if we can find a place to meet & host the meeting.
-
+  * 
 
 ## Next Meeting
-* John G.  moved to set next meeting for April 8, 2026. Seconded: Dieter No objections, abstentions, or comments. Meeting date set. 
+*   moved to set next meeting for April , 2026. Seconded: No objections, abstentions, or comments. Meeting date set. 
   
 
 ## Call for Late Arrivals
@@ -101,7 +90,7 @@ https://github.com/oasis-tcs/pkcs11/issues/36
 
 ## Motion to Adjourn
 * Motion: That the meeting be adjourned.
-* Moved: Jonathan . Seconded: Simo. No objections, abstentions, or comments. Meeting adjourned.
+* Moved: . Seconded:. No objections, abstentions, or comments. Meeting adjourned.
 * Meeting Adjourned 1:42 PM PT.
 
 ## Quick Links
