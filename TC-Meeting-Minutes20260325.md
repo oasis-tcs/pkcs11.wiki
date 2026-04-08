@@ -29,7 +29,7 @@
 * Moved: John G. Seconded: Jonathan. No comments, objections, or abstentions. Agenda approved.
 
 ### Motion to approve Minutes
-* Motion: That the minutes posted for [March 11, 2026](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes20260325) be approved.
+* Motion: That the minutes posted for [March 11, 2026](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes20260311) be approved.
 * Moved: Hamish. Seconded: John G. No abstentions, objections or comments. Minutes approved.
 
 
