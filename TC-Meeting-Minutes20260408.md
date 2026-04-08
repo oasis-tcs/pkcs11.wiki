@@ -19,7 +19,7 @@
   * To Do
   * (time pending/motivated TC member) Review non-prioritized issues
 * New Business
- 
+  * High level proposal: Reorganize Mechanism section of document based on type (for example, Symmetric, Signature, etc) (Simo)
 * Next Meeting
 * Call for late arrivals
 * Adjourn
@@ -79,7 +79,7 @@ https://github.com/oasis-tcs/pkcs11/issues/36
   
 
 ## New Business
-  * 
+  * High level proposal: Reorganize Mechanism section of document based on type (for example, Symmetric, Signature, etc) (Simo)
 
 ## Next Meeting
 *   moved to set next meeting for April , 2026. Seconded: No objections, abstentions, or comments. Meeting date set. 
