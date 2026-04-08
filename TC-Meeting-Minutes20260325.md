@@ -44,9 +44,6 @@
 
 ### In Review
 
-* Carry Over: SHAKE consistency
-https://github.com/oasis-tcs/pkcs11/issues/47 (Bob)
-  * 
 
 * Add support for Composite Signatures in PKCS11v3.3 (John G)
 https://github.com/oasis-tcs/pkcs11/issues/34
@@ -58,7 +55,7 @@ https://github.com/oasis-tcs/pkcs11/issues/34
 
 * Remove "without hashing" from description of hss xmss xmssmt
 #90 (Dieter)
-   *  Straight forward, no merges.  Dieter moves to merge, Simo seconded. No abstentions, objections or comments. Bob merged.
+   *  Straight forward, no conflicts.  Dieter moves to merge, Simo seconded. No abstentions, objections or comments. Bob merged.
 
 
 
