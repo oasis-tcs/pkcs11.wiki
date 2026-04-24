@@ -6,7 +6,7 @@
 
 ## Attendance
 * Attendance: 
-  * Valerie Fenwick, Aaron Curley, John Gray, Richard Kettlewell, Bob Relyea, Simo Sorce
+  * Valerie Fenwick, Aaron Curley, John Gray, Richard Kisley (observer), Bob Relyea, Simo Sorce
 
 ## Proposed agenda
 * Roll call
