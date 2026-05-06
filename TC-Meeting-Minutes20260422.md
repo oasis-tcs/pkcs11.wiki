@@ -1,7 +1,7 @@
 # April 22, 2026 Meeting Minutes
 
 ##  Meeting commenced 4:32 PM ET
-* Roll call taken by , quorum achieved.
+* Roll call taken by Valerie, quorum achieved.
 * Valerie F. took minutes 
 
 ## Attendance
