@@ -6,7 +6,7 @@
 
 ## Attendance
 * Attendance: 
-  * Valerie Fenwick, Aaron Curley, John Gray, Richard Kisley (observer), Bob Relyea, Simo Sorce
+  * Valerie Fenwick, Aaron Curley, John Gray, Richard Kisley (observer), Bob Relyea, Simo Sorce, Hamish Cameron, Deepak Kumar Gupta, Tim Hudson, Richard Kettlewell, Michael Markowitz, Scott Marshall, Jonathan Schulze-Hewett
 
 ## Proposed agenda
 * Roll call
@@ -47,19 +47,19 @@
 * Add Support for Composite KEM in PKCS11v3.3
 https://github.com/oasis-tcs/pkcs11/issues/35 (John)
   * John fixed Dieter's typos
-  * John moved to merge. Simo seconded. ..Merge approved.
+  * John moved to merge. Simo seconded. Merge approved.
     * Comment - needs to be rebased.  Once John rebases, then Bob can merge.
 
 * Need to run the release script on the identifier database before we mark any 3.2 tags approved.
 https://github.com/oasis-tcs/pkcs11/issues/81 (Bob)
-  * Bob moved to merge. Hamish seconded. No object.... Merge approved. Simo merged.
+  * Bob moved to merge. Hamish seconded. No abstentions, objections or comments. Merge approved. Simo merged.
 
 * Update KMAC heading to level 2 https://github.com/oasis-tcs/pkcs11/pull/92
-  * Simo moves to merge. John G seconded.  ... Merge approved. Simo merged.
+  * Simo moves to merge. John G seconded.  No abstentions, objections or comments. Merge approved. Simo merged.
 
 * Fix pub artifacts #97 https://github.com/oasis-tcs/pkcs11/pull/97 (Simo)
    * Job in GH that was not working correctly. 
-   * Simo moved to merge. John G seconded.  ... Merge approved. Simo merged.
+   * Simo moved to merge. John G seconded.  No abstentions, objections or comments. Merge approved. Simo merged.
 
 
 ### In Progress
