@@ -83,8 +83,16 @@ https://github.com/oasis-tcs/pkcs11/issues/47
 * Editorial issues in section "Composite Signature"
 https://github.com/oasis-tcs/pkcs11/issues/100 (John G)
   * Taking a pass at this, need to fix fork. should we have 2 tables? or a note in the table? John will update the note.
+
 ## (time permitting) Classification non-prioritized issues for 3.3
-* No non-prioritized mechanisms.
+* Embed graph images as source files
+https://github.com/oasis-tcs/pkcs11/issues/76 (Tim/Simo)
+  * Tim set up one example of how to do this with Mermaid.  Should we do this for all of our images?  should we also still integrate .png? 
+  * Tim has some ideas, he will work offline with Simo.
+
+* Additional SLH-DSA Parameter Sets for Limited-Signature Use Cases
+https://github.com/oasis-tcs/pkcs11/issues/105. 
+  * assigned to Dieter.
   
 
 ## New Business
@@ -94,7 +102,7 @@ https://github.com/oasis-tcs/pkcs11/issues/100 (John G)
 
 
 ## Next Meeting
-*  moved to set next meeting for, 2026, starting at 1PM PT. Seconded: . No objections, abstentions, or comments. Meeting date set.
+*  Bob moved to set next meeting for Jun 3, 2026, starting at 1PM PT. Seconded: Simo. No objections, abstentions, or comments. Meeting date set.
   
   
 
@@ -103,8 +111,8 @@ https://github.com/oasis-tcs/pkcs11/issues/100 (John G)
 
 ## Motion to Adjourn
 * Motion: That the meeting be adjourned.
-* Moved: Hamish. Seconded: Jonathan. No objections, abstentions, or comments. Meeting adjourned.
-* Meeting Adjourned
+* Moved: Hamish. Seconded: John G/Michael. No objections, abstentions, or comments. Meeting adjourned.
+* Meeting Adjourned 1:50PM PT
 
 ## Quick Links
 * [Main Meeting Minutes Page](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes)
