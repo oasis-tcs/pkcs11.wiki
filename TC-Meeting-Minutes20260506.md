@@ -6,7 +6,7 @@
 
 ## Attendance
 * Attendance: 
-  * Valerie Fenwick, 
+  * Valerie Fenwick, Dieter Bong, Hamish Cameron, Tony Cox, John Gray, Deepak Kumar Gupta, Tim Hudson, Darren Johnson, Michael Markowitz, Scott Marshall, Bob Relyea, Simo Sorce
 
 ## Proposed agenda
 * Roll call
@@ -35,7 +35,7 @@
 
 ## PKCS#11 v3.2
 * Items tracked in [3.2 Work Items](https://github.com/orgs/oasis-tcs/projects/14/views/4)
- * 
+ * pending completion of last review.
 
 
 ## PKCS#11 v3.3
@@ -49,14 +49,14 @@ https://github.com/oasis-tcs/pkcs11/issues/35 (John)
   * Simo had a question about the access in 10.1 / combiner function. The shared secret would be the output. Simo is happy with that. 
   * Want to be sure we are following NIST guidelines, seems like we are.
   * John has cleaned up conflicts seen last week.
-  * John G moved to merg. Simo seconded. No objections, .... . Approved. Bob squashed & merged.
+  * John G moved to merg. Simo seconded. No abstentions, objections or comments. Approved. Bob squashed & merged.
 
 * Brief new business discussion (noted below) 
 
 * Outdated key sizes for operation in fips mode #102 https://github.com/oasis-tcs/pkcs11/pull/102
   * Dieter removed outdated sections, that were pointing to a mix of 186-2 and -4. now consistent. Removed sections marked 186-4 with keysizes for DSA/RSA/DCSA.  There may be some additional clerical edits needed. Simo noted that the latest is -5.  Right now Dieter was making everything consistent with -4, it is a separate issue for -5
   * PR 103 needs to go first. 
-  * Simo moved to merge, Dieter seconded. No objections, a... Approved. Bob squashed & merged.
+  * Simo moved to merge, Dieter seconded. NNo abstentions, objections or comments. Approved. Bob squashed & merged.
 
 * Fix "the active signing operation is terminated" in C_Verify[Signature]
 #104 (dieter)
@@ -97,8 +97,8 @@ https://github.com/oasis-tcs/pkcs11/issues/105.
 
 ## New Business
 * New business handled while reviewing PR 102 and 103.
-* Motion from Dieter to make Simo co-editor.  Bob seconded. Simo accepts. No ... Simo is now the co-editor.
-* Valerie moves that non-material editorial and infrastructure changes will not need to come to a meeting for review. Hamish seconded. No.. Motion passed.
+  * Motion from Dieter to make Simo co-editor.  Bob seconded. Simo accepts. No abstentions, objections or comments. Simo is now the co-editor.
+  * Valerie moves that non-material editorial and infrastructure changes will not need to come to a meeting for review. Hamish seconded. No abstentions, objections or comments. Motion passed.
 
 
 ## Next Meeting
