@@ -1,7 +1,7 @@
 # June 17, 2026 Meeting Minutes
 
 ##  Meeting commenced 
-* Roll call taken by Bob, quorum achieved.
+* Roll call taken by Robert Relyea, quorum achieved.
 * Aaron Curley took minutes.
 
 ## Attendance
@@ -34,31 +34,31 @@
 
 ### Motion to approve Agenda
 * Motion: That the agenda for this meeting be approved.
-* Moved:  NAME, Seconded: NAME.  No comments, objections, or abstentions. Agenda approved.
-Motion to approve agenda: Simo S
-Second: Hamish
-No objections. Approved
+* Moved:  Hamish Cameron, Seconded: Simo S.  No comments, objections, or abstentions. Agenda approved.
 
 ### Motion to approve Minutes
 * Motion: That the minutes posted for [June 03 2026](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes20260603) be approved.
 Simo S
-* Moved:  NAME, Seconded: NAME. No abstentions, objections or comments. Minutes approved.
-Hamish
-No objections. Approved
+* Moved:  Simo S, Seconded: Hamish Cameron. No abstentions, objections or comments. Minutes approved.
 
 ## PKCS#11 v3.2
-* 
-
+* It's done/official!
 
 ## PKCS#11 v3.3
   * In Review  
     - No items in review
   * In Progress
-    - 
+    - #86: `C_Encapsulate` spec issue ticket. Simo volunteered.
+    - #101: Historical mechanisms: PR still in need of a reviewer. Robert R asked that the WG prioritize a review.
+    - #108: `C_EncapsulateKey` output convention clarification change.
+       - Motion: Accept and merge PR to the spec.
+         Moved:  Simo S, Seconded: Aaron Curley. No comments, objections, or abstentions. PR merged. In progress associated issue also closed.
   * To Do
-    - No discussion.
+    - Robert R asked for passing updates on a few tickets
+      - Old mechanism deprecation plan / work: No update
+      - Simo was unassigned from 
   * (time pending/motivated TC member) Review non-prioritized issues
-    - No discussion.
+    - Consideration of deprecating with intent to remove `C_GetFunctionList`
      
 * New Business
   * 
