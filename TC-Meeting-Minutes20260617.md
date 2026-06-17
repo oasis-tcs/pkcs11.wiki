@@ -8,6 +8,24 @@
 * Attendance: 
   * 
 
+## Proposed agenda
+* Roll call
+* Review / approval of the agenda
+* Approve Minutes (April 22, 2026)
+* PKCS#11 v3.2
+* PKCS#11 v3.3
+  * In Review
+  * In Progress
+  * To Do
+  * (time pending/motivated TC member) Review non-prioritized issues
+* New Business
+  * 
+* Next Meeting
+* Call for late arrivals
+* Adjourn
+
+## Meeting Notes:
+
 ### Motion to approve Agenda
 * Motion: That the agenda for this meeting be approved.
 * Moved:  NAMR, Seconded: NAME.  No comments, objections, or abstentions. Agenda approved.
