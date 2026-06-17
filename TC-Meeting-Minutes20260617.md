@@ -59,21 +59,21 @@ Simo S
       - Simo was unassigned from 
   * (time pending/motivated TC member) Review non-prioritized issues
     - Consideration of deprecating with intent to remove `C_GetFunctionList`
+      - Discussed briefly. Robert R added comment tracking additional consideration.
      
 * New Business
-  * 
-
+  * No new business.
 
 ## Next Meeting
-*  NAME moved to set next meeting for DATE, 2026, starting at 1PM PT. Seconded: NAME No objections, abstentions, or comments. Meeting date set.
+* Simo S moved to set next meeting for July 1st, 2026, starting at 1PM PT. Seconded: Aaron Curley. No objections, abstentions, or comments. Meeting date set.
 
 ## Call for Late Arrivals
-  * 
+* None.
 
 ## Motion to Adjourn
 * Motion: That the meeting be adjourned.
-* Moved: NAME. Seconded: NAME. No objections, abstentions, or comments.
-* Meeting Adjourned TIME PM PT
+* Moved: Simo S. Seconded: Robert R. No objections, abstentions, or comments.
+* Meeting Adjourned TIME 1:20PM PT.
 
 ## Quick Links
 * [Main Meeting Minutes Page](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes)
