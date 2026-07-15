@@ -33,25 +33,25 @@
 * Moved:, Seconded:. No abstentions, objections or comments. Minutes approved.
 
 ### PKCS#11 v3.2
-  * Update (Valerie)
-    - It's done!
+* Update (Valerie)
+  - It's done!
 
 ### PKCS#11 v3.3
-  * In Review  
-    - 
+* In Review  
+  - 
      
-  * In Progress
-    - 
+* In Progress
+  - 
 
-  * To Do
-    - 
+* To Do
+  - 
 
 
-  * (time pending/motivated TC member) Review non-prioritized issues
-    - 
+* (time pending/motivated TC member) Review non-prioritized issues
+  - 
      
 ### New Business
-  * 
+ * 
 
 ### Next Meeting
 * Motion: Set next meeting for July 29, 2026, starting at 1PM PT.
