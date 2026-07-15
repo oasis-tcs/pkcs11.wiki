@@ -34,21 +34,21 @@
 
 ### PKCS#11 v3.2
 * Update (Valerie)
-  - It's done!
+  * It's done!
 
 ### PKCS#11 v3.3
 * In Review  
-  - 
+  * 
      
 * In Progress
-  - 
+  * 
 
 * To Do
-  - 
+  * 
 
 
 * (time pending/motivated TC member) Review non-prioritized issues
-  - 
+  * 
      
 ### New Business
  * 
