@@ -50,21 +50,21 @@
   * (time pending/motivated TC member) Review non-prioritized issues
     - 
      
-* New Business
+### New Business
   * 
 
-## Next Meeting
+### Next Meeting
 * Motion: Set next meeting for July 29, 2026, starting at 1PM PT.
 * Moved:. Seconded:. No objections, abstentions, or comments. Meeting date set.
 
-## Call for Late Arrivals
+### Call for Late Arrivals
 *.
 
-## Motion to Adjourn
+### Motion to Adjourn
 * Motion: That the meeting be adjourned.
 * Moved:. Seconded:. No objections, abstentions, or comments.
 * Meeting Adjourned 1:26 PM PT.
 
-## Quick Links
+### Quick Links
 * [Main Meeting Minutes Page](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes)
 * [Main PKCS11 Wiki Page](https://github.com/oasis-tcs/pkcs11/wiki)
