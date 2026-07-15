@@ -58,7 +58,7 @@
 * Moved:. Seconded:. No objections, abstentions, or comments. Meeting date set.
 
 ### Call for Late Arrivals
-*.
+* 
 
 ### Motion to Adjourn
 * Motion: That the meeting be adjourned.
