@@ -65,33 +65,28 @@ https://github.com/oasis-tcs/pkcs11/issues/76.
   * Closed #98 (OASIS responded)
   * Better define 'big integer' #116
     * Can we represent 0 as 0 ? yes. what about sw that imports non-minimized ? what if 00 as first byte.
-
-* What do we need to complete before we declare 3.3 complete?
-  * Big drivers:
-    * external mu (done)
-    * composite mechanisms (done)
-    * SHAKE fixes (done)
-    * Composite Signatures
-      * Still waiting on IETF to tie off
-    * SLH-DH - waiting on NIST
-    * Step-wise functions (to-do)
-  * Next meeting - let's nominate things that are high priority, what we will hold the spec for.  Valerie to send an email. 
-    * Other changes welcome, still, but we will not hold the spec for anything that is not high priority.
+    * But empty is not 0.  Maybe we specify? Seems like we may need more clarity.  Moving to 3.3 board, and Richard will pick up
+  * Introduction of timestamp attribute for object creation #118 (Darren)
+    * Timestamp could add clarity. Only tokens with clocks could add it. What would the format look like? There could be a lot of ways to look at this. what will the timestamp say - when it was created? when it appeared on the token? Many things to consider
+      * Bob recommends adding thoughts, concerns, etc to the issue to help us focus our discussion for next meeting.  Darren has enough feedback he can get started on this.
+ 
      
 ### New Business
+ * Darren and Dieter requested a LOA through Sept 01.
+   * Valerie moves. Hamish seconds. No abstentions, objections or comments. Motion passes.
 
 
 ### Next Meeting
-* Motion: Set next meeting for  2026, starting at 1PM PT.
-* Moved:. Seconded:. No objections, abstentions, or comments. Meeting date set.
+* Motion: Set next meeting for August 26, 2026, starting at 1PM PT.
+* Moved: Valerie. Seconded: Simo. No objections, abstentions, or comments. Meeting date set.
 
 ### Call for Late Arrivals
-*. 
+* None
 
 ### Motion to Adjourn
 * Motion: That the meeting be adjourned.
-* Moved:. Seconded:. No objections, abstentions, or comments.
-* Meeting Adjourned 1:25 PM PT.
+* Moved: Hamish. Seconded: Darren. No objections, abstentions, or comments.
+* Meeting Adjourned 1:52 PM PT.
 
 ### Quick Links
 * [Main Meeting Minutes Page](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes)
