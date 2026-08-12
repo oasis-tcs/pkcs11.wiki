@@ -5,7 +5,7 @@
 * Valerie Fenwick took minutes.
 
 ## Attendance
-* Valerie Fenwick, 
+* Valerie Fenwick, Dieter Bong
 * Note: John Gray on LOA
 
 ## Proposed agenda
