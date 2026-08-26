@@ -1,6 +1,6 @@
 # August 26, 2026 Meeting Minutes
 
-## Meeting commenced 1:0 PM PT
+## Meeting commenced 1:01 PM PT
 * Roll call taken by Valerie Fenwick, quorum achieved.
 * Valerie Fenwick took minutes.
 
@@ -65,27 +65,24 @@
     * MLKEM - if it is different enough, could be a different mechanism.
     * how could we do this in a way that is not over complicated.
 
-
-
-
 * Unclassified
   * 
      
 ### New Business
- * 
+ * No time
 
 
 ### Next Meeting
-* Motion: Set next meeting for  2026, starting at 1PM PT.
-* Moved:. Seconded:. No objections, abstentions, or comments. Meeting date set.
+* Motion: Set next meeting for Sept 9, 2026, starting at 1PM PT.
+* Moved: Michael. Seconded: Richad. No objections, abstentions, or comments. Meeting date set.
 
 ### Call for Late Arrivals
 * Aaron
 
 ### Motion to Adjourn
 * Motion: That the meeting be adjourned.
-* Moved:. Seconded:. No objections, abstentions, or comments.
-* Meeting Adjourned 1:52 PM PT.
+* Moved: Simo. Seconded: Michael. No objections, abstentions, or comments.
+* Meeting Adjourned 2:01 PM PT.
 
 ### Quick Links
 * [Main Meeting Minutes Page](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes)
