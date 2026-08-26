@@ -5,7 +5,7 @@
 * Valerie Fenwick took minutes.
 
 ## Attendance
-* Valerie Fenwick, 
+* Valerie Fenwick, Jonathan Schulze-Hewett, Scott Marshall, Bob Relyea
 * Note: John Gray, Darren, Dieter on LOA.
 
 ## Proposed agenda
@@ -26,25 +26,37 @@
 
 ### Motion to approve Agenda
 * Motion: That the agenda for this meeting be approved.
-* Moved:, Seconded:. No comments, objections, or abstentions. Agenda approved.
+* Moved: Michael, Seconded: Hamish. No comments, objections, or abstentions. Agenda approved.
 
 ### Motion to approve Minutes
 * Motion: That the minutes posted for [July 29, 2026](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes20260729) be approved.
-* Moved:. Seconded:. No abstentions, objections or comments. Minutes approved.
+* Moved: Richard. Seconded: Hamish. No abstentions, objections or comments. Minutes approved.
 
 ### PKCS#11 v3.3
 * In Review  
-  * 
+  * Dieter is LOA, so skipping his items. 
+  * Bob's in review needs a bit more work.
+  * CK_Ulong Issue #111
+     * Simo moves to merge. Richard seconds. No abstentions, objections or comments Bob Squashed & merged.
      
 * In Progress
   * 
 
 * To Do
-  * 
+  * No update from Valerie on historical mechanisms, Bob does not have updates. Darren does not have updates. Tim, neither. John G on LOA.
+  * C_GetFunctionList #107
+    * This is deprecation notice only, not actual deprecation. Tim is concerned it could break old stuff that happens to still work. 
+    * could put this in profiles as well - (well, remove it from our profiles). Not recommended for new applications, no specific timeline, non-conformance.  Reassign to Valerie, she will work with Tim on also updating profiles.
+  * Define big integer #116 (Richard)
+    * PR was in "needs classification" board. Simo corrected.
+    * Discussion regarding how this would work in GetAttribute Value.  Concerned about some token implementation differences. It could be unset.  Ideally can be able to tell the difference between "I set it, and it's 0" or "it is unset".  How to detect between a NULL label? the attribute is optional (like for RSA and some tokens). In RedHat token could never NULL.  How do you distinguish empty vs null? 
+  * Introduce Timestamp (issue #118)
+    * This would bring some parity with KMIP.  Reassign to Scott, he can bring over the relevant KMIP definitions.
+ 
  
 
 * (time pending/motivated TC member) Review non-prioritized issues
-  * 
+
 
 
 * Unclassified
@@ -59,7 +71,7 @@
 * Moved:. Seconded:. No objections, abstentions, or comments. Meeting date set.
 
 ### Call for Late Arrivals
-*
+* Aaron
 
 ### Motion to Adjourn
 * Motion: That the meeting be adjourned.
