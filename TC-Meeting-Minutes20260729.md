@@ -5,7 +5,7 @@
 * Valerie Fenwick took minutes.
 
 ## Attendance
-* Valerie Fenwick, Dieter Bong
+* Valerie Fenwick, Dieter Bong, Hamish Cameron, Aaron Curley, Deepak Kumar Gupta, Darren Johnson, Richard Kettlewell, Joe Livingston, Michael Markowitz, Scott Marshall, Bob Relyea, Jonathan Schulze-Hewett, Simo Sorce
 * Note: John Gray on LOA
 
 ## Proposed agenda
@@ -57,8 +57,8 @@ https://github.com/oasis-tcs/pkcs11/issues/76.
  
 
 * (time pending/motivated TC member) Review non-prioritized issues
-  * Deprecate C_GetFunctionList ? #107
-    * Changed to. ....
+  * Deprecate C_GetFunctionList, Issue #107
+    * Changed to todo
 
 
 * Unclassified
