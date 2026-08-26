@@ -49,13 +49,21 @@
     * could put this in profiles as well - (well, remove it from our profiles). Not recommended for new applications, no specific timeline, non-conformance.  Reassign to Valerie, she will work with Tim on also updating profiles.
   * Define big integer #116 (Richard)
     * PR was in "needs classification" board. Simo corrected.
-    * Discussion regarding how this would work in GetAttribute Value.  Concerned about some token implementation differences. It could be unset.  Ideally can be able to tell the difference between "I set it, and it's 0" or "it is unset".  How to detect between a NULL label? the attribute is optional (like for RSA and some tokens). In RedHat token could never NULL.  How do you distinguish empty vs null? 
+    * Discussion regarding how this would work in GetAttribute Value.  Concerned about some token implementation differences. It could be unset.  Ideally can be able to tell the difference between "I set it, and it's 0" or "it is unset".  How to detect between a NULL label? the attribute is optional (like for RSA and some tokens). In RedHat token could never NULL.  How do you distinguish empty vs null?  Tim is happy with proposed changed, but would like to see further clarity.  This would be a great in-person conversation.
+    * Label is not helpful here, not consistently set.  Vendors have added extensions to cover.  May need further work.
+    * Current patch improves on the current situation, not a full solve
+    * Richard moves to merge, Hamish seconds. No abstentions, objections or additional comments Bob Squashed & merged.
+    * Rim will email Valerie details for follow-up issue.
   * Introduce Timestamp (issue #118)
     * This would bring some parity with KMIP.  Reassign to Scott, he can bring over the relevant KMIP definitions.
  
  
 
 * (time pending/motivated TC member) Review non-prioritized issues
+  * PR #00 assigned to John (looks like he raised it) - can discuss next week.
+  * Issue #121 (DHKEM and HPKE) (Simo)
+    * Likely a separate mechanism. Simo will continue to explore.
+
 
 
 
