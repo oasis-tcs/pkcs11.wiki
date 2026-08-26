@@ -57,12 +57,13 @@
   * Introduce Timestamp (issue #118)
     * This would bring some parity with KMIP.  Reassign to Scott, he can bring over the relevant KMIP definitions.
  
- 
 
 * (time pending/motivated TC member) Review non-prioritized issues
   * PR #00 assigned to John (looks like he raised it) - can discuss next week.
   * Issue #121 (DHKEM and HPKE) (Simo)
     * Likely a separate mechanism. Simo will continue to explore.
+    * MLKEM - if it is different enough, could be a different mechanism.
+    * how could we do this in a way that is not over complicated.
 
 
 
