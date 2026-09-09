@@ -63,13 +63,23 @@
 
 
 * (time pending/motivated TC member) Review non-prioritized issues
-  * 
+  * Add support of Chinese cryptographic mechanisms https://github.com/oasis-tcs/pkcs11/issues/119
+    * These are defined in ISO specs.  Valerie will add this to our next meetings as a discussion topic. Whether we want to include these, beyond recommending Vendor Defined Mechanisms.
+  * Add mechanism to be able to perform DHKEM and HPKE https://github.com/oasis-tcs/pkcs11/issues/121 (Simo)
+    * Moved to To-Do
+  * Ability to return the list of attributes for an Object https://github.com/oasis-tcs/pkcs11/issues/129
+    * Valerie just filed. Moved to To-Do.
+  * PR Add SSH key derivation specification- #125 (Simo)
+    * moved to in progress. Simo is requesting reviews.
 
 * Unclassified
   * 
      
 ### New Business
- * 
+ * Scheduling of 3.3 - early review?
+   * When we feel we are nearly done, we will move the spec to committee spec draft.
+   * In GitHub, people can see the work we have already completed.  Less obvious, maybe, because we are not mailing out large word documents.
+   * Current focus is on completing High Priority items, then "ship it"
 
 
 ### Next Meeting
