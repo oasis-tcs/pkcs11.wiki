@@ -80,19 +80,20 @@
    * When we feel we are nearly done, we will move the spec to committee spec draft.
    * In GitHub, people can see the work we have already completed.  Less obvious, maybe, because we are not mailing out large word documents.
    * Current focus is on completing High Priority items, then "ship it"
+   * Completed board: https://github.com/orgs/oasis-tcs/projects/14/views/9
 
 
 ### Next Meeting
-* Motion: Set next meeting for , 2026, starting at 1PM PT.
-* Moved:. Seconded:. No objections, abstentions, or comments. Meeting date set.
+* Motion: Set next meeting for September 23, 2026, starting at 1PM PT.
+* Moved: Dieter. Seconded: Hamish. No objections, abstentions, or comments. Meeting date set.
 
 ### Call for Late Arrivals
-*
+* None
 
 ### Motion to Adjourn
 * Motion: That the meeting be adjourned.
-* Moved:. Seconded:. No objections, abstentions, or comments.
-* Meeting Adjourned 2:01 PM PT.
+* Moved: Simo. Seconded: John G. No objections, abstentions, or comments.
+* Meeting Adjourned 1:56 PM PT.
 
 ### Quick Links
 * [Main Meeting Minutes Page](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes)
