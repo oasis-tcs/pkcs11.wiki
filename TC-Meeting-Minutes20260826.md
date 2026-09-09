@@ -5,7 +5,7 @@
 * Valerie Fenwick took minutes.
 
 ## Attendance
-* Valerie Fenwick, Jonathan Schulze-Hewett, Scott Marshall, Bob Relyea
+* Valerie Fenwick, Jonathan Schulze-Hewett, Scott Marshall, Bob Relyea, Hamish Cameron, Aaron Curley, Tim Hudson, Richard Kettlewell, Joe Livingston, Michael Markowitz, Scott Marshall, Simo SOrce
 * Note: John Gray, Darren, Dieter on LOA.
 
 ## Proposed agenda
@@ -74,7 +74,7 @@
 
 ### Next Meeting
 * Motion: Set next meeting for Sept 9, 2026, starting at 1PM PT.
-* Moved: Michael. Seconded: Richad. No objections, abstentions, or comments. Meeting date set.
+* Moved: Michael. Seconded: Richard. No objections, abstentions, or comments. Meeting date set.
 
 ### Call for Late Arrivals
 * Aaron
