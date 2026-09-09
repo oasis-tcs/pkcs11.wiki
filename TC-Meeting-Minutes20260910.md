@@ -1,6 +1,6 @@
 # Sept 09, 2026 Meeting Minutes
 
-## Meeting commenced 1:01 PM PT
+## Meeting commenced 1:03 PM PT
 * Roll call taken by Valerie Fenwick, quorum achieved.
 * Valerie Fenwick took minutes.
 
@@ -25,7 +25,7 @@
 
 ### Motion to approve Agenda
 * Motion: That the agenda for this meeting be approved.
-* Moved:, Seconded:. No comments, objections, or abstentions. Agenda approved.
+* Moved: Hamish, Seconded: Simo. No comments, objections, or abstentions. Agenda approved.
 
 ### Motion to approve Minutes
 * Motion: That the minutes posted for [August 26 2026](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes20260826) be approved.
