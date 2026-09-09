@@ -42,15 +42,29 @@
     * Big change, Dieter just pushed it last week. Would like some deeper reviews. Doing signature in one single call.
     * Discussion around Digest XOF atomic and other operations.
       * Is this new functionality? or is this just simpler? Idea is it will be simpler.
+      * Discussion around the buffer size and value.
+    * Why do only some functions have atomic? Encapsulate / Decapsulate/ Wrap and Unwrap must be atomic.  double check that no others are missing.
+    * Is there any ambiguity possible? Dieter tried to be clear, but open to feedback.
+    * TC: Take a look and add comments directly to the issue.
      
 * In Progress
-  * 
+  * New functions introduced in PKCS#11 v3.3. (Dieter)
+    * This is a catch all for all new functions added.  Must have for the release.
+ 
 
 * To Do
-  * 
+  * No updates on most to-do
+  * Propose adding CI for header file modifications (Bob)
+    * Bob has started work on this, it is already finding missing things (like return codes section is missing some of the codes!)
+      * Moved to in progress
+  * Historical Functions & C_GetFunctionList deprecation notification (Valerie)
+    * No progress, but thinking of ideas, these are related. 
+    * Bob's CI also works on this document and Profiles. Will send Valerie his findings.
+
 
 * (time pending/motivated TC member) Review non-prioritized issues
   * 
+
 * Unclassified
   * 
      
