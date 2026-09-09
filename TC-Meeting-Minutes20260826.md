@@ -53,13 +53,13 @@
     * Label is not helpful here, not consistently set.  Vendors have added extensions to cover.  May need further work.
     * Current patch improves on the current situation, not a full solve
     * Richard moves to merge, Hamish seconds. No abstentions, objections or additional comments Bob Squashed & merged.
-    * Rim will email Valerie details for follow-up issue.
+    * Tim will email Valerie details for follow-up issue.
   * Introduce Timestamp (issue #118)
     * This would bring some parity with KMIP.  Reassign to Scott, he can bring over the relevant KMIP definitions.
  
 
 * (time pending/motivated TC member) Review non-prioritized issues
-  * PR #00 assigned to John (looks like he raised it) - can discuss next week.
+  * PR assigned to John (looks like he raised it) - can discuss next week.
   * Issue #121 (DHKEM and HPKE) (Simo)
     * Likely a separate mechanism. Simo will continue to explore.
     * MLKEM - if it is different enough, could be a different mechanism.
