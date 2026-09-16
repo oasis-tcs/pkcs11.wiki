@@ -35,10 +35,10 @@
 * In Review  
   * Clarification about ml dsa private key objects footnotes https://github.com/oasis-tcs/pkcs11/pull/120 (Dieter)
     * Dieter moves to merge. Simo seconds. No abstentions, objections or comments. Bob merged & squashed.
-  * Address issues in ticket #100 https://github.com/oasis-tcs/pkcs11/pull/123 (John G.)
+  * PR: Address issues in ticket #100 https://github.com/oasis-tcs/pkcs11/pull/123 (John G.)
     * RFC editor assigned, numbers unlikely to change now. Dieter has also reviewed.
     * John G moves to merge. Hamish seconds. No abstentions, objections or comments. Bob merged & squashed.
-  * Single step functions in pkcs#11 (Dieter)
+  * Single step functions in pkcs#11 https://github.com/oasis-tcs/pkcs11/issues/84 (Dieter)
     * Big change, Dieter just pushed it last week. Would like some deeper reviews. Doing signature in one single call.
     * Discussion around Digest XOF atomic and other operations.
       * Is this new functionality? or is this just simpler? Idea is it will be simpler.
@@ -48,7 +48,7 @@
     * TC: Take a look and add comments directly to the issue.
      
 * In Progress
-  * New functions introduced in PKCS#11 v3.3. (Dieter)
+  * New functions introduced in PKCS#11 v3.3. https://github.com/oasis-tcs/pkcs11/issues/127 (Dieter)
     * This is a catch all for all new functions added.  Must have for the release.
  
 
