@@ -5,7 +5,7 @@
 * Valerie Fenwick took minutes.
 
 ## Attendance
-* Valerie Fenwick, 
+* Valerie Fenwick, Richard Kettlewell, Joe Livingston, Michael Markowitz, Bob Relyea, Jonathan Schulze-Hewett, Simo Sorce, Dieter Bong, Hamish Cameron, Aaron Curley, John Gray, Deepak Kumar Gupta
 
 ## Proposed agenda
 * Roll call
