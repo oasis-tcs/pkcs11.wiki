@@ -69,6 +69,8 @@ https://github.com/oasis-tcs/pkcs11/issues/135 (Bob)
   * Add fingerprint-style attribute for reliable symmetric key material equivalence testing (with reduced collision probability)?
 https://github.com/oasis-tcs/pkcs11/issues/138 (Aaron)
     * Aaron gave an overview of this proposal.  Proposal may help keep private keys better organized.
+    * Aaron is interested in feedback, first time making a proposal. Would like feedback on general direction, concerns about crypto agility, and is his understanding of the current state accurate? 
+    * Simo did something similar in OpenSSL so he would not be importing the same key multiple times
 
 * Unclassified
   * 
