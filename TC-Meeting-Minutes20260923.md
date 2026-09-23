@@ -1,6 +1,6 @@
 # Sept 23, 2026 Meeting Minutes
 
-## Meeting commenced 1:0 PM PT
+## Meeting commenced 1:08 PM PT
 * Roll call taken by Valerie Fenwick, quorum achieved.
 * Valerie Fenwick took minutes.
 
@@ -71,6 +71,7 @@ https://github.com/oasis-tcs/pkcs11/issues/138 (Aaron)
     * Aaron gave an overview of this proposal.  Proposal may help keep private keys better organized.
     * Aaron is interested in feedback, first time making a proposal. Would like feedback on general direction, concerns about crypto agility, and is his understanding of the current state accurate? 
     * Simo did something similar in OpenSSL so he would not be importing the same key multiple times
+    * Thinking about future transitions. Definitely would not want to use SHA1, etc.  A few folks have done things to work around this problem.  Should it be mandatory? there may be situations people do not want to expose this attribute.  Further discussion required.
 
 * Unclassified
   * 
@@ -79,16 +80,16 @@ https://github.com/oasis-tcs/pkcs11/issues/138 (Aaron)
  * 
 
 ### Next Meeting
-* Motion: Set next meeting for , 2026, starting at 1PM PT.
-* Moved:. Seconded:. No objections, abstentions, or comments. Meeting date set.
+* Motion: Set next meeting for October 7, 2026, starting at 1PM PT.
+* Moved: Hamish. Seconded: John G. No objections, abstentions, or comments. Meeting date set.
 
 ### Call for Late Arrivals
-* None
+* Jonathan, Richard.
 
 ### Motion to Adjourn
 * Motion: That the meeting be adjourned.
-* Moved: Simo. Seconded: John G. No objections, abstentions, or comments.
-* Meeting Adjourned 1:56 PM PT.
+* Moved: Dieter. Seconded: John G. No objections, abstentions, or comments.
+* Meeting Adjourned 2:02 PM PT.
 
 ### Quick Links
 * [Main Meeting Minutes Page](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes)
