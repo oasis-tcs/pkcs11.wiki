@@ -41,7 +41,7 @@
   * 
      
 * In Progress
-  * 
+  * No updates or assignee not in attendance.
  
 
 * To Do
@@ -53,10 +53,22 @@
 https://github.com/oasis-tcs/pkcs11/issues/131 (Simo will pick up)
    * Found with scanning. there are 2 values in one of the function blocks, but are not in the list of error codes.
    * Some are missing from their relevant functions, all related to OTP. Simo has implemented recently. 
+     * John G noticed they were defined in 2.4 - something may have gotten lost, found in the return constant value section.
+       * John G confirmed CKR_NEW_PIN_MODE is not in 3.2, but it was in 2.4 and it was defined there.  It isn't mentioned in 3.0 at all, but in 3.1and 3.2 it was back in 6.53.8.4 Return values...   So some inconsistencies through time...
+       * Simo observed this text: Support for the CKM_SECURID mechanism extends the set of return values for C_Verify with the following values: · CKR_NEW_PIN_MODE: The supplied OTP was not accepted, and the library requests a new OTP computed using a new PIN. The new PIN is set through means out of scope for this document.
+ · CKR_NEXT_OTP: The supplied OTP was correct but indicated a larger than normal drift in the token's internal state (e.g. clock, counter). To ensure this was not due to a temporary problem, the application should provide the next one-time password to the library for verification (it is in the RSA SECURID section in all cases)
+ * Resolve 'dead' HSS code in the headers.
+https://github.com/oasis-tcs/pkcs11/issues/135 (Bob)
+   * We changed this from a parameter list to attributes on the key. Probably 3.1.  this looks like it was just leftover from an early draft.  General support for removing structure, as well as the typedef CK_ULONG at the top of the file.
+ * Lots of missing typedef {ID} CK_PTR {ID}_PTR; https://github.com/oasis-tcs/pkcs11/issues/136
+   * Richard will assign himself 
+
 
 
 * (time pending/motivated TC member) Review non-prioritized issues
-  * 
+  * Add fingerprint-style attribute for reliable symmetric key material equivalence testing (with reduced collision probability)?
+https://github.com/oasis-tcs/pkcs11/issues/138 (Aaron)
+    * Aaron gave an overview of this proposal.  Proposal may help keep private keys better organized.
 
 * Unclassified
   * 
