@@ -49,20 +49,27 @@ https://github.com/oasis-tcs/pkcs11/issues/132 (Bob)
     * Richard moved to merge. Valerie  seconded. No abstentions, objections or comments.  Bob squashed & merged.
   * Add new CKM_IKEv2_MULTI_KEY_PRF_DERIVE mechansim to implement RFC 9370.- #114
     * Simo requested more time to review.  Deferred to next meeting.
+  * CK_LONG is unused, should we deprecate it?
+https://github.com/oasis-tcs/pkcs11/issues/146 (Simo)
+    * Not used anywhere but a casting in some C code.  TC agreed that we can remove it completely from the spec and mark it deprecated in header file (in case someone used it somewhere)
+    * Simo motioned to merge his change. John G seconded. No abstentions, objections or comments. Bob will merge after the build completes.
 
 
 
 
      
 * In Progress
-  * Historical mechanisms update (Valerie)
-    * Bob to run his scanner on historical mechs and let Valerie know if it finds anything.
+ * Historical mechanisms update (Valerie)
+   * Bob to run his scanner on historical mechs and let Valerie know if it finds anything worth fixing while in the file
  
 
 * To Do
  * Public Comment - Tomas Gustavsson - ML-KEM key type has no recommendations
 https://github.com/oasis-tcs/pkcs11/issues/43 (Bob)
    * Bob needs more information. Valerie to connect Bob with Tomas.
+ * Add fingerprint-style attribute for reliable symmetric key material equivalence testing (with reduced collision probability)?
+https://github.com/oasis-tcs/pkcs11/issues/138 (Aaron)
+    * Aaron would appreciate more input. Lots of bad options have been ruled out.
 
 
 * (time pending/motivated TC member) Review non-prioritized issues
@@ -72,19 +79,19 @@ https://github.com/oasis-tcs/pkcs11/issues/43 (Bob)
   * 
      
 ### New Business
- * 
+ * Valerie gave a brief overview the TAC and the new tooling that is being explored.
 
 ### Next Meeting
-* Motion: Set next meeting for , 2026, starting at 1PM PT.
-* Moved:. Seconded: . No objections, abstentions, or comments. Meeting date set.
+* Motion: Set next meeting for October 21, 2026, starting at 1PM PT.
+* Moved: John G. Seconded: Hamish. No objections, abstentions, or comments. Meeting date set.
 
 ### Call for Late Arrivals
-* .
+* Aaron
 
 ### Motion to Adjourn
 * Motion: That the meeting be adjourned.
-* Moved:. Seconded:  No objections, abstentions, or comments.
-* Meeting Adjourned 2:02 PM PT.
+* Moved: Simo. Seconded: Hamish  No objections, abstentions, or comments.
+* Meeting Adjourned 1:47 PM PT.
 
 ### Quick Links
 * [Main Meeting Minutes Page](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes)
