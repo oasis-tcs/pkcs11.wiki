@@ -63,8 +63,7 @@
    * Darren thinks he pushed something? Change was marked as draft.  Simo marked as it in review. TC: Please take a look so we can review / merge next week.
  * Add fingerprint-style attribute for reliable symmetric key material equivalence testing (with reduced collision probability)?
 https://github.com/oasis-tcs/pkcs11/issues/138 (Aaron)
-   * Lots of great input, still narrowing things down.  Additional discussion in TC meeting
-   
+   * Lots of great input, still narrowing things down.  Additional discussion in TC meeting. 
 
 
 * (time pending/motivated TC member) Review non-prioritized issues
@@ -74,19 +73,23 @@ https://github.com/oasis-tcs/pkcs11/issues/138 (Aaron)
   * 
      
 ### New Business
-* Face to Face potential timing?
-  * 
+* Face to Face potential timing? (Valerie)
+  * RSA Sec in SF, April 5-8, 2027 https://www.rsaconference.com/usa
+  * ICMC is in Toronto following week, could we get a room for a day? 
+    * Valerie will create a straw poll on preferences for dates.
+* Composite Signatures have an RFC number (John G) - YAY!
+
 ### Next Meeting
-* Motion: Set next meeting for October 21, 2026, starting at 1PM PT.
-* Moved: . Seconded:. No objections, abstentions, or comments. Meeting date set.
+* Motion: Set next meeting for November 4, 2026, starting at 1PM PT.
+* Moved: Simo. Seconded: Dieter. Valerie will be OOO, any volunteers to take notes? John G should be able to. No objections, abstentions, or other comments. Meeting date set.
 
 ### Call for Late Arrivals
-*
+* Darren Johnson
 
 ### Motion to Adjourn
 * Motion: That the meeting be adjourned.
-* Moved:. Seconded:  No objections, abstentions, or comments.
-* Meeting Adjourned 1:47 PM PT.
+* Moved: Hamish moves. Seconded: John G. No objections, abstentions, or comments.
+* Meeting Adjourned 2:00 PM PT.
 
 ### Quick Links
 * [Main Meeting Minutes Page](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes)
