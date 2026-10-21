@@ -5,7 +5,8 @@
 * Valerie Fenwick took minutes.
 
 ## Attendance
-* Valerie Fenwick, 
+* Valerie Fenwick, Hamish Cameron, Tony Cox, Aaron Curley, John Gray, Deepak Kumar Gupta, Richard Kettlewell, 
+Joe Livingston, Bob Relyea, Simo Sorce
 
 ## Proposed agenda
 * Roll call
@@ -53,8 +54,6 @@ https://github.com/oasis-tcs/pkcs11/issues/132 (Bob)
 https://github.com/oasis-tcs/pkcs11/issues/146 (Simo)
     * Not used anywhere but a casting in some C code.  TC agreed that we can remove it completely from the spec and mark it deprecated in header file (in case someone used it somewhere)
     * Simo motioned to merge his change. John G seconded. No abstentions, objections or comments. Bob will merge after the build completes.
-
-
 
 
      
