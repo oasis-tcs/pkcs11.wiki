@@ -2,7 +2,7 @@
 
 ## Meeting commenced 1:03 PM PT
 * Roll call taken by Bob Relyea, quorum achieved.
-* took minutes.
+* John Gray took minutes.
 
 ## Attendance
 * Robert Relyea, Hamish Cameron, Darren Johnson, John Gray, Dieter Bong, Jonathon Schulze-Hewett, Simo Source, Richard Kettlewell,  Deepak Gupta
