@@ -40,7 +40,7 @@
      - #138 - In progress - Not much changed in last few weeks.  Next step will be to put it into a pull request.   
      - #125 - Not ready
 
-   Low:  #76 - Graphics - no updates
+   * Low:  #76 - Graphics - no updates
          #119 - Not started yet
          #121 - Not started yet
      
