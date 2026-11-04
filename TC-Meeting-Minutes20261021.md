@@ -5,7 +5,7 @@
 * Valerie Fenwick took minutes.
 
 ## Attendance
-* Valerie Fenwick, 
+* Valerie Fenwick, Bob Relyea, Dieter Bong, Hamish Cameron, Tony Cox, Aaron Curley, John Gray, Darren Johnson, Richard Kettlewell, Joe Livingston, Jonathan Schulze-Hewett, Simo Sorce
 
 ## Proposed agenda
 * Roll call
@@ -40,8 +40,6 @@
 #114 
      * Bob moves to to merge the pull request. Simo has a comment.
         * Simo asks about line 127 - is that correct? Bob confirms it is not correct. Will withdraw the motion and fix.
-
-
 
      
 * In Progress
