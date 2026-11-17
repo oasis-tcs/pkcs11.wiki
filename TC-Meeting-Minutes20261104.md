@@ -9,11 +9,32 @@
 
 ## Proposed agenda
 * Roll call
-* Review / approval of the agenda  - Hamish Moves, Dieter Second.  Approved
-* Approve Minutes (October 21, 2026)  - Simo moves, Hamish seconds.  Approved.
+* Review / approval of the agenda
+* Approve Minutes (October 21, 2026)
 * PKCS#11 v3.3
   * In Review
-     - #162 New functions in pkcs11 v3.3  - May need atomic functions, but should be in synch.  
+  * In Progress
+  * To Do
+  * (time pending/motivated TC member) Review non-prioritized issues
+* New Business, if any
+* Next Meeting
+* Call for late arrivals
+* Adjourn
+ 
+
+## Meeting Notes:
+### Motion to approve Agenda
+* Motion: That the agenda for this meeting be approved.
+* Moved: Hamish, Seconded: Dieter. No comments, objections, or abstentions. Agenda approved.
+
+### Motion to approve Minutes
+* Motion: That the minutes posted for [October 21, 2026](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes20261021) be approved, with editorial corrections as noted.
+* Moved: Simo. Seconded: Hamish. No abstentions, objections or comments. Minutes approved.
+
+### PKCS#11 v3.3
+
+* In Review 
+ - #162 New functions in pkcs11 v3.3  - May need atomic functions, but should be in synch.  
         - Review in progress, everyone come ready to decide on merging the pull request next meeting.
      - #105 - Additional parameters for SLH-DSA - still waiting for NIST
      - #147 not ready yet
@@ -43,19 +64,21 @@
    * Low:  #76 - Graphics - no updates
          #119 - Not started yet
          #121 - Not started yet
-     
-  * To Do
-  * (time pending/motivated TC member) Review non-prioritized issues
-* New Business, if any
-   - Template attributes - Mostly about Bob checking things in the scripts.  
-* Next Meeting
-    - 18th of November next meeting.
-* Call for late arrivals
-    - No late arrivals
-* Adjourn
-    - John to Adjorn, Simo seconds.  Approved at 45 past the hour
-## Meeting Notes:
 
+### New Business
+   - Template attributes - Mostly about Bob checking things in the scripts.  
+
+### Next Meeting
+* Motion: Set next meeting for November 18, 2026, starting at 1PM PT.
+* Minutes missing who moved, but noted the meeting date was set.
+
+### Call for Late Arrivals
+* none
+
+### Motion to Adjourn
+* Motion: That the meeting be adjourned.
+* Moved: John moves. Seconded: Simo No objections, abstentions, or comments.
+* Meeting Adjourned at 1:45PM PT. 
 
 ### Quick Links
 * [Main Meeting Minutes Page](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes)
