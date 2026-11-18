@@ -51,36 +51,46 @@
      * Dieter moved. Simo seconded. Question: Will Dieter's change now conflict? yes, Dieter will have to do some updates. No abstentions, objections or other comments.
 
 
-
 * In Progress
- * 
+ * Auto-verify (issue #147) (Bob)
+   * Continue making progress.
+ * SLH-DSA (issue #105) (Dieter)
+   * Still pending NIST.
 
  
 
 * To Do
- * 
+ * Valerie's issues are still in to-do.
+ * no other updates on to-do
 
 
 * (time pending/motivated TC member) Review non-prioritized issues
-  * 
+  * PKCS#11 v3.2 C_EncapsulateKey / C_DecapsulateKey: key-owner templates, CKM_ML_KEM key length, rule precedence, defaults, return values
+https://github.com/oasis-tcs/pkcs11/issues/168
+     * Raised by comments - discussion ensued, that there is a variety of opinions on if we need to fix this or not. The only way to fix is to create a new value / deprecate the old one. And the old one will live on for a long time.
 
 * Unclassified
-  * 
+  * Embed graph images as source files https://github.com/oasis-tcs/pkcs11/issues/76 (Deepak)
+     * Made great progress, not ready for review, yet.  Moved to in progress.
+  * The spec does not specify ulMinKeySize and ulMaxKeySize for some mechanisms https://github.com/oasis-tcs/pkcs11/issues/164 (Simo)
+     * found while cleaning up some of his own implementation.
      
 ### New Business
 * Ballot open for potential Face-to-Face
+  * Please vote - helps guide Bob & Valerie plan a F2F. Every member, regardless of "voter" status, is eligible to vote on the straw poll.
 * TAC update
+  * Valerie gave a brief overview of current work OASIS is doing to improve our member portal, and hopes to bring a demo to the TC in the new year.
 
 ### Next Meeting
-* Motion: Set next meeting for , 2026, starting at 1PM PT.
-* Moved:. Seconded:. No objections, abstentions, or comments. Meeting date set.
+* Motion: Set next meeting for January 13, 2027, starting at 1PM PT.
+* Moved: John G. Seconded: Hamish. No objections, abstentions, or comments. Meeting date set.
 
 ### Call for Late Arrivals
-* 
+* None
 
 ### Motion to Adjourn
 * Motion: That the meeting be adjourned.
-* Moved: moves. Seconded: No objections, abstentions, or comments.
+* Moved: Darren moves. Seconded Dieter: No objections, abstentions, or comments.
 * Meeting Adjourned 2:00 PM PT.
 
 ### Quick Links
