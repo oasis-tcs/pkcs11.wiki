@@ -25,16 +25,27 @@
 
 ### Motion to approve Agenda
 * Motion: That the agenda for this meeting be approved.
-* Moved: , Seconded:. No comments, objections, or abstentions. Agenda approved.
+* Moved: Darren, Seconded: John G. No comments, objections, or abstentions. Agenda approved.
 
 ### Motion to approve Minutes
 * Motion: That the minutes posted for [November 04, 2026](https://github.com/oasis-tcs/pkcs11/wiki/TC-Meeting-Minutes20261104) be approved.
-* Moved:. Seconded:. No abstentions, objections or comments. Minutes approved.
+* Moved: Dieter. Seconded: Hamish. Valerie thanked John G for taking minutes. No abstentions, objections or other comments. Minutes approved.
 
 ### PKCS#11 v3.3
 
 * In Review  
-  * 
+  * PR #162
+     * Dieter moved to merge. Joe L seconded. No abstentions, objections or comments. Approved. Bob merged.
+  * PR #161 Update the README for identifier db
+     * Is there an associated issue? no. 
+     * Bob moved to merge. Dieter seconded. No abstentions, objections or comments. Approved. Bob merged.
+  * Add support for FrodoKEM- #163, fixes issue #153
+     * Dieter pushed after last meeting. talked us through the changes. 
+     * Joe L. would like to look at this more closely. Will review later.
+  * Add timestamp to process_proposal #166 (Bob)
+     * This is relevant for the program we run for allocating identifiers. if both PRs were done against the same branch, there is a risk of two getting the same identifiers.  This change will hopefully prevent that.  This is a tooling change, to prevent problems in the past.
+     * Have to add this file to git, otherwise it won't work.  Simo noted the timestamp file is not there, in this PR. Bob said it will be created with first PR that uses this.  Simo would like to see it there from the start.
+
 
 * In Progress
  * 
