@@ -44,7 +44,12 @@
      * Joe L. would like to look at this more closely. Will review later.
   * Add timestamp to process_proposal #166 (Bob)
      * This is relevant for the program we run for allocating identifiers. if both PRs were done against the same branch, there is a risk of two getting the same identifiers.  This change will hopefully prevent that.  This is a tooling change, to prevent problems in the past.
-     * Have to add this file to git, otherwise it won't work.  Simo noted the timestamp file is not there, in this PR. Bob said it will be created with first PR that uses this.  Simo would like to see it there from the start.
+     * Have to add this file to git, otherwise it won't work.  Simo noted the timestamp file is not there, in this PR. Bob said it will be created with first PR that uses this.  Simo would like to see it there from the start.  Bob made the recommended change.
+     * Bob moved to merge. Simo seconded. No abstentions, objections or comments. Approved. Bob merged.
+  * Allocate FrodoKEM mechanism numbers- #170 (Bob)
+     * Bob, Dieter and Simo worked through the changes.
+     * Dieter moved. Simo seconded. Question: Will Dieter's change now conflict? yes, Dieter will have to do some updates. No abstentions, objections or other comments.
+
 
 
 * In Progress
@@ -63,7 +68,8 @@
   * 
      
 ### New Business
-* 
+* Ballot open for potential Face-to-Face
+* TAC update
 
 ### Next Meeting
 * Motion: Set next meeting for , 2026, starting at 1PM PT.
