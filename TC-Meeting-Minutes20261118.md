@@ -57,11 +57,10 @@
  * SLH-DSA (issue #105) (Dieter)
    * Still pending NIST.
 
- 
 
 * To Do
- * Valerie's issues are still in to-do.
- * no other updates on to-do
+  * Valerie's issues are still in to-do.
+  * no other updates on to-do
 
 
 * (time pending/motivated TC member) Review non-prioritized issues
